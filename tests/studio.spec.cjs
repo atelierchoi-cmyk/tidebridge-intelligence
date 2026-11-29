@@ -168,3 +168,38 @@ test('Parent label company tree opens artist IP detail with actual venue and tic
  await expect(page.locator('#overview')).toContainText('KINGKONG by STARSHIP');
  expect(errors).toEqual([]);
 });
+
+
+test('Korean IME composition does not replace input and Hangul aliases find artists',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ const before=await page.locator('#catalog-search').evaluate(el=>{window._imeInput=el;return el.isConnected});
+ expect(before).toBe(true);
+ await page.locator('#catalog-search').evaluate(el=>{
+   el.focus();
+   el.dispatchEvent(new CompositionEvent('compositionstart',{bubbles:true,data:''}));
+   el.value='이동';
+   el.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertCompositionText',data:'이동',isComposing:true}));
+ });
+ await page.waitForTimeout(280);
+ const kept=await page.evaluate(()=>document.querySelector('#catalog-search')===window._imeInput);
+ expect(kept).toBe(true);
+ await page.locator('#catalog-search').evaluate(el=>{
+   el.value='이동욱';
+   el.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true,data:'이동욱'}));
+   el.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertText',data:'이동욱'}));
+ });
+ await expect(page.locator('#ip-master-catalog tbody').first()).toContainText('LEE DONG WOOK');
+ await expect(page.locator('#ip-master-catalog tbody').first()).not.toContainText('SEVENTEEN');
+ await page.locator('#catalog-search').fill('세븐틴');
+ await expect(page.locator('#ip-master-catalog tbody').first()).toContainText('SEVENTEEN');
+ await expect(page.locator('#catalog-search')).toHaveValue('세븐틴');
+ expect(errors).toEqual([]);
+});
+test('Agency tree is primary, raw IP table collapsed until requested',async({page})=>{
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await expect(page.locator('#company-tree')).toBeVisible();
+ await expect(page.locator('#catalog-raw-table')).not.toHaveAttribute('open',/.+/);
+ await page.locator('#catalog-raw-table summary').click();
+ await expect(page.locator('#catalog-raw-table')).toHaveAttribute('open',/.*/);
+});
