@@ -3303,6 +3303,35 @@
       "deal_ready_reason": "Archive leads only; source vetting and venue-ticket price evidence required",
       "review_status": "USER_ARCHIVE_UNVERIFIED",
       "archive_actor_reference": true
+    },
+    {
+      "ip_id": "IP0124",
+      "name": "김윤식",
+      "aliases": [
+        "KIM YOON SIK",
+        "Kim Yoon-sik",
+        "김윤식 배우"
+      ],
+      "category": "ACTOR",
+      "agency": "애닉이엔티",
+      "agency_source_url": "https://yonsei-arts.com/product/554",
+      "agency_verification": "OFFICIAL_VENUE_ORGANIZER_NOTICE",
+      "as_of": "2026-11-29",
+      "overseas_sales_fit": "RESEARCH",
+      "fit_basis": "DOMESTIC_FANMEETING_OFFICIALLY_ANNOUNCED_NOT_RIGHTS_AVAILABILITY",
+      "rights_availability": "UNKNOWN_NOT_OFFERED",
+      "rights_contact_verified": false,
+      "territory_exclusivity": "UNKNOWN",
+      "known_international_activity": "INTERNATIONAL_FANMEETING_REPORTED_NEEDS_EVENT_LEVEL_VERIFICATION",
+      "tour_evidence_url": "https://www.ticketlink.co.kr/help/notice/66623",
+      "history_2024": "NOT_COMPLETED",
+      "history_2025": "NOT_COMPLETED",
+      "history_2026": "OFFICIAL_FANMEETING_2026_12_19_TWO_SHOWS",
+      "ticket_benchmark": "KRW 132000 ALL SEATS, SOURCE_TICKETLINK",
+      "sellable_capacity": "NOT_VERIFIED",
+      "deal_ready": false,
+      "deal_ready_reason": "Domestic fanmeeting qualifies for sourcing research but overseas rights and venue configured capacity remain unknown",
+      "review_status": "SOURCE_LINKED_FANMEETING"
     }
   ]
 }
