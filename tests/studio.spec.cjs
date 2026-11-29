@@ -5,7 +5,7 @@ test('Studio loads JISOO data, production, valuation and language',async({page})
  await expect(page.locator('#routing-bars .cityrow')).toHaveCount(10);
  await expect(page.locator('#pl-results .kpi')).toHaveCount(4);
  await expect(page.locator('#mg-results .scenario > div')).toHaveCount(3);
- await expect(page.locator('table')).toHaveCount(3);
+ await expect(page.locator('table')).toHaveCount(5);
  await expect(page.getByText('TIDE BRIDGE INTELLIGENCE')).toBeVisible();
  const prev=await page.locator('#pl-results').innerText();
  await page.locator('[data-range="sell"]').fill('70');
@@ -110,5 +110,24 @@ test('Lee Dong-wook Taipei source ticket tiers enable venue-level BEP and guaran
  expect(e.bepTickets).toBe(0);
  expect(e.weighted).toBe(4180);
  expect(e.sold).toBe(1400);
+ expect(errors).toEqual([]);
+});
+test('IP catalog groups actors, male and female K-pop by agency, filters historical events and exports data',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await expect(page.locator('#ip-master-catalog')).toContainText('63');
+ await expect(page.locator('#ip-master-catalog')).toContainText('25');
+ await expect(page.locator('#ip-master-catalog')).toContainText('판권');
+ await page.locator('#catalog-category').selectOption('GIRL_GROUP');
+ await expect(page.locator('#ip-master-catalog tbody').first()).toContainText('BABYMONSTER');
+ await expect(page.locator('#ip-master-catalog tbody').first()).not.toContainText('SEVENTEEN');
+ await page.locator('#catalog-category').selectOption('');
+ await page.locator('#catalog-search').fill('P1Harmony');
+ await expect(page.locator('#ip-master-catalog tbody').first()).toContainText('P1Harmony');
+ await expect(page.locator('#ip-master-catalog tbody').nth(1)).toContainText('Amsterdam');
+ await page.locator('#catalog-json').click();
+ const catalog=await page.evaluate(async()=>{const r=await fetch('./data/ip-catalog.json');return r.json()});
+ expect(catalog.records.length).toBe(63);
+ expect(catalog.records.every(x=>x.rights_availability==='UNKNOWN_NOT_OFFERED')).toBe(true);
  expect(errors).toEqual([]);
 });
