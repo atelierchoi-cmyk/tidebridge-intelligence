@@ -28,7 +28,10 @@
     {
       "ip_id": "IP0001",
       "name": "BTS",
-      "aliases": [],
+      "aliases": [
+        "방탄소년단",
+        "방탄"
+      ],
       "category": "BOY_GROUP",
       "agency": "BIGHIT MUSIC",
       "agency_source_url": "https://ibighit.com/",
@@ -53,7 +56,11 @@
     {
       "ip_id": "IP0002",
       "name": "TOMORROW X TOGETHER",
-      "aliases": [],
+      "aliases": [
+        "투모로우바이투게더",
+        "투바투",
+        "TXT"
+      ],
       "category": "BOY_GROUP",
       "agency": "BIGHIT MUSIC",
       "agency_source_url": "https://ibighit.com/",
@@ -78,7 +85,9 @@
     {
       "ip_id": "IP0003",
       "name": "CORTIS",
-      "aliases": [],
+      "aliases": [
+        "코르티스"
+      ],
       "category": "BOY_GROUP",
       "agency": "BIGHIT MUSIC",
       "agency_source_url": "https://ibighit.com/",
@@ -103,7 +112,9 @@
     {
       "ip_id": "IP0004",
       "name": "SEVENTEEN",
-      "aliases": [],
+      "aliases": [
+        "세븐틴"
+      ],
       "category": "BOY_GROUP",
       "agency": "PLEDIS Entertainment",
       "agency_source_url": "https://www.pledis.co.kr/",
@@ -128,7 +139,9 @@
     {
       "ip_id": "IP0005",
       "name": "TWS",
-      "aliases": [],
+      "aliases": [
+        "투어스"
+      ],
       "category": "BOY_GROUP",
       "agency": "PLEDIS Entertainment",
       "agency_source_url": "https://www.pledis.co.kr/",
@@ -153,7 +166,9 @@
     {
       "ip_id": "IP0006",
       "name": "ENHYPEN",
-      "aliases": [],
+      "aliases": [
+        "엔하이픈"
+      ],
       "category": "BOY_GROUP",
       "agency": "BELIFT LAB",
       "agency_source_url": "https://beliftlab.com/",
@@ -178,7 +193,9 @@
     {
       "ip_id": "IP0007",
       "name": "ILLIT",
-      "aliases": [],
+      "aliases": [
+        "아일릿"
+      ],
       "category": "GIRL_GROUP",
       "agency": "BELIFT LAB",
       "agency_source_url": "https://beliftlab.com/",
@@ -203,7 +220,9 @@
     {
       "ip_id": "IP0008",
       "name": "LE SSERAFIM",
-      "aliases": [],
+      "aliases": [
+        "르세라핌"
+      ],
       "category": "GIRL_GROUP",
       "agency": "SOURCE MUSIC",
       "agency_source_url": "https://www.sourcemusic.com/",
@@ -228,7 +247,10 @@
     {
       "ip_id": "IP0009",
       "name": "BOYNEXTDOOR",
-      "aliases": [],
+      "aliases": [
+        "보이넥스트도어",
+        "보넥도"
+      ],
       "category": "BOY_GROUP",
       "agency": "KOZ Entertainment",
       "agency_source_url": "https://kozofficial.com/",
@@ -253,7 +275,9 @@
     {
       "ip_id": "IP0010",
       "name": "EXO",
-      "aliases": [],
+      "aliases": [
+        "엑소"
+      ],
       "category": "BOY_GROUP",
       "agency": "SM Entertainment",
       "agency_source_url": "https://www.smentertainment.com/",
@@ -278,7 +302,9 @@
     {
       "ip_id": "IP0011",
       "name": "NCT 127",
-      "aliases": [],
+      "aliases": [
+        "엔시티127"
+      ],
       "category": "BOY_GROUP",
       "agency": "SM Entertainment",
       "agency_source_url": "https://www.smentertainment.com/",
@@ -303,7 +329,9 @@
     {
       "ip_id": "IP0012",
       "name": "NCT DREAM",
-      "aliases": [],
+      "aliases": [
+        "엔시티드림"
+      ],
       "category": "BOY_GROUP",
       "agency": "SM Entertainment",
       "agency_source_url": "https://www.smentertainment.com/",
@@ -328,7 +356,9 @@
     {
       "ip_id": "IP0013",
       "name": "NCT WISH",
-      "aliases": [],
+      "aliases": [
+        "엔시티위시"
+      ],
       "category": "BOY_GROUP",
       "agency": "SM Entertainment",
       "agency_source_url": "https://www.smentertainment.com/",
@@ -353,7 +383,9 @@
     {
       "ip_id": "IP0014",
       "name": "RIIZE",
-      "aliases": [],
+      "aliases": [
+        "라이즈"
+      ],
       "category": "BOY_GROUP",
       "agency": "SM Entertainment",
       "agency_source_url": "https://www.smentertainment.com/",
@@ -378,7 +410,9 @@
     {
       "ip_id": "IP0015",
       "name": "aespa",
-      "aliases": [],
+      "aliases": [
+        "에스파"
+      ],
       "category": "GIRL_GROUP",
       "agency": "SM Entertainment",
       "agency_source_url": "https://www.smentertainment.com/",
@@ -403,7 +437,9 @@
     {
       "ip_id": "IP0016",
       "name": "Hearts2Hearts",
-      "aliases": [],
+      "aliases": [
+        "하츠투하츠"
+      ],
       "category": "GIRL_GROUP",
       "agency": "SM Entertainment",
       "agency_source_url": "https://www.smentertainment.com/",
@@ -428,7 +464,10 @@
     {
       "ip_id": "IP0017",
       "name": "Stray Kids",
-      "aliases": [],
+      "aliases": [
+        "스트레이 키즈",
+        "스키즈"
+      ],
       "category": "BOY_GROUP",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -453,7 +492,9 @@
     {
       "ip_id": "IP0018",
       "name": "NEXZ",
-      "aliases": [],
+      "aliases": [
+        "넥스지"
+      ],
       "category": "BOY_GROUP",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -478,7 +519,9 @@
     {
       "ip_id": "IP0019",
       "name": "KickFlip",
-      "aliases": [],
+      "aliases": [
+        "킥플립"
+      ],
       "category": "BOY_GROUP",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -503,7 +546,9 @@
     {
       "ip_id": "IP0020",
       "name": "TWICE",
-      "aliases": [],
+      "aliases": [
+        "트와이스"
+      ],
       "category": "GIRL_GROUP",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -528,7 +573,9 @@
     {
       "ip_id": "IP0021",
       "name": "ITZY",
-      "aliases": [],
+      "aliases": [
+        "있지"
+      ],
       "category": "GIRL_GROUP",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -553,7 +600,9 @@
     {
       "ip_id": "IP0022",
       "name": "NMIXX",
-      "aliases": [],
+      "aliases": [
+        "엔믹스"
+      ],
       "category": "GIRL_GROUP",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -578,7 +627,9 @@
     {
       "ip_id": "IP0023",
       "name": "DAY6",
-      "aliases": [],
+      "aliases": [
+        "데이식스"
+      ],
       "category": "BAND",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -603,7 +654,9 @@
     {
       "ip_id": "IP0024",
       "name": "Xdinary Heroes",
-      "aliases": [],
+      "aliases": [
+        "엑스디너리 히어로즈"
+      ],
       "category": "BAND",
       "agency": "JYP Entertainment",
       "agency_source_url": "https://www.jype.com/",
@@ -628,7 +681,9 @@
     {
       "ip_id": "IP0025",
       "name": "BLACKPINK",
-      "aliases": [],
+      "aliases": [
+        "블랙핑크"
+      ],
       "category": "GIRL_GROUP",
       "agency": "YG Entertainment",
       "agency_source_url": "https://www.ygfamily.com/",
@@ -653,7 +708,10 @@
     {
       "ip_id": "IP0026",
       "name": "BABYMONSTER",
-      "aliases": [],
+      "aliases": [
+        "베이비몬스터",
+        "베몬"
+      ],
       "category": "GIRL_GROUP",
       "agency": "YG Entertainment",
       "agency_source_url": "https://www.ygfamily.com/",
@@ -678,7 +736,9 @@
     {
       "ip_id": "IP0027",
       "name": "TREASURE",
-      "aliases": [],
+      "aliases": [
+        "트레저"
+      ],
       "category": "BOY_GROUP",
       "agency": "YG Entertainment",
       "agency_source_url": "https://www.ygfamily.com/",
@@ -703,7 +763,9 @@
     {
       "ip_id": "IP0028",
       "name": "WINNER",
-      "aliases": [],
+      "aliases": [
+        "위너"
+      ],
       "category": "BOY_GROUP",
       "agency": "YG Entertainment",
       "agency_source_url": "https://www.ygfamily.com/",
@@ -728,7 +790,9 @@
     {
       "ip_id": "IP0029",
       "name": "ATEEZ",
-      "aliases": [],
+      "aliases": [
+        "에이티즈"
+      ],
       "category": "BOY_GROUP",
       "agency": "KQ Entertainment",
       "agency_source_url": "https://kqent.com/",
@@ -753,7 +817,9 @@
     {
       "ip_id": "IP0030",
       "name": "xikers",
-      "aliases": [],
+      "aliases": [
+        "싸이커스"
+      ],
       "category": "BOY_GROUP",
       "agency": "KQ Entertainment",
       "agency_source_url": "https://kqent.com/",
@@ -778,7 +844,9 @@
     {
       "ip_id": "IP0031",
       "name": "P1Harmony",
-      "aliases": [],
+      "aliases": [
+        "피원하모니"
+      ],
       "category": "BOY_GROUP",
       "agency": "FNC Entertainment",
       "agency_source_url": "https://www.fncent.com/",
@@ -803,7 +871,9 @@
     {
       "ip_id": "IP0032",
       "name": "SF9",
-      "aliases": [],
+      "aliases": [
+        "에스에프나인"
+      ],
       "category": "BOY_GROUP",
       "agency": "FNC Entertainment",
       "agency_source_url": "https://www.fncent.com/",
@@ -828,7 +898,9 @@
     {
       "ip_id": "IP0033",
       "name": "AMPERS&ONE",
-      "aliases": [],
+      "aliases": [
+        "앰퍼샌드원"
+      ],
       "category": "BOY_GROUP",
       "agency": "FNC Entertainment",
       "agency_source_url": "https://www.fncent.com/",
@@ -853,7 +925,9 @@
     {
       "ip_id": "IP0034",
       "name": "N.Flying",
-      "aliases": [],
+      "aliases": [
+        "엔플라잉"
+      ],
       "category": "BAND",
       "agency": "FNC Entertainment",
       "agency_source_url": "https://www.fncent.com/",
@@ -878,7 +952,9 @@
     {
       "ip_id": "IP0035",
       "name": "FTISLAND",
-      "aliases": [],
+      "aliases": [
+        "에프티아일랜드"
+      ],
       "category": "BAND",
       "agency": "FNC Entertainment",
       "agency_source_url": "https://www.fncent.com/",
@@ -903,7 +979,9 @@
     {
       "ip_id": "IP0036",
       "name": "CNBLUE",
-      "aliases": [],
+      "aliases": [
+        "씨엔블루"
+      ],
       "category": "BAND",
       "agency": "FNC Entertainment",
       "agency_source_url": "https://www.fncent.com/",
@@ -928,7 +1006,9 @@
     {
       "ip_id": "IP0037",
       "name": "IVE",
-      "aliases": [],
+      "aliases": [
+        "아이브"
+      ],
       "category": "GIRL_GROUP",
       "agency": "Starship Entertainment",
       "agency_source_url": "https://www.starship-ent.com/",
@@ -953,7 +1033,9 @@
     {
       "ip_id": "IP0038",
       "name": "KiiiKiii",
-      "aliases": [],
+      "aliases": [
+        "키키"
+      ],
       "category": "GIRL_GROUP",
       "agency": "Starship Entertainment",
       "agency_source_url": "https://www.starship-ent.com/",
@@ -978,7 +1060,9 @@
     {
       "ip_id": "IP0039",
       "name": "MONSTA X",
-      "aliases": [],
+      "aliases": [
+        "몬스타엑스"
+      ],
       "category": "BOY_GROUP",
       "agency": "Starship Entertainment",
       "agency_source_url": "https://www.starship-ent.com/",
@@ -1003,7 +1087,9 @@
     {
       "ip_id": "IP0040",
       "name": "CRAVITY",
-      "aliases": [],
+      "aliases": [
+        "크래비티"
+      ],
       "category": "BOY_GROUP",
       "agency": "Starship Entertainment",
       "agency_source_url": "https://www.starship-ent.com/",
@@ -1028,7 +1114,10 @@
     {
       "ip_id": "IP0041",
       "name": "i-dle",
-      "aliases": [],
+      "aliases": [
+        "아이들",
+        "여자아이들"
+      ],
       "category": "GIRL_GROUP",
       "agency": "CUBE Entertainment",
       "agency_source_url": "https://www.cubeent.co.kr/",
@@ -1053,7 +1142,10 @@
     {
       "ip_id": "IP0042",
       "name": "KISS OF LIFE",
-      "aliases": [],
+      "aliases": [
+        "키스오브라이프",
+        "키오프"
+      ],
       "category": "GIRL_GROUP",
       "agency": "S2 Entertainment",
       "agency_source_url": "https://s2ent.co.kr/",
@@ -1078,7 +1170,10 @@
     {
       "ip_id": "IP0043",
       "name": "ZEROBASEONE",
-      "aliases": [],
+      "aliases": [
+        "제로베이스원",
+        "제베원"
+      ],
       "category": "BOY_GROUP",
       "agency": "WAKEONE",
       "agency_source_url": "https://wake-one.com/",
@@ -1103,7 +1198,9 @@
     {
       "ip_id": "IP0044",
       "name": "ALPHA DRIVE ONE",
-      "aliases": [],
+      "aliases": [
+        "알파드라이브원"
+      ],
       "category": "BOY_GROUP",
       "agency": "WAKEONE",
       "agency_source_url": "https://wake-one.com/",
@@ -1128,7 +1225,9 @@
     {
       "ip_id": "IP0045",
       "name": "izna",
-      "aliases": [],
+      "aliases": [
+        "이즈나"
+      ],
       "category": "GIRL_GROUP",
       "agency": "WAKEONE",
       "agency_source_url": "https://wake-one.com/",
@@ -1153,7 +1252,9 @@
     {
       "ip_id": "IP0046",
       "name": "MEOVV",
-      "aliases": [],
+      "aliases": [
+        "미야오"
+      ],
       "category": "GIRL_GROUP",
       "agency": "THEBLACKLABEL",
       "agency_source_url": "https://theblacklabel.com/",
@@ -1178,7 +1279,9 @@
     {
       "ip_id": "IP0047",
       "name": "JEON SOMI",
-      "aliases": [],
+      "aliases": [
+        "전소미"
+      ],
       "category": "SOLO_FEMALE",
       "agency": "THEBLACKLABEL",
       "agency_source_url": "https://theblacklabel.com/",
@@ -1203,7 +1306,10 @@
     {
       "ip_id": "IP0048",
       "name": "JISOO",
-      "aliases": [],
+      "aliases": [
+        "지수",
+        "김지수"
+      ],
       "category": "SOLO_FEMALE",
       "agency": "BLISSOO",
       "agency_source_url": "https://blissoo.com/",
@@ -1228,7 +1334,9 @@
     {
       "ip_id": "IP0049",
       "name": "EDEN",
-      "aliases": [],
+      "aliases": [
+        "이든"
+      ],
       "category": "SOLO_MALE",
       "agency": "KQ Entertainment",
       "agency_source_url": "https://kqent.com/",
@@ -1253,7 +1361,9 @@
     {
       "ip_id": "IP0050",
       "name": "j-hope",
-      "aliases": [],
+      "aliases": [
+        "제이홉"
+      ],
       "category": "SOLO_MALE",
       "agency": "BIGHIT MUSIC",
       "agency_source_url": "https://ibighit.com/",
@@ -1278,7 +1388,10 @@
     {
       "ip_id": "IP0051",
       "name": "JIN",
-      "aliases": [],
+      "aliases": [
+        "진",
+        "김석진"
+      ],
       "category": "SOLO_MALE",
       "agency": "BIGHIT MUSIC",
       "agency_source_url": "https://ibighit.com/",
@@ -1303,7 +1416,10 @@
     {
       "ip_id": "IP0052",
       "name": "LEE DONG WOOK",
-      "aliases": [],
+      "aliases": [
+        "이동욱",
+        "Lee Dong-wook"
+      ],
       "category": "ACTOR",
       "agency": "KINGKONG by STARSHIP",
       "agency_source_url": "https://www.starship-ent.com/actor",
@@ -1328,7 +1444,9 @@
     {
       "ip_id": "IP0053",
       "name": "YOO YEON SEOK",
-      "aliases": [],
+      "aliases": [
+        "유연석"
+      ],
       "category": "ACTOR",
       "agency": "KINGKONG by STARSHIP",
       "agency_source_url": "https://www.starship-ent.com/actor",
@@ -1353,7 +1471,9 @@
     {
       "ip_id": "IP0054",
       "name": "PARK BO GUM",
-      "aliases": [],
+      "aliases": [
+        "박보검"
+      ],
       "category": "ACTOR",
       "agency": "THEBLACKLABEL",
       "agency_source_url": "https://theblacklabel.com/",
@@ -1378,7 +1498,9 @@
     {
       "ip_id": "IP0055",
       "name": "BYEON WOO SEOK",
-      "aliases": [],
+      "aliases": [
+        "변우석"
+      ],
       "category": "ACTOR",
       "agency": "VARO Entertainment",
       "agency_source_url": "https://www.varoent.com/",
@@ -1403,7 +1525,9 @@
     {
       "ip_id": "IP0056",
       "name": "LEE MIN HO",
-      "aliases": [],
+      "aliases": [
+        "이민호"
+      ],
       "category": "ACTOR",
       "agency": "MYM Entertainment",
       "agency_source_url": "https://www.mym-ent.com/",
@@ -1428,7 +1552,9 @@
     {
       "ip_id": "IP0057",
       "name": "PARK SEO JOON",
-      "aliases": [],
+      "aliases": [
+        "박서준"
+      ],
       "category": "ACTOR",
       "agency": "Awesome ENT",
       "agency_source_url": "https://www.awesomeent.co.kr/",
@@ -1453,7 +1579,9 @@
     {
       "ip_id": "IP0058",
       "name": "CHA EUN WOO",
-      "aliases": [],
+      "aliases": [
+        "차은우"
+      ],
       "category": "ACTOR",
       "agency": "Fantagio",
       "agency_source_url": "https://www.fantagio.kr/",
@@ -1478,7 +1606,9 @@
     {
       "ip_id": "IP0059",
       "name": "KIM SEON HO",
-      "aliases": [],
+      "aliases": [
+        "김선호"
+      ],
       "category": "ACTOR",
       "agency": "Fantagio",
       "agency_source_url": "https://www.fantagio.kr/",
@@ -1503,7 +1633,9 @@
     {
       "ip_id": "IP0060",
       "name": "KANG HOON",
-      "aliases": [],
+      "aliases": [
+        "강훈"
+      ],
       "category": "ACTOR",
       "agency": "npio Entertainment",
       "agency_source_url": "https://npioe.com/",
@@ -1528,7 +1660,9 @@
     {
       "ip_id": "IP0061",
       "name": "KIM JI WON",
-      "aliases": [],
+      "aliases": [
+        "김지원"
+      ],
       "category": "ACTOR",
       "agency": "HighZium Studio",
       "agency_source_url": "https://www.highziumstudio.com/",
@@ -1553,7 +1687,9 @@
     {
       "ip_id": "IP0062",
       "name": "A.C.E",
-      "aliases": [],
+      "aliases": [
+        "에이스"
+      ],
       "category": "BOY_GROUP",
       "agency": "BEAT Interactive",
       "agency_source_url": "https://www.beatint.com/",
@@ -1578,7 +1714,9 @@
     {
       "ip_id": "IP0063",
       "name": "FORESTELLA",
-      "aliases": [],
+      "aliases": [
+        "포레스텔라"
+      ],
       "category": "VOCAL_GROUP",
       "agency": "Arts & Artists",
       "agency_source_url": "https://www.artsnartists.com/",
