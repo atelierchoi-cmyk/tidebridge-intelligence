@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MASTER = ROOT / "data/ip-catalog.json"
+QUALIFICATION = ROOT / "data/ip-qualification.json"
 DEST = ROOT / "data/ip-activity.json"
 HISTORY = ROOT / "data/ip-activity-changes.json"
 NOW = dt.datetime.now(dt.timezone.utc).isoformat()
@@ -60,7 +61,11 @@ def pull(row):
     return name, items
 def main():
     catalogue=json.loads(MASTER.read_text(encoding="utf-8"))
-    rows=catalogue["records"]
+    qualifying=json.loads(QUALIFICATION.read_text(encoding="utf-8"))
+    tiers={x["name"]:x["tier"] for x in qualifying["records"]}
+    rows=[r for r in catalogue["records"] if tiers.get(r["name"]) in ("A","B")]
+    excluded=len(catalogue["records"])-len(rows)
+    print(json.dumps({"selected_daily":len(rows),"excluded_pending":excluded,"tier_A":sum(tiers.get(r["name"])=="A" for r in rows),"tier_B":sum(tiers.get(r["name"])=="B" for r in rows)}))
     prior={}
     if DEST.exists():
         try: prior=json.loads(DEST.read_text(encoding="utf-8")).get("artists",{})
@@ -94,7 +99,7 @@ def main():
     payload={"schema_version":1,"updated_at":NOW,"source":"Google News RSS public discovery only",
       "scope":"All IPs checked on each daily run; not a substitute for official agency verified facts.",
       "verification_policy":"Headlines are unverified. No release dates, capacities, ticket prices, or rights are invented.",
-      "ip_count":len(rows),"success_count":checked,"failed_count":failed,
+      "ip_count":len(rows),"catalog_ip_count":len(catalogue["records"]),"excluded_low_evidence_count":excluded,"selection_policy":"SOURCE_LINKED_LIVE_HISTORY_A_OR_ARCHIVE_FANMEETING_LEAD_B","success_count":checked,"failed_count":failed,
       "artists":updates}
     DEST.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     oldlog=[]
