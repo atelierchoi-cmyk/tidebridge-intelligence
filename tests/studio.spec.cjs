@@ -46,3 +46,23 @@ test('Lee Dong-wook search loads actor fan meeting dossier and never carries ove
  await expect(page.locator('#history')).toContainText('Grand Cube Osaka');
  expect(errors).toEqual([]);
 });
+
+
+test('Arbitrary IP search builds a dossier and saves it automatically',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
+ await page.locator('#artist').fill('SEVENTEEN');
+ await page.locator('#search button').first().click();
+ await expect(page.locator('#overview')).toContainText('SEVENTEEN');
+ await expect(page.locator('#research')).toContainText('리서치');
+ await expect(page.locator('#ip-db')).toContainText('SEVENTEEN',{timeout:45000});
+ const record=await page.evaluate(()=>window.TBIResearch?.saved('SEVENTEEN'));
+ expect(record).toBeTruthy();
+ expect(record.source_links.length).toBeGreaterThan(1);
+ expect(record.metrics.paid_attendance).toBeNull();
+ expect(record.metrics.show_sellable_capacity).toBeNull();
+ await page.reload();
+ await expect(page.locator('#ip-db')).toContainText('SEVENTEEN',{timeout:45000});
+ await expect(page.locator('#overview')).toContainText('SEVENTEEN');
+ expect(errors).toEqual([]);
+});
