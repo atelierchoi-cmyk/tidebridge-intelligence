@@ -831,6 +831,68 @@
       "actual_boxoffice": null,
       "source_grade": "PROMOTER_OFFICIAL_TOUR_NOTICE",
       "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV-KIMYOONSIK-20261219-1500",
+      "artist": "김윤식",
+      "date": "2026-12-19",
+      "time_local": "15:00",
+      "year": 2026,
+      "city": "Seoul",
+      "country": "South Korea",
+      "venue": "연세대학교 백주년기념관 콘서트홀",
+      "event_type": "FAN_MEETING",
+      "event_name": "반가워요! 김윤식입니다",
+      "organizer": "애닉이엔티",
+      "promoter": "노머스",
+      "ticketing": "Ticketlink",
+      "source_url": "https://www.ticketlink.co.kr/help/notice/66623",
+      "venue_source_url": "https://yonsei-arts.com/product/554",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "전석",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "verification_status": "OFFICIALLY_ANNOUNCED_FUTURE_EVENT",
+      "source_grade": "OFFICIAL_TICKETING_AND_VENUE",
+      "rights_availability": "UNKNOWN"
+    },
+    {
+      "event_id": "EV-KIMYOONSIK-20261219-1900",
+      "artist": "김윤식",
+      "date": "2026-12-19",
+      "time_local": "19:00",
+      "year": 2026,
+      "city": "Seoul",
+      "country": "South Korea",
+      "venue": "연세대학교 백주년기념관 콘서트홀",
+      "event_type": "FAN_MEETING",
+      "event_name": "반가워요! 김윤식입니다",
+      "organizer": "애닉이엔티",
+      "promoter": "노머스",
+      "ticketing": "Ticketlink",
+      "source_url": "https://www.ticketlink.co.kr/help/notice/66623",
+      "venue_source_url": "https://yonsei-arts.com/product/554",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "전석",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "verification_status": "OFFICIALLY_ANNOUNCED_FUTURE_EVENT",
+      "source_grade": "OFFICIAL_TICKETING_AND_VENUE",
+      "rights_availability": "UNKNOWN"
     }
   ]
 }
