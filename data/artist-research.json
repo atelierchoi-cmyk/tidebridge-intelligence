@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "updated_at": "2026-11-29",
+  "method": "Human-reviewed public source references, no fabricated boxoffice or sellable capacity",
+  "artists": [
+    {
+      "id": "JISOO",
+      "name": "JISOO",
+      "agency": "BLISSOO",
+      "official_url": "https://blissoo.com/",
+      "event_type": "Fan Meeting / Fan Tour",
+      "tour_name": "LIGHTS, LOVE, ACTION!",
+      "year": 2025,
+      "confirmed_cities": 7,
+      "confirmed_by": "BLISSOO",
+      "source": "https://blissoo.com/en/news/view/?lang=en&name=jisoo-fm25",
+      "verification": "OFFICIAL",
+      "rights_status": "UNKNOWN",
+      "paid_attendance": null,
+      "realized_gross": null,
+      "events": [
+        {
+          "city": "Manila",
+          "country": "Philippines",
+          "date": "2025-03-14",
+          "venue": "Smart Araneta Coliseum",
+          "ticket_currency": "PHP",
+          "ticket_prices": [
+            5500,
+            13000
+          ],
+          "ticket_price_note": "Published range, not exhaustive seat tiers",
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://billboardphilippines.com/music/news/blackpink-jisoo-to-bring-lights-love-action-fanmeet-tour-to-manila-tickets-concert-fanmeet-march-2025/",
+          "source_type": "PRESS"
+        },
+        {
+          "city": "Bangkok",
+          "country": "Thailand",
+          "date": null,
+          "venue": null,
+          "ticket_currency": "THB",
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://www.thaiticketmajor.com/concert/2025-jisoo-asia-tour-lights-love-action-in-bangkok.html",
+          "source_type": "TICKETING"
+        },
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "date": null,
+          "venue": null,
+          "ticket_currency": "JPY",
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://blissoo.com/en/news/view/?lang=en&name=jisoo-fm25",
+          "source_type": "OFFICIAL"
+        },
+        {
+          "city": "Macau",
+          "country": "Macau",
+          "date": null,
+          "venue": "Galaxy Arena",
+          "ticket_currency": "MOP",
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://www.klook.com/en-US/event-detail/101028448-2025-jis/",
+          "source_type": "TICKETING"
+        },
+        {
+          "city": "Taipei / Taoyuan",
+          "country": "Taiwan",
+          "date": "2025-03-23",
+          "venue": "Messe Taoyuan",
+          "ticket_currency": "TWD",
+          "ticket_prices": [
+            7300,
+            7100,
+            6700,
+            5900,
+            5100,
+            4200,
+            3800
+          ],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://www.klook.com/en-SG/event-detail/101028451-2025-jisoo-fanmeeting-taipei/",
+          "source_type": "TICKETING"
+        },
+        {
+          "city": "Hong Kong",
+          "country": "Hong Kong",
+          "date": "2025-03-28/29",
+          "venue": "AsiaWorld-Arena (Hall 1)",
+          "ticket_currency": "HKD",
+          "ticket_prices": [
+            1988,
+            1688,
+            1388,
+            1088,
+            988,
+            788
+          ],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/jisoo2025/?ebmsid=25015",
+          "source_type": "VENUE_OFFICIAL"
+        },
+        {
+          "city": "Hanoi",
+          "country": "Vietnam",
+          "date": null,
+          "venue": null,
+          "ticket_currency": "VND",
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://blissoo.com/en/news/view/?lang=en&name=jisoo-fm25",
+          "source_type": "OFFICIAL"
+        }
+      ]
+    }
+  ]
+}
