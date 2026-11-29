@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "source": "Curated source-linked starter records; not exhaustive three-year tour database",
+  "as_of": "2026-11-29",
+  "events": [
+    {
+      "event_id": "EV0001",
+      "artist": "SEVENTEEN",
+      "date": "2024-10-12",
+      "year": 2024,
+      "city": "Goyang",
+      "venue": "Goyang Stadium",
+      "source_url": "https://weverse.io/seventeen/notice/21364",
+      "event_type": "CONCERT",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "VIP",
+          "price": 198000
+        },
+        {
+          "tier": "R",
+          "price": 154000
+        },
+        {
+          "tier": "S",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0002",
+      "artist": "SEVENTEEN",
+      "date": "2024-10-13",
+      "year": 2024,
+      "city": "Goyang",
+      "venue": "Goyang Stadium",
+      "source_url": "https://weverse.io/seventeen/notice/21364",
+      "event_type": "CONCERT",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "VIP",
+          "price": 198000
+        },
+        {
+          "tier": "R",
+          "price": 154000
+        },
+        {
+          "tier": "S",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0003",
+      "artist": "SEVENTEEN",
+      "date": "2025-09-13",
+      "year": 2025,
+      "city": "Incheon",
+      "venue": "Incheon Asiad Main Stadium",
+      "source_url": "https://weverse.io/seventeen/notice/28754",
+      "event_type": "CONCERT",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "VIP",
+          "price": 198000
+        },
+        {
+          "tier": "R",
+          "price": 154000
+        },
+        {
+          "tier": "S",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0004",
+      "artist": "SEVENTEEN",
+      "date": "2025-09-14",
+      "year": 2025,
+      "city": "Incheon",
+      "venue": "Incheon Asiad Main Stadium",
+      "source_url": "https://weverse.io/seventeen/notice/28754",
+      "event_type": "CONCERT",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "VIP",
+          "price": 198000
+        },
+        {
+          "tier": "R",
+          "price": 154000
+        },
+        {
+          "tier": "S",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0005",
+      "artist": "SEVENTEEN",
+      "date": "2026-04-04",
+      "year": 2026,
+      "city": "Incheon",
+      "venue": "Incheon Asiad Main Stadium",
+      "source_url": "https://weverse.io/seventeen/notice/33293",
+      "event_type": "CONCERT",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "VIP",
+          "price": 198000
+        },
+        {
+          "tier": "R",
+          "price": 154000
+        },
+        {
+          "tier": "S",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0006",
+      "artist": "SEVENTEEN",
+      "date": "2026-04-05",
+      "year": 2026,
+      "city": "Incheon",
+      "venue": "Incheon Asiad Main Stadium",
+      "source_url": "https://weverse.io/seventeen/notice/33293",
+      "event_type": "CONCERT",
+      "ticket_currency": "KRW",
+      "published_ticket_tiers": [
+        {
+          "tier": "VIP",
+          "price": 198000
+        },
+        {
+          "tier": "R",
+          "price": 154000
+        },
+        {
+          "tier": "S",
+          "price": 132000
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0007",
+      "artist": "BABYMONSTER",
+      "date": "2025-01-25",
+      "year": 2025,
+      "city": "Seoul",
+      "venue": "KSPO DOME",
+      "source_url": "https://www.ygfamily.com/en/news/report/6647",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0008",
+      "artist": "BABYMONSTER",
+      "date": "2025-01-26",
+      "year": 2025,
+      "city": "Seoul",
+      "venue": "KSPO DOME",
+      "source_url": "https://www.ygfamily.com/en/news/report/6647",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0009",
+      "artist": "P1Harmony",
+      "date": "2026-01-15",
+      "year": 2026,
+      "city": "Amsterdam",
+      "venue": "AFAS Live",
+      "source_url": "https://fncent.com/?bid=notice&cat=&m=bbs&uid=63010",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0010",
+      "artist": "P1Harmony",
+      "date": "2026-01-18",
+      "year": 2026,
+      "city": "Munich",
+      "venue": "Zenith",
+      "source_url": "https://fncent.com/?bid=notice&cat=&m=bbs&uid=63010",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0011",
+      "artist": "P1Harmony",
+      "date": "2026-01-22",
+      "year": 2026,
+      "city": "Gdańsk",
+      "venue": "ERGO Arena",
+      "source_url": "https://fncent.com/?bid=notice&cat=&m=bbs&uid=63010",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0012",
+      "artist": "P1Harmony",
+      "date": "2026-01-25",
+      "year": 2026,
+      "city": "Berlin",
+      "venue": "Uber Eats Music Hall",
+      "source_url": "https://fncent.com/?bid=notice&cat=&m=bbs&uid=63010",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0013",
+      "artist": "P1Harmony",
+      "date": "2026-01-28",
+      "year": 2026,
+      "city": "Paris",
+      "venue": "Arena Grand Paris",
+      "source_url": "https://fncent.com/?bid=notice&cat=&m=bbs&uid=63010",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0014",
+      "artist": "P1Harmony",
+      "date": "2026-01-30",
+      "year": 2026,
+      "city": "London",
+      "venue": "OVO Arena Wembley",
+      "source_url": "https://fncent.com/?bid=notice&cat=&m=bbs&uid=63010",
+      "event_type": "CONCERT",
+      "ticket_currency": null,
+      "published_ticket_tiers": [],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    },
+    {
+      "event_id": "EV0015",
+      "artist": "LEE DONG WOOK",
+      "date": "2026-01-31",
+      "year": 2026,
+      "city": "Taipei",
+      "venue": "NTU Sports Center 1F",
+      "source_url": "https://toofish.kktix.cc/events/1fc8a87d",
+      "event_type": "FAN_MEETING",
+      "ticket_currency": "TWD",
+      "published_ticket_tiers": [
+        {
+          "tier": "SVIP",
+          "price": 5880
+        },
+        {
+          "tier": "VIP",
+          "price": 4880
+        },
+        {
+          "tier": "A",
+          "price": 3880
+        },
+        {
+          "tier": "B",
+          "price": 2880
+        },
+        {
+          "tier": "Accessible",
+          "price": 1440
+        }
+      ],
+      "venue_max_capacity": null,
+      "show_sellable_capacity": null,
+      "paid_attendance": null,
+      "actual_boxoffice": null,
+      "source_grade": "OFFICIAL_EVENT_NOTICE",
+      "verification_status": "EVENT_SOURCE_ONLY"
+    }
+  ]
+}
