@@ -20,5 +20,7 @@ assert p["schema"]==1
 for x in p["observations"]:
  assert x["verification_status"]=="PENDING"
  assert x.get("paid_tickets") is None and x.get("sellable_capacity") is None
-assert (root/"index.html").read_text().count('src="artist-intelligence.js"')==1
+assert (root/"index.html").read_text().count('src="studio.js"')==1
+assert (root/"studio.js").exists()
+assert (root/"studio.css").exists()
 print("source-data and navigation invariant tests passed")
