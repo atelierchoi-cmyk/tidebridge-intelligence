@@ -1,7 +1,455 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:21:38.976918+00:00",
+  "updated_at": "2026-11-29T14:27:17.748106+00:00",
   "changes": [
+    {
+      "artist": "서인국",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "서인국, 2026 팬미팅 투어 ‘TWO SIDES’ 개최…남미서 첫 출격 - 스포츠서울",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95RVJEQmR4WG9RanhzcXl0LVliZ1J6ZE9fS0U2QmNRZ0hjdm5rc3hmaE5yUE1EQkloTnJhOGJzcU9IT1h1b3J6QVBUX0NHVE1iOE02MlhhNjQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "JISOO",
+      "topic": "CONCERT_TOUR",
+      "title": "2025 JISOO ASIA TOUR : LIGHTS, LOVE, ACTION! BEHIND #2 - YouTube",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZFU0OWhPYlhxRjllZ3hySkJKTHRBY3cyMmtHR3pZbjZPZHlxamhNbG8zRFA4T19qSUNPbkEydWdJZ2RwZGtVVkRnckxzQ0Z0b1N3MFg3cThiY2Nw?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "현빈과 결별..송혜교는 영화 출연 중 - 연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1Zmc3SlFxSjVpOFgyMFdOdk9pNllGRXdEcjlFOUNNbzF0cWlWZFJZX0cwRXphcmVLUTlzc0NTT3poNWxwa2dkXzk2LUVaQnIyMVNJTVRZZVdCYXM?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "현빈, '창궐' 출연 확정…김성훈 감독과 두 번째 호흡 - YTN",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aUW9MbEZkbHg4dERQcFlnY0xDNWJsdGFQUDVmaU00THlreFVhUmlMUTFiRGVaRHpHV29UZENEVFVIaWx4S1l2Q0FCTl9qZThMVFR5UlhrUXo4SzR0OGc?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "현빈, 서울부터 홍콩까지..단독 팬미팅 투어 개최 - 서울경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwT3RLZTlGLTNfS2Y1WnR5UmFhTFI0T25fTElOcmZiLXYwY1lqTUpFcjBTNEFBd291anU4U3BST0VldlV6VEZCSUF3Z3JZX2VMTnfSAVNBVV95cUxPZ0tzTVZ1U3ZqUmRsMkZRVGpkdHdGNTJqaHE3OURZNzJkWjFFUVh4c3B6dzE5eE5CNnlzdWM1MXhuX0FRUGE1NE9tZXROY2NYZzFrNA?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[화보] 손예진 현빈 열애설에 동반 출연 영화 `협상`(2018) 또다시 주목 - 매일신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TRDE5cFVTaTBobkZiLU4yc2FzdEtiWHd5VDM0OTYyNW1lT0RKc3JhMmxxOEZ2c044cl9qUDk0andsWVI2aVVNR24xNlFlck1MaGdZNUJCY1NhQXc4Y2RwWTJR?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "현빈-윤아-유해진-김주혁 출연 영화 '공조(가제)', 오늘(10일) 크랭크인...현빈 '북한 형사 역할' - 전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TVUl4Vkx3c1FMMFJ1SmhJNnVwLXpuLVR6S1JtNkRSUW9EUDhWZ2hXVnQzUkxsNDMzTkc4dTNra3doMnZvN2lGeTNYNl8zdw?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[현장사진] 손예진 현빈 열애설에 동반 출연 영화 `협상` 주목 - 매일신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rTGJqWkQ4c0t1RVhvMWhxUVJ6WWVRTWNoT1FsTnJ5V1pTdENfUGxRc0hrWTBhQVFWdnJ6Zk1qRUo0akR3UVNQa3ItMEhBZXdFSWVXalJoRmFCX1dPYkw0NEJ3?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "현빈♥손예진, 해외 광고 동반 출연…찐커플 꿀 케미 - 동아일보",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mZXpKWnVYT3lzeGpaU09XOU1sWnpod2NhcmUwamwzRFo1bEZLNXowQlFHdEo3bG5Jc3hMQlNUcl9XY3RiRHJ0ZmFycnpqWkV4d3VTSUFFV1RtWXNmeEx4ck96RTZDcEVfUDFkQlpkaWxTdVpsQUZidXN1UkhEZ9IBZkFVX3lxTE9DTm93ZUxQNVJFNlFXeGdnQXBVOEVtRGVGcncwWlZHNzc2NTdTLThCeXA0YWh2c1gwY0dnZkNUVjFiZkxZSnJMcnRDY0ZaVDVpWDRnN0ZDZm1ucVZsQWtMNlljVk1uUQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "현빈 무명시절, “김동완 옆에서 엑스트라급 출연” - 동아일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubTRPTVdMSGFDeVdISUNzeEVuUUVZODRYVW9LSk4wMTdGUUJtUTJ2MGpSZlprNERmMTNyZUYyZW5HV1lkZm0zTlhiSlUwdUUtOS1BR3lidTdFSUNhN2hDQm54M27SAWRBVV95cUxObm00T01XTEhhQ3lXSElDc3hFblFFWTg0WFVvS0pOMDE3RlFCbVEydjBqUmZaazREZjEzcmVGMmVuR1dZZGZtM05YYkpVMHVFLTktQUd5YnU3RUlDYTdoQ0JueDNu?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "현빈·정우성, 디즈니+ 드라마 '메이드 인 코리아' 출연 - SBS 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RWGZOVE90TnZlM0laMGhrRXlFWFZwZEZTYlJwSEJoZlVCaXZyNDRyRmtmSWkzYnEzZ2lOYnAyMjNKT2pFel9sNldld21pVmVnUjFfWXZrZGR1N0NPVzFjNWlFa3BTcVMwRkE?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "P1Harmony",
+      "topic": "ALBUM_COMEBACK_SIGNAL",
+      "title": "3월 컴백을 앞둔 피원하모니(P1Harmony) 단체 화보 공개 – 마리끌레르 코리아 - 마리끌레르 코리아",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BNTdDaW04Y3B2WXJfRm1LdG5yOG1yQ01Na1hqMzU5cVYxbWNJSERoZHRMbVlsQWRuS1VZdTRjYzFycU9CcXVxX3lEbUkyVUVLSG5SR1J0SFE5ZnpiV1M1OHZWXzhFRXJaLUw1VFRuSEM?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "P1Harmony",
+      "topic": "ALBUM_COMEBACK_SIGNAL",
+      "title": "WeverseP1Harmony图片 - P1Harmony 10th Mini Album [BLOW UP] TRACKLIST POSTER - Weverse",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UcFREV2ZmNGdJYS1yckJhSXFrVURuZkZCWGFjVzdiZ0wyU2tXS1ZyTmNNSXZCSjJnUEtGZFlhdklIUmdkOHZHbDFBYUE1M1V1c3owWXBaUW1mRm9sMGU4dnNEMEh6UQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "P1Harmony",
+      "topic": "ALBUM_COMEBACK_SIGNAL",
+      "title": "WeverseP1Harmony图片 - P1Harmony 10th Mini Album [BLOW UP] JK V1 - Weverse",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02T0RlakRRYm0zRTZrX2Uybm5CMXY5NDRCX0tQN1UwSDI5UVdUVDZDY3dja0FWNmZ1NXAycFpXaWdCbWlFakh2UWZJLWlkVVRrZVBhT0p3Rm5KNHdvU2JxdjZKdkxGdw?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "P1Harmony",
+      "topic": "ALBUM_COMEBACK_SIGNAL",
+      "title": "WeverseP1Harmony图片 - P1Harmony 10th Mini Album [BLOW UP] JK V3 - Weverse",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcVU2UzVVSjg1UFdfc1BxVTZDZjNkcnpzSjBjdE5TSHBFRDg1TFRBY3B5RlNOOEdRUkYwUHBqd3ZoWFk3a29JMTZCaHpObnlBeEJWZ2RDaElYb08wTEZwZ1RDTUN4QQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "황인엽",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "JTBC 수목드라마 ‘조립식 가족’ “함께 자라면서 마음도 자랐다! 황인엽·정채연·배현성 출연” - 한국강사신문",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41azNLNnFkY2p0Wk9HWDMzd0ZCbkthVTVWaWJ4YkoxTXlYeVVNUnJRYU1reTRLUEs3VEtTN2xiU0RscC1zNFcyUWM4S0lweVFYTU1qdFU1TV9wdnpkZ3Q4UlR0VmtqS3F1STZaUkZ2LTU?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "황인엽",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "혜리, 아찔한 촬영장 비밀연애..♥황인엽 짜릿한 키스[그대에게 드림] - 스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWR6M2NKamQ4VVkyZ1hmVVBHTG5WSi1tOWRuRkFzZEZjTTEtamp5cVdEbzd2YmNNYWFLclRjbmhMMWh2bW1NRXc4RzFHT25FMnZmcHc3Wm1IN1ZwNUlhSUMtQnE0Ymk5RjY5VVY4ZGtRTkVvcnVGLUR5MDd1N01GcVd3?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "황인엽",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "황인엽, '인간X구미호'서 데뷔 첫 악역 도전…삼족구 '삼이' 출연 - 싱글리스트",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bHYzbHRYRl93N0piejhGRzNqOFBDV3JpUmlkM2k5c0FTVEItc0FjN0l5bGl4Yk9OcmRMLTdfclZWQzBlQVBwSXphOGF2MmtuMEpCSHlhNnFxbkROeHctam1BQ1ZzQQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "‘모범택시3’ 피날레 앞둔 이제훈, 2月 데뷔 20주년 팬미팅 ‘Our 20th Moment’ 개최 - 조선일보",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkFtUEFCbWZNWkNIVHJ0NmM3RjRDZ2NJM051R0FSY1FyMm9lTlp2Wm1qQVVycEZobFJmcVluOUx2ZkZQVkhkUVFITmVxUVVhX1NYOXZxYmNfT2hxZ2pMZHhvTnMtbXA1cHpLVF90aU5tY1hVcmQ2dF9xa0VkT0hnc3BORTdiejZOSER2TkZHdw?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[공식] 뇌물 스캔들→괴짜 사무장 컴백… 이제훈·하영, SBS ‘승산 있습니다’ 출연 확정 - 조선일보",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmFLX0VmMTlDYXllbmdDREZKWGo4elhkdGNLMXEwZmVIaGM4WGxja1d3ZThQRl90djVNMThyQ193bXdySE1RTk43Z2IwRDhBMDhWN0x6NG1WcVRtcnhzc1dUY09xbjI2UmlhWUMzODRIelF6UjVybGM3c2daY3JOU3JVTUtLM25VdXdWYzI4cw?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "이제훈X하영, '승산있습니다' 출연 확정...2027년 편성 예정[공식] - 머니투데이 - 머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LMm5ZanVpNFc3Q1E2RktyYm11enNoUG5mNEVUNGlNdTBwTERLb0pRUHlSbzYybUZMMVdPUmNhNzRHbnU2ajJIUWdVeUIwSVhjMWVtOEpPeXBRYUFHemxvV2hwcndveVRtWlRaQ2RCaEJ1YWfSAXhBVV95cUxON2hTb3FkU2FEM2J2bHBIdHZtSW5OX0toeHZiQ1VtQTdlVDYyQml2WGl1Nm5PQUVadG9OMmpmMHd2SUcxWUtMLWdrUkxHZ1dxX2l6LW5WekJHUy16UGRHbmhrbUtBSXd1UmRFVUZxQWhtWnpucEthTDI?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "표예진, 데뷔 후 첫 팬미팅 성료…이제훈·장나라 게스트 - 더팩트",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yR29rWFc0amFCQi1UTGs3YzFfYVlpdTMzMGM1TEhQRDlleEN0QmRhSWtINFBFV1UzNEhUWkp3bDloanlsdkJwOUExbEE2SFU0cFlvTmVUTkZJWTAz0gFXQVVfeXFMTXhfeGE4UEd0eU5hZ1Nqa1M4eGdDY0czeEk1YkxYRS1jbFFjRXFaLXJOXzFtNUx4NzB6QlcyR2I0TDVOTldHbC1KNWxuMjlYRC1lSlJyanIw?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이제훈, 데뷔 20주년 기념 팬미팅 개최…뜻깊은 시간 예고 - 더팩트",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWRGpoQ2drRV8zeG5NN1l4R0lIN3VyY3BYVFVONUIyUUpfNjFyN2dkODE3N1VHZUtySzV6RE9iNzRITWdsUXNDX0E2MmgwZ09nTXp1a2lOX3hCOHRY0gFXQVVfeXFMTlQtR19scE5FQVhPLWZPbFVXc1pFS3VLb1FfS25CRmh6cm9uRm9SalU3ZzVzTHE4NmhRRkRDQkZ5SV9sNDlBaFRxeHRUcmlCMndCeVZtOG1R?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "고경표",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "‘음주운전’ 고경표, 팬미팅도 취소···“실망 안겨드려 사과” - 경향신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HTExHRXhCaW1heVJkMnhPSkJlRHFCQmxtVEpQWE5tZlo3LXBqMUlTai1BbTJ1VTF0Zl9uSm12VVRXX2dmb1F0Q0R6YWlvSTBWc1JPSjc1VFJGQdIBX0FVX3lxTFA3UG5ldGVoeWNMUFJhN3hoSTNmdEd6UmtNOEhSdHBJWHVDMzROTnBrUUpieVdzdmpDMkZhTWFrSFhqem5VTF9MeUFzSy14RUFTUV9RZ2hqTE9pVm84Wmpv?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "공명",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "한효주·공명, MBC 야구 로맨스 ‘너의 그라운드’ 출연 확정 - 싱글리스트",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vcHBXbm92QzE0UEdRNWtGWV9fVUlUMDd3aUdQRURXQlp2cFhSWGtheG5BWTRmYzRtaXhELVZiQVlzV2lNbmQyejNzZ0xJdWFZU0tGamdMMVMwNW1zeVJMU25aUGIxQQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "윤계상",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "윤계상·조진웅, ‘태양은 가득히’ 출연 확정 - 동아일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPWDZfWVl1ZjE1eWo2c2hHdG53Zm1vNkJzQ080aW5YaFdERUZISlNGZm15UmJmTUNjamtSMnF6bHhiUUdzWVREelpnelF0dFIzaE4xbDFBQ042THNVTWR6TlVNTE7SAWRBVV95cUxQT1g2X1lZdWYxNXlqNnNoR3Rud2ZtbzZCc0NPNGluWGhXREVGSEpTRmZteVJiZk1DY2prUjJxemx4YlFHc1lURHpaZ3pRdHRSM2hOMWwxQUNONkxzVU1kek5VTUxO?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "소설 ‘아가미’, 한국 애니메이션으로 재탄생…정해인·강하늘 목소리 출연 - 씬짜오베트남",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IbmRTZmRQZ3FsOFpSaDlyNmYzNnY1SDdaRnVGYTlUZ3BFMnl4bU1VSHFPM25HUWVPNjRkWXFpT2dES1BjenJ0Vg?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "김혜준, 강하늘과 만날까…‘마인드 닥터’ 출연 긍정 검토 - 일간스포츠",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3QllRbkZ6MzAyZVREWVVjek85QkEyckRMY2hpenpocUlQTmJDaGJfR1E4VC15MUZ5djlKQUFsbXpzZy1qZkZKOFhfY1gza1p1VWk0anNXSzNwVFE?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "구병모 소설 ‘아가미’, 애니메이션으로… 정해인·강하늘 목소리 출연 - 세계일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByTEdERUluZUVTVWJGaGZLUXZIZl9fNWhHOElVbVUzVW5QY3FYcUVsZk1MY3NxRHFwaGs1cWxRWGdQTjVCNnpBRjBta2dOZFNnQ1Y5S0twdzbSAVRBVV95cUxNbGFheTgtd0VWT2JUS3otdjNTWHA0aEFJVW5vSDM5dk1ZNGpseFFYZ1RDLWw1UDk3Tl9aeE85aTdwVVMyT2RrUUI4NlAzaG5wQ0RmeVQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "강하늘, 목소리 출연 소감 전하는 진지한 표정 [포토엔HD] - 뉴스엔",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuMXF0Zi1Ya2xnNm0tM2pVdlRpTjFzVG5hNHZFbFVJdWtqVmplZTByS25nMFRhNVBDdUhhWXdDellhRGJyUEhSaWtzd1I5ZGlMUGtoX1VQU25zUEFhdFhKSFRiSFVQU3c1?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "강하늘, 목소리 출연 소감 전하는 진지한 표정 [포토엔HD] - 네이트",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40RDAtalJYNWVzV21ZU0lWbk11V09tX3F6X3pJQktWckVfMzBrb28telVaNDhiQjJ4aXAtdGUzdnFfUmV4UzNXT1JSOGxLZW5iVGJz?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "강하늘, ‘아가미’ 목소리 출연으로 인사 [포토엔HD] - 뉴스엔",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOdnRPYWRYanVyS0xCVWpxMHlycTRXVUNraGdTM1E2bEhYanMweDdoQzI5MXZhT0NXU1ZpR3U5Ykh6NnBwVUVvZHdNaDVBNTNoYUlMQkNTb0tqR0RTTlh5aU1KQVUwb0hK?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "ACTOR_ACTIVITY_SIGNAL",
+      "title": "[단독] 강하늘, 정신과 의사 된다…의학드라마 '마인드 닥터' 주인공 - 네이트",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MNEo3NWp4UmIzaV93dlo3NDVlblREb1lfZGdKTmZ1MVN5cFJ3ZFdnajdMYVpwaFppeVhFd2NUbjRVYnRmY2xOSjBCblRMSS1xeDhZ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
+      "title": "영화 '아가미', 정해인·강하늘·이청아·유재명·김선영(뮤지컬) 배우 목소리 출연! 1차 예고편 공개 - RNX뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0WUg3clVIT1QtYVltVkVYQnJtam50Qno1em41MFQzM2VsVGVNS1o1bDJiZXh3MUtfOWJBMTYxNnNNMndJU2VYanNXTUdpblQ4UnVaVVlyNE12QkV5V29TLVlWZw?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "‘마인드 닥터’ 강하늘·김혜준 캐스팅 - bnt뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2ZzNyajF1NWVzcEJNNlhuVzhKa24yR0lucW83Y01FSno2bklyNk9EcTZ2aXhwUlhnLS1RVXpJTVZUSXFTYWxLamxmNF9hNERYek54ZElkS1A3VVFCTGJQbENZUF8?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "정해인·강하늘→이청아 목소리 출연 ‘아가미’, 9일 개봉 - bnt뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kT1dLZFlxWnMtUDJRVC1YNUJXeW9PdXZhU1B6ZFIwdUc0bEFUTkZGVEhLYmtrSzQ0aHptUWhRemtycHB3OF9GYUp5dGY4c00wUUZMSnFNck11V1pFZ3psb2VDTlk?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "드라마 ‘동백꽃 필 무렵’ “진짜 사람들의 이야기! 공효진·강하늘·김지석·지이수·오정세·염혜란·손담비·김강훈 출연” - 한국강사신문",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DbUdHRUQyMmh0NU9SOFNUTTZBenZESDI2OGQybFVxSjc4N196VXh0UGlTdWczaDNrSnAzRWdEY2tmZEhxeGV5Ti1RZzd2WHNGX0R4TWJUa0htZTl4YktZMW90emVPNnFTX2Zpb21tYkE?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "넷플릭스 드라마 ‘오징어 게임 시즌2’, “황동혁 감독, 이정재·이병헌·임시완·강하늘·위하준 출연” - 한국강사신문",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SaXplX3NER1VZcHZKS214S2ZTRG9ISEFzamFpRHdZTTYtV3JjX2M3U2pDd3dXV05YejJ5bmhNdHZKZHlCRG96MXdFNGRBeHFZZnBzX2JwQUc0SjRiTk9mU1JDTUpXV2ZjbHQzenZxTE0?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "영화 ‘기억의 밤’ “진실을 찾아라! 강하늘‧김무열‧문성근‧나영희‧남명렬 출연” - 한국강사신문",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYRFlzUUxnUFFWVlI4WlhmekQ3UTlzLVl1MWszendwOVZ0dGhINWlFd3VJTDBNNHJtc0Jka0ozSW1SUkN6MWZ1X0k3cW9KNVRkZGtic1FRRERpUmpUblpRY2ZNR2VjR2JqZXdjWmJTY0M?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "박보영",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "박보영 닮은꼴 이성미 딸, 한복 입고 런웨이 “‘내새연2’ 출연 이어 엄마가 통보”(꼰대다) - 뉴스엔",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93emREcm9Cbm1xck5xdm9RWlF1UnQyT3FFb2E4c0ZqUmZIanlMQnM1VTdlRGVzZEFJUmtxX1N4cFNzdFpSMVdhVGhNaEZqSlBsNWZvV29WQ3NIVXF1SUt0S01IQXVqX3pI?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "손예진",
+      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
+      "title": "'현빈♥' 손예진, 수준급 요리+살림실력 공개된다..'냉장고를 부탁해' 출격 - 스포츠조선",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUNrczE3VUs2c2dkR29CSmJTTU5DZ2E0a1JTWld3V0FHVXpjVnF6cFBYUzV2VGtOWVRJdzBsSE1sVk5jVlVkVENpaF9BTTJydVhqNHZqWkxvM05PcDVTOWVRQ2xTcVZGXzdnWHhQR0ZlQ1o3MWhZbjhkVDFHdzVVQlZNdWU?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김태리",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "“기대 크다” 송중기와 김태리가 ‘승리호’ 출연 결심한 이유 - 민중의소리",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ROUlNQ2k3VXFVb1dkMXNrSVZaNG5OandpNUNCVEJoSTFRY1hjcHM3aEZ0ZHBOVFNlcHZVcTM5dzlhY29wTkZDZlJHbVJRZURY?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, 日 팬미팅 전석 매진됐다더니‥굳건한 열도 인기 - 뉴스엔",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56RjVkM21BaEFXWEMzVUJCYjl6UnMyWkx6U0xrbEU2eENFOFk1UHhKUEp3SGxacy1PcmdVUVlkWWtQakN5cjRxbFU4eTZMT3RzWGZwNEdrXzhsY2QxUEZWSWxCZDZpZ00z?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, 3년 만에 서울 단독 팬미팅…아시아 전석 매진 끝에 ‘특별한 만남’ - mhnse.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oaWpqSUpyQmRFdmtlNXppNUI4OGVrTk9aOVY2cUpXMkN5WW9TcVFOLXd2WTVScXhTbERrMUI0dGV1N2RCYzVrVm44cktuTFNKaFpBdWdCYWl6dXpYV2VJb3hkQQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, 3년 만의 서울 팬미팅 \"반짝이들 행복이 나의 바람\" - 팸타임스 FAM Times",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuRWc4SzNYVTAxLVFwdFUyRnBMZEhid20wZ1hSLTBIa2VtY3lHODNEZnB5c1VsM0hBQktoUlRJQU9lNl9ZRkdsZUV0YzBoaHJqOV9iakhaVy0zVTBldVFXVVRleC1pajRqSjBPV0h3?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "수지, 7월 서울서 아시아 팬미팅 투어 피날레 - KBS 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbXRSMW9vR2haOXZYZURYQXEwM2xjMjZ6Rmxqdzl1WmM2TmlsR19mR0twcTN4WG1yakRoMktGMmxUWm5ULWgtcW90ZGl3eDJyYV9raUlGS2pvWUE?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "박서준·수지·아이유, 영화 '리얼'에 카메오 출연 - 연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SSzNtTVhjS2VDZXRKdWhjbXhRR2hERnIwaEtUVHRPUzdjV1VCYWZVdEZsMHpTWl9JWlJnTzlLWFIzbzVYclJrSFc4TFVjYzBib0Jra29CV3ZDSHfSAWBBVV95cUxPXzRiN1ZlNWQyRUg3WlVZbktBWUQxUGFqaGU4Y1loZjhkalliMVhTRWNIVGluUVA0SnNYMmlsNjByY2M3aHBJOFQ0MG5LRXhRdDI4a1UyZFhOMXAxOEZuN2Q?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "수지, 아시아 팬미팅 투어…대만·홍콩·태국 간다 - KBS 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0U3RHVENRUFZuajlmRFdCSjBPVS16Y0FiTm9VcGY1bi1uTlppNm5XRjlaMTc5Q043MjJ2TXl4Slp6MVFvdER5Wm12U3VtbUZ1ZU9ySjF0TWROb28?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
+      "title": "싸이, '흠뻑쑈'에서 9집 신곡 공개…수지 뮤비 출연 - 연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZRXpManhwanQ1akJiQWswcnFDRUNqNTh2TmZ2SHJDUlZFVEdXT0lfVHItX1FzbDVBTFhrTTlIMG9mX0VCOGx0VjA3VzJOYm93bUhPU0xWWDlkTDjSAWBBVV95cUxObWlhamJkUERFVUxPbEZ6cmZfZDg5aVBDdGtHYjRQR2tFMHJjTVBZOFMtTXEwUWFITzQ1VzRmeDBjMHEwaWVheVdnOVJ6UlJyLTFCSjI5SUlvaVQtNWNxTks?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "이보영 ‘스타트업’ 특별출연, 수지·남주혁 만나나?(공식) - YTN",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hLXFaaGpBdVR5RFFneDhSbU8wMXNBQzUwTzNybHlOQlJmZVFKY3dObG5NbThNSGRlU0J2eHhOTGdvQ3RYY2hTdjlBQXktTEpPQVpZaGQ4bWNuOGEtcGc?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "\"놀러 오세요\"…수지, 데뷔 후 첫 팬미팅 연다 - YTN",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnOFVieWNUMW8xV2hSd2JhLUw4NFBBczd0WXU3N2thb1cwTG9PeDJ4alVtOWJoSW5GNE1QN0ZiV2JJTWZVT0U5QmpQMkt0YnZDSE1NdDMySnlRODRDNVE?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
+      "title": "싸이, 오늘 ‘셀럽(Celeb)’ 뮤비 공개…수지 출연 - 동아일보",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GbFRXSl9wUVpMZWFfNVJtODFCcV9xeTJJMkUyNnJ2UjdVOWZzWWxEUENEOW8wZFBTdVVQR0pHRGd5Z3VwRFczTkp5QktwQm9vSzFxLXdmTFpqSFl4aF9kbHB2VXQ3TUhMUXNpRkZDenNXU2VBSUZBdlluaFQ4Z9IBZkFVX3lxTE1kcTRUaWoyZS02WDYtQWZUc21TRTlrUFdYQjk1ZVlnOU9ZX2o5aGFuclVDWHhyUU1ZNFFUekFXMXZFcjViSEx0Z0ZJS0dDQXJieThxSEE5V1NfM09BMlhPVDRVNXJFQQ?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "수지 맞은 ‘힐링캠프’…최연소 게스트 출연 - 스포츠경향",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zTnFKUmd0MWpQSS04bXVTVkh3ZEtITUdrSm40cWVtV2Y5QlZRV3Z3b3hzLVJ2Y2pJYVhWUnZaVG9OeVRUZ3dIazdZcEpLMTFIQjFfeFVyMEdaYUxoRWfSAWNBVV95cUxNUFBCS3BHN0lQNF9pVk5QWTFJN1o0VUxsUmE0RERweDhhdWZqbkU2YlFtUlRURjNFYzZhVFJNLWJiQWVUeXV4UGpBdnJUZnZXbzhjdG15YTJHTDkzVDFnR1IxWHM?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "'너목보' 중국 수지 출연…\"깜짝 놀랄 만큼 닮았어\" - 중앙일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qd2pNd3lKYTBDRkZObTdBVHNEYzVXNFpLUVg4bm5kN3lnRHlsdkFUd3VMZnBBU0k2b0cxS1lReVdTdWFLaGlyVDRNMS10VXV5NVhFZ1Rn?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "\"이런 얘기 없었잖아\"…김수현 '리얼' 카메오 출연한 수지 발언 재조명 - 뉴스1",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0WmwxR1J5NVJRR1dPWE5mcGMxaXlzT3JTUUtUX2RycnE3OVY3Tzl6ZFBDQkJoeW9jU0hQM2hwUjI0R0VzRVZKZlJsZUhzaUNBNVcwYUFnSklib1BRenduNWh3?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "‘배가본드’ 수지 출연 놓고 말말말… ‘페미니즘’ ’청와대 국민청원’ ‘연기력 등 - 국제신문",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHBNUHIwU1FGajlhZnU5YjlJVVdFTFJxaXdxeFVmTDYwRDNLUU8tR2Y0Y3JENkp0T0hUMmkzdmZNbTBuVXRSSDdHOW5PVEl3cDk2TWlPV3JDZ19qMzZ6U0JTWlFrTGlDc0kzOXlxVTlKVkF2dno0TXh3Zko2R01DUkpRelgwZ3ZhZzNETlRR?oc=5",
+      "discovered_at": "2026-11-29T14:27:17.748106+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
     {
       "artist": "이준혁",
       "topic": "CASTING_PROJECT_SIGNAL",
@@ -7551,454 +7999,6 @@
       "topic": "MUSIC_ACTIVITY_SIGNAL",
       "title": "Xdinary Heroes (XH), amplifying anticipation for new release with preview audio - 스포츠경향",
       "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZNWxVZ2hqcVg3T0RQOGlSU3d4VVA5SThKYVFuLThlWWprRWR2dnl6TDJLQlZCTkFIVWJDek1fZkdEUExUN2hfc3BDU2l6VDBPRko0RmtjTHhseXZFeHdzVEF3?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Xdinary Heroes (XH) amplify comeback buzz with a distinctive new-release promotion - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DQW93Z0dzSjdfU3RVTmFxY0s0Q0ZKY01DcC1wX1c3bnB0SHV2UG1XbjhPdTktMWtrLXVYM0ZPUndqT1pWQmp6cFc4YXk4YVhIYUVEQ2dJN3JXZWxENTM0OUxR?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "엑스디너리 히어로즈(Xdinary Heroes, XH) 색다른 신보 프로모션으로 컴백 열기 증강 - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lTjN3QU8wczFObkNoNjNuYm0zVkJ5WS1IODZaNkdtTDZDNkJGeXBMYzVBV1haZkJkSmlWMzJ1cGtOeWxGRlY3NVBZQ2tKSDZfaXBMS3F6YXNJVmthbWfSAWNBVV95cUxNTGhicHZ4WUFnWXM1UUI1eUdlNEdPb1RyMWpMUV9UQ2dCTUFWRHg3OVRFYll6YmlrUFZHLWpBUDFycjByd05WSVN4UXlta2E1Q0RnVWprM3VnWWE2VnR3aUJhdmM?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "“청춘 = 누구나, 무엇이든, 다양하게” 엑스디너리 히어로즈(Xdinary Heroes, XH), 컴백 타이틀곡... - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FYkM3V0Y5SmdfYmlDNnR5SVNaQ3B6Z3lJc1M3djRfT3ZmWXNzZTN0cXI0ZVgyT3F6N3Z5aUtBV2YwZHFETVFlOGI3emlTQU9NVi1zdWljMUZLWllzYlHSAWNBVV95cUxPM1A1N3lHTEwzMnZyeEFpNlJqeXZyYW91NkJjdmlvMnRIQUd4Y0lUZXJhQkpoTVIweVlFYndIRTRqLVpId3d1S28yTHc4dU5LbDNqTzJCRjJuLXlJWlpIYXlIMHc?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "엑스디너리 히어로즈(Xdinary Heroes, XH), 새 미니 앨범 콘셉트 포토 선보여 - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaV1F1LUNaUnktcTZJOXB0bHNvcFZPRkxlZ2MtcFVjcDh4bDJvcXE4OXItZTRicjVjT3lacE1DVno2VGxRVXE0ZmZidktfZk1IQ2QwSW9HM3FqM1BRaXfSAWNBVV95cUxNZnUxbnRwOVdpSl8tSmhuVHhpTUdpNjVHSjBTTEIyeHdpQjMyZDVZdlpYek5MX2VSa2JtaGU4V2VNX2RfZFBzWGpSMkVkOVR3c3NRdGFWTXRCRWFjM1AzeFlISXM?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "엑스디너리 히어로즈(Xdinary Heroes, XH), 새 앨범 ‘IMPULSE’(임펄스)에 대한 진솔한 이야... - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpZUdhVGxPU3ZJR3VDTnJBUEFoZjNRRXJ1MVhsTlZWU1NwTnRKVVpxdzBqd3lpRWRMLTJ1blV4OHp3T2J6bUszWmxSN2EtdnE2OGJFRERuNEFpb0tMWmfSAWNBVV95cUxPajNmWDRER0NIbVNJWUxNV25SSXJWVEpodU45elBaVlJlelJYUUR5cm85X0pnUUxCNGRfUHZGWDZFa1FBWHVwVTUxZmtkWEl0R1dsSDNiRHk3aFdkZ21kbjRXdXM?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "엑스디너리 히어로즈(Xdinary Heroes, XH), 새 앨범 콘셉트 포토서 나른한 록스타 매력 표출 - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRzJiRnlXdThyV2kzUXhKMmJWVV8xOUdQQ0dobDZrMkNkZ0hKazN6VkJQUmhYRk9zWnFGbENkQjhtcWU1WEpWMk1oMXVEXzhZZTd5aUFRWGlMdVRYY3fSAWNBVV95cUxNdVM4UDgxV1VNZlg0dlBKaXA2U3N2R1FaM1gzYVhSOHRyWmgzVWc1QTkyNjlWTnd2em5IUWhUbURjbEJDMWFxZ293ZjVSd2hQbS11UXIxMzcwNHlPTU5iRTdjWDg?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Xdinary Heroes (XH) showcase a languid rock-star allure in new album concept photos - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQ2NlckZpMWdQb2UyRjBET2JsQzdvNkdsS1FsTHpDU240YUtUNmdSd25XbWFDMUh0cGxBa0daNHgzYXdUb19xTDdoTWJfQnhFM2pCMGhnMW5QZ19RbHR3MU1B?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "“Youth = Anyone, Anything, In Many Ways” Xdinary Heroes(Xdinary Heroes, XH) reveal music video teaser for comeback title track - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6S1c1YW85T0VySVliaTNWbnFNYlZIM0MzaWV0WFlLSlRPQzAtT210VVNrWmFnZ1dGdGh1cEUzdkllbHBEdVZyQlp5REJFMTF5YXQwTDRMNElHbXdjVW91b3Zn?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Xdinary Heroes (XH) share candid stories about their new album ‘IMPULSE’ (Impulse) - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GZUhtSmhuc0Z3dGV0SGdlRkZ5bHNTT1U3MDhXZnpzRy0tWjBDd0d3MUpUd1lWdDhfMk1vMUZIdVBQLXVRYk05UTV1cDZGTEZHTXB6UTZYaG4wYUlfbFVHbDF3?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "엑스디너리 히어로즈(Xdinary Heroes, XH) 신곡, 악기 연주로 미리 만나는 콘텐츠 공개 - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CV0E1X1hTZm9jNkZpeWotZTRucURhRV96ZmZUVmRtZGVuYTVRMEpBc1B4emxDYUNtM1ZSSFBIalc3V2tjcWxhMVdrVFB4ai1hUjNkZkJ3VWtZTXJGdGfSAWNBVV95cUxQc21URmZTeHVOazRUUDVSSG82MXFfMzNGMi1fX2FMMXZyeGphd0puNmVzRXpaRTRmMTZONW5OTFlEb3d6Q2hUaGY5elpNSEhwRjY3cWRVSkJUNzZzY3k5ZDN6YW8?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "‘Comeback’ Xdinary Heroes, ‘Voyager’ MV unveiled - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2OTgzcWpMbUpjbkJnZzdjcF9fOFNqM2M5d1dzajdERjZLSHRWMDR2RkZLSmMzWmZkdy1sYnlmRGstNllGNXdiY0xnZml3bUJrQWRjcldXUk43X0lQbGZkbFRn?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "“The Intersection of Diverse Genres” Xdinary Heroes Make Their First Comeback of 2026···Title Track ‘Voyager’ Music Video Teaser Unveiled! - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1WFMxcS1FOWx5djBzRmREdmFaeFJSa3pzcGhPMXkyX2VSeWlnemVLejc5WEkzZncwbmtSanlQLXd4T256bEJvaTZXNTBmU2o5MDNwVWtXYnJRN0FYUS1TZHJ3?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Xdinary Heroes zeroes in on first 2026 comeback! Reveals scheduler for new mini album ‘DEAD AND’ - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rSlFYNlMtT0FZWlE4eDU4R19YeUNPQ3RBUUl4WjRzRUY5RDBPOGJRVTRheHplTlROdGlJQTVjV0ZIWGRDbEJtakViV2dHX2pyb1FMWmhLTk9jTk9PWlhaUFFR?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Xdinary Heroes, comeback title track is ‘Voyager’!···Tracklist for the new mini album ‘DEAD AND’ revealed - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50aF93QjVOdWVWa0JQWXhRYWJESjRpOU1nTlFvdXBzX1dTaUU0cnRoQzhaWS10cUtkZGdsYWRlNkNSRUxNOWdLaDNkdlh4UWh4MWItNDVmc1A4WmV0RGxtSlpR?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "‘Comeback’ O.de and Gaon of Xdinary Heroes, what are these visuals? - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SNnhJRV9vM0tWNkV0WWlhaUFUNUt3dEJoNGotSjRUZ0Q5NHhSTHVVZ3RaOTFkQ2Rlb1d1Rm5CTVNPNWhjRmJhUnMtTklraGRyazl0bWJFZW56R0JZdUk0R1hR?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "“다양한 장르의 교집합” 엑스디너리 히어로즈, 2026년 첫 컴백···타이틀곡 ‘Voyager’ 뮤비 티저 공개... - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jVlhSTGFqMzUyZFBiV253UUczdXNka3VNejlYZWx1QkNKYkZLT05QWERsMWhIOHhRWWhsNnpyU2dSR3kwdC1hUzFSQnNybzhlQW5YeXpWT2Fhb0xfMEHSAWNBVV95cUxNWVA5MDFrQ3pWR1FyaUJpckdxc3h6OGZqVFgwdlhlMy1FanFBTzBvc3NNS0VrNTdpSV82N05fSDdxQmFFdTZ4ZGFZV1g3bDdwSnltaFhDRVlVWkxOLXdqUmxTcXc?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "Xdinary Heroes",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Jungsu and Gunil of Xdinary Heroes evoke deep lyricism in photos for the new mini album ‘DEAD AND’ - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YV3FmU2pZd3Ryazh4SXJXMnhWRVJuX0pMVTY3a1RxbVQwbzZheUFMSVdtS3JsUE0yNW9ab2xGSVNhRFJEV3IxejhhQVBEQUl4NzFaaF9XUHlwbjRDbm1BeGFB?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Nayeon of TWICE once sold 280,000 on day one··· this album ‘plunges’ to 100,000 [Music Scene] - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kbXlyWWxVTElBODhBZHhoZVp3eE56MFhBcTJCS0tVUkxpVU9Va2gwLUctTTA3QklzYWplZ1dNdlJCNmRnamY2UHh6aHNLcklNYVRKWUlDME1kc05WZW1JRHF3?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "New single ‘NA-sty’ Nayeon of TWICE “Presenting a new kind of Nayeon-ness” - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOZnUyUWxiTjRZenQ5UEpUN0tiMk1tNktObFloMnRQaXZyVlB0NURSekVkM1RwOGxENEFUS0EtNFlnVzdQSHRxNnJDaEkzb3RSVlZKMkJ6dG00ampWT3N5ejB3?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "[COMEBACK] NAYEON(TWICE) ナヨン 나연 - BABY ANGEL [Music Bank] | KBS WORLD TV 261127 - Howl.Link",
-      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XV0VUSTBnYlpTSlZiS3JYamltbXV2VERTeWJYVmVhRVQ0RXI0Y29fLWUydGY2NWQwUnIw?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE \"Be as ONE (Korean Ver.)\" Live Stage @ TWICE ＜THIS IS FOR＞ WORLD TOUR FINALE IN SEOUL - YouTube",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Bc3JRYmRoN253a0h3eXl1MWhwZ3VUOFRoZVEtX19HR1lnZHdjRTVIR0gtSEs5bmd0blhIMGhJeUpHZnpwZTlwdHYzWFk0NWpxNEZJbUVMS1VrV1hN?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "트와이스(TWICE), 트둥이 보유국! 월드투어 전 세계 44개 도시 81회 ‘자체 최다 규모’ 기록 갱신!(입국)[뉴스엔TV] - 뉴스엔",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKX1VvMVVOT1ptVFlIZno3SW9WUThoOThhbUdzV01MLUx3amR5YkZVMGNCVHlWWVF0ZkdYNkRfYVZqcVdITDhaTFdjbk1PdWRRY1RBTDhoM29CSFdrcUlxSUJnU2Zhd0ky?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE unveils special vinyl tracklist for the world tour finale concert in Seoul - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkbHdWa3VrTjNfYnFtSVBKY1RIZV84REZESXdnMFd1LVlGSFVEdkVkV05IT2NMb1BfamI3N1hGNUd1ZXlNVks2MTJtaS1MOXZYWEsweGFlckJOQV9ZZWZ5ck1B?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "트와이스(TWICE) ‘완전체로 유럽투어 출발~’[포토엔HD] - 뉴스엔",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81YzI3MkNfMXQ1WEgwZ2ZpRW90OUpXN3ByeWZEaVpwSUlGRE1lMkRFUGhDdU11ZkcyTlVVUm93NmtmOVJ6Mkc3dWdPMEc2UDE4VWJfdTNRVFZxMG96LWZEeGVtdlViZjZB?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE to Share Stage with Coldplay at Long-Awaited Korea Concerts [Official] - asiaartistawards.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1ekpnbXNrb1c4R2dfV2NueVdiUkdmQjNoOXFXS19LQUxMd0dSemxoZ0ZES0FDNHRlazhUcUlwODFSdjN4bXVZVHV6ZHdjS3dWWnZUQ2ZNNXNLX3RIMm54ODNna2tsdw?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "[포토] 트와이스(TWICE) 나연, ‘두 번째 미니 앨범으로 돌아왔어요’ - 퍼블릭뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3dXN2VWQ1aDQ0WEw4eVNsVUZvdkZ4Q0hyaTFVTWllaHNCaU9CUExXMUgtOVhPWFhVRjBIa25Nb0dfVzZqZ0J5Y05RYkkwOWJnRFJ1akY5WWdGTU4xN1N2ZzZJQ2NUSE9JbFo3UQ?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "TWICE Launches 'STRATEGY' Pop-Up Store in Seoul Ahead of Album Release - 한국아이닷컴",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90aUxVZXpaU0kzSkJtMDlKeUhkdnVqMFd5Sjg0Q2lqQ01sUEJXZVVXMjlzVjMtMHFJMzNRN29PT01OV19SdGsyaDJVSTEtemhSWXd6QUh5WHE4TlZKdkR4SV8xdUhoVVhrWXg40gFvQVVfeXFMUG1ua2puSnE2OHZsdVZOcTF1MVZOZVlZb2NDeWlsMS03Y1hFSlV5SUtPYk9jU0F5YmtWUWhIQk8xUlhJdExlVF9QR1laRkNJZHVGcldNUEdmNWJ1MGYxUTBOSTdKdWJNZXNQQkVIaHlV?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Solo single ‘NA-sty’, set to keep the steps toward TWICE member Nayeon coming, out on the 20th - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJYkQtTVVzWU8ySDR4QndITUFZb0Z3MS1oR1MzdGFVSGFYb05YbXRwYnk3akhtbE9fU3Fyb0x3ZTFYeVdWSEJJT1VGNE0yTVl4UHBzREZlUEZtSmZadUNMM1hB?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "251123 TWICE JIHYO ATM fancam [THIS IS FOR] World Tour in Kaohsiung高雄 - YouTube",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSSW1qa1BKbURMdU90bUYzUjFReUpWcHR3ZFRpQmhMNkIxU2p2UnBaMlQ0aWtsUF9QNHFZeXpEMjBpSk1rb3FoVHdVMEZXZXdZQkZqMG5RdG5SeVE3?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE Opens Pop-Up Store to Commemorate World Tour (This Is For) Finale - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FVHdkNlNjRWRLRjlNVHRFZk45ZnFlLTVOOHJQOHE0QWsyS3lkWm5QNWNGbjE1Y1dsc2prMnhoam5SM1BqQUt0OW00SVJRUGtCZXd3bW14WjZKRUVYSnUyMTBR?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE concludes ‘sold-out’ Taipei Dome shows with about 120,000 attendees···‘THIS IS FOR ’ tour in full swing! - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYZ0t5R3NQeEhZVGtwMDhYUkhxeXZnRXFLNWcwd0dQQldUWnBjT2NfOGtNbjc2azI1UWltWjVHZy14dDJ2YlNQNVVEVVcyajJBOUdyaGF0Vk1LWEJVc0FGN2JR?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE to hold a solo concert at Japan’s National Stadium in Tokyo next April···first overseas artist to do so - 경향신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hc3A4cEgyTERvVDVpUEQtVF9fWnNOd1RadmFxVHdLVVJkZTAxQ0QwWjlSY1ZsVHVsUk5IWTVtNlVtUDlxelFOYXM5RF9NWURhZFdMWWhRcWlNaFFDX0HSAV9BVV95cUxOWG81WEVhV2hGYXNGTUltVmF1ZHVSWjRaMlBHcUt5VzRiTDUxSDg0X1RfX2cyM3FCSWZoNnQ0UTlJNEtieURnSzRMelZWQlFTWVlRWXdhNjNHN0k4dXljTQ?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "MUSIC_ACTIVITY_SIGNAL",
-      "title": "트와이스의 새로운 매력 TWICE! 정규 4집 ‘THIS IS FOR’와 함께 화려한 귀환! - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PV2tIYWhTRjJNczc3M3JqTlRqc2thNVA0X3d0Mk42NngwSEFyUl9VT0kyc2hkdEoweVl6SjJ5SnhoVjh3b1VWMUphYXNVa085V3NWZHJuTkpwZHM0aHfSAWNBVV95cUxOVXROOHNLRXpIcjVPUF9DYnFNNXpSTUhLMDRnRDhhb0RZY0VvdWNzcElNTVFneWN5bWxGWEZqTTRCS185OGpkQ0VLTWV1WTVnZnFuU0sySVBrQlFsSEZEYk9MZVE?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE Concludes Concert in Osaka, Kicking Off Fifth World Tour - 한국아이닷컴",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRkFpdFpMcGtjRk53WnhvUnBMcVNqZ2RtNU1Ldk5DMVMtQXNSdXFXVEltc2c2NWhFUTUwLTZtbzN2MXBVWUFwOFRidDVyNVNWYXlubGtMa0NaY0liNEMtT2lwbHlxR2RPMXNZ0gFvQVVfeXFMT205VHluVExtVHF5ckRLSGhlWE8tcDF3a202ajYtMC1LMjBjSDE3T05ldTk3X29HZE9OZk1WQ1N5NGpPSXNjSWJaVXA1eEdOUzd0T1pqa1Jmd3VrbjZqWF83YnUzVUFyRU9uTE5tMzhF?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "TWICE to Release 14th Mini Album 'STRATEGY' on December 6! - 한국아이닷컴",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yUjVGN0Y3ZTJsUW4tRXB5d1ROMGJnWEpjc1lCaXNaTERTb0RMU3JvMFVwZzd0ZVBTSlJPSzAwUmE2OWttQ2U4dktuU1JDUjNZZ2ozUW9fc2YzN1ZEZUhLcXhJdzh2RVR0UFln0gFvQVVfeXFMTXk1NHRTZUEwTzROWlJaRzJvOXluaFljdDdZNnM4SGxxWmkyQ3FyZGxFRjhncGpjbjd3SlNDZzc5V2FvNjlza2VMaWtZUE8ySXFqeGVDNVRlbjlLR2MwODZvWlBfOXhjWENqMU9UY2xR?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "CONCERT_TOUR",
-      "title": "TWICE Complete Successful Concert in Seattle Tacoma Dome - 아이즈(ize)",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFVzVRN0M0d0J1NXcxc3g3dWJkSG5VYlpaRXgyUkNCeWpHMWJuY0RXRXN4YWNqa205SGM2YXl2cFh2TjFuemdxUGlwVkxTWFdDaVI5a0FieHl2Rm9zbmc1ZUJWVURkQdIBakFVX3lxTE1HbEU3Q1RoZTBKVVMwcUhDcEVGTlJqZXZ0R0ZuNEFaaUwwdjBvQkxVZkVWYldHWW5YcXhYOXdOeUxMLXZ3Ni1vUGh6ckkyNHc5T2UyOFAzN3BaZUg2RWl2SG1FOVV2VHFkYnc?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "TWICE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "TWICE Opens Pop-Up Stores in Korea and U.S. for New Album 'STRATEGY' - 한국아이닷컴",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQkM5Z0NmUkNRLXBEQ3IwR1VCM0pLTTVQbmVybTVoeFJRVFdXT0VuMHFRVlY3d3BiWk9jWVA5Q2tTTmV0VUJMLUxwUU0tVU5ISXZDd040Zzltc2tJTEdIQ29wdFR1eHVtM3Vz0gFvQVVfeXFMTmFUTGVBQW9YSEowRlpPbnU0OFBDc2w1eURmUDFoWUpJVmtheDZ6M3ZJWndvNmRteVhsUEtDMkwxNGVhd1V5OGtvOWw0eERSVFdNUEViTUFPQVBLTjVBWmhUdEctOUNKZnQ0MFpjWDlj?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 영케이, 8월 인스파이어 아레나서 단독 공연..컴백 열기 점화 - 조선일보",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbkE1YnpDU3dnbnhKb3dXQVBQRmxFdi16ZW1NdEVxVXMyU1FBcVZyY0ZFSmhvS3VmQVdidm1WWmMtNU5LczhVRzNobzhEY0s4aUR2d2tBSnVWWHRyTHk5dDZfZU5GT3RYazNNcEJkTlgzdzY3My13NUxWYnl4ZVlWWW0yWjJBSVBtV1E?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "‘솔로 컴백’ DAY6 원필, 타이틀곡명은 ‘사랑병동’ - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UelBOamdJZXBsOE5wY3B3amtxZDFreWRYeWxDQnhKek9KSjYxV1Nfc3NESk8tbGRUQTl1LXBfcVNFQW8tdGhERzBPdU9kbXlVLU5qeGJMLTZOenNhd3fSAWNBVV95cUxOSUxxVUtwZ25pY08zMEVsWGpSbmgwXzBsaS1va3JNdUlxYXIzejNoVW5iMndtQk5zM19tSjJUVjl4V0xBNE5mc09LaE0ycjktejJMLWQ2OXdBSF9WbEdNdEJSbnM?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 원필, 30일 첫 미니앨범 발매…4년 만의 솔로 활동 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSNzRmbXA4UmZYNWx6U3Q3N1ZwR192Y1Z0VzZKNnRKMzdXTHVSeFJiaDV0NWJ6eXZrV25oTkstNVhrUHItZVEtMUhGVndwT1B5T1djMVp3TnBpN19iUHc?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 Young K, 두 번째 정규 앨범 트랙리스트 공개 - 내외뉴스통신",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUU3EwSVNNdnhZV3hqVTNXV3J3VHZoa0R1VDRUeGRzaW55RnNVWG1taVJsc2FzUWR3ZW1GbHA1TnVmZ2dULTU0T3hHQTEzWXRlNzJja2ZnSllyN21qWlZYRjN2MWNlYlNzVF90MtIBcEFVX3lxTFB1X0JDS21tTF9ya0ZKd1loeXduWl9TM200NlVvY2EydlByVVVaNUlaRm1La3V4M1BnakVPWktpQUI5dlhQdDBuX0NockNXVURJLXJOMlRiNzJfU2llRWR0VC16N04wdjMycEY0Z3FzSHM?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 원필, 새 앨범 ‘Unpiltered’ 추가 콘셉트 포토 공개 - 매일경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rUC1uTFpmNHc2RmNPS04xblZvRWxTb3VpVUFRc1hoLXVJNWNLdm5YQ1FWVlIzNzZ6TXNsaENEMUNYZ090UkE?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "CONCERT_TOUR",
-      "title": "DAY6 원필, ‘사랑병동’ 솔로 컴백…5월 단독 콘서트 - 비즈엔터",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94WUNsQXprUUpNN2VSS1BiOXZjam1NVnNoelNpQ1I1SDdGMTFHTHdMNzNSZS1zN0pZVTJWU2F3ZTc0cjk4Tno1YjMzcHNMb0UzUXZLLWN3?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 원필, 4년 만의 솔로 앨범 '언필터드' 발매…“날 것의 감정 담았다” - 뉴스21일간",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5heHota3BIRHBsV1B6aklsaF83REdTWk56Z05Gd0ZkVGozVlZ3ZFVZcDRpMVY2cDdkMVZrR0NSd2tRekxoTlhJOGZpRTdqdw?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 Young K, 두 번째 정규 앨범 'YOUNGEST' 스케줄러 공개 - 내외뉴스통신",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiQ3RacU1NMEQzRjNyVGdndmg4WTdDYnJDRGRUZFYwQnRpcVl2S3hxaHl0NE1Za0ZjLUJteVpxVjZ2bmQwSEZzSVlaQkQ4YWMtdVByWU4zaFF4OFFPUHVWWkRSS0xuSUVlaER0dtIBcEFVX3lxTE15SUc2ZGlDWm5nS2ZvWDltVVlsaE1RM2hMUGtVRmJSOWMzUElmQkZxS0l6VkJaVGhSVUUySWt4UjdyMDJDeEFpcngxYzIyRzJGb1JkM3lDT0s2VzVyNG9IODJ0Ym9WNkd5U2pMM1dnMjM?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6, 18일 컴백확정…완전체 신보 'Fourever' 발표 - 전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vNnExd09LcGNRRnJRMHVrSVg0UTE1bEg5c2FRalJZbzVsTXJfZnRKbnVaaGVSalU5a0pkenkwbC13b3FRUWxYajIxbk9Ddw?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "‘컴백 D-1’ DAY6 신곡 ‘Welcome to the Show’ 진가 발휘 - JTBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qODFxaHJSNnlYeHZ6QzVWSklwQXdBbE1ZcV93bnhDQndJZlhwYzhYR2pTQjZMZkVZWWZvR2RYQWRZQ0NNazF3RDE2dlJmcGJpcTlWZA?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "6월의 DAY6,첫 정규앨범 SUNRISE - KBS 뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JX0VPd3ppVkhCOXNOTWpiUzRZaGU1Vy0tRGUtaVQ5cmtNb2NnRjFyNGRzdzJDYkZOc3BKX2w5Qzl4UzB6SlRybDljTkJyQjlLd0VoZTFUbnRaRHM?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "CONCERT_TOUR",
-      "title": "DAY6 First World Tour - The Herald Insight",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42cHJjOEwtRVlCaGRRYlRNTnZtZWhoSWZqV0xQd0NDWFp2aUhIYUF4V1liN3VQQ25uTjhyQjFtRUR0REVLNzVSc1lfdmZyWGF0eUpFdUh3eXFIVGpaTlJ5WWIycWFtUDBZQ2VpVGk3Z9IBc0FVX3lxTE93RndwaHNEOVNvYnBqYjJRUzBqUkwzYUV2eGFiZE5LVXpEU3JWQkYtVENMMWRwdnEtd1l6dHd3OTRwVjVvT1U2YnJfaGtzR1RRTjdSN2pYd1FjQ0RabWNmYnVNbk1kUzhwZm5BckZTejlfa00?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "‘10주년’ DAY6, 6년 만의 정규 앨범…더블 타이틀로 컴백 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YX2t0eERpREFrX1ZDMjd2X0RlaXp3clNLa2s0TVcxMW1yaWI5MHpmUTNoN2c1Y2tyYXFGRDBWMUJlOFBHbmVsdllDNDVONUFoTG1XQmhLd0dqRUh1NEE?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "CONCERT_TOUR",
-      "title": "DAY6 성진, 11월 첫 정규 앨범 발표…단독 콘서트까지 개최 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OOFhVQ1VKN2hmNjItNE5BVDlPT21uelVvdUo4LXdBak9ZeEswNU93bE0yM1FfMHJOdjgtbDNmNmx0eWRsYkp3ZFdaR3VIb2x5RndybDZWVndBa3pOTmc?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6(데이식스), 새 정규 앨범 ‘The DECADE’ 단체 이미치 최초 공개! - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tWEh0UXlFQi1acUxqckItRjNSR0dKSjd4WllERzJrTGRseDhKUjA0TEdTejZNTkxNLU1DeGw4bGRVdkc5c2FXdFlzQUprNVZnSm02aWhIbGlMWXc0ZnfSAWNBVV95cUxQQk5TTlpEWFI0SU9xeGk5dXpGOHdaV3hoN2pScEZKeW5YU2NleUlERzhKN05uU0FxQmUtcmJIdTRhS3g1ZFdycWc0a3lQNFE3MlZpVkxfV3dwSjNoM3RmWl9ISG8?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6, 새 앨범 프로덕션 티저 공개···“기적처럼 살려 낸 그 순간” - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xSkgwLWtXNkx3VmtCQXlrTG5UYUpaZkhnaHlrdjFocHZKcjNhWnFJUFNHQTd1cWtZaFdTNnlaQkRTekx4bWx4T015OUI1d2R1dGY3bmF4S29KRjI4bVHSAWNBVV95cUxOeU90STQ3T2xyMHFUQVo1YlR3YUdlUHlQeEFjNjZlajhyc3ZEczVOckQyWDVQZnNWLVNGa1hPY2huQVQ4dkpDNk9lS3U0NGhRQmVWVnJWSnBUZnNaaVJIUEJLLTA?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 성진, 새 정규 앨범 ‘The DECADE’ 개별 티저 첫 주자! 모던 카리스마 발산 - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00VGRxYXRYRHZrMnpvMHh2dGJUbWd4ZTg3OFhXWWR1UUxHZTJhMjBxZzM3SVlyZzNpcUEzZ194VFhTZHVNWXcwUFlkSkJub2psQ3c2OUlRUzd4c19CekHSAWNBVV95cUxNRU53djlQdVRZcWwydE9lRmd3eTNST1hScnEzekloT1pIQ3NnZkhTcG1MWWFKZUNwOUt1R2RCMHpZSU4yOVpxMjJTV2lpc1RpUmpKS3lwUHVDQUx6NklzTjVIc0E?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "‘컴백’ DAY6(데이식스) Young K(영케이), 직접 작사한 정규 1집 타이틀곡 및 수록곡 리릭 스포일러 ... - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uTGUwVEZtUU14Wng0Q1lXV0RMQ0lLWkdUYm1RU1VqdzljR1ZhMkE0eEpFaEdZVnlZVDF2Tk1wWjRYYTFwelgyeDFNRUZlQUJxWF9EOWNFa1dwZzFJZGfSAWNBVV95cUxPazN0bkJCQnRkQjF5Tl84OFZMakpESGlzdzBaOVZXelhPYkRwZTM1a3VEOXU1NU11aEFkYldtMXg3MWwwRXh4ZDExaEpnbUJVRlU4eW9SV0YyTVRhM1JBQkdXSDQ?oc=5",
-      "discovered_at": "2026-11-29T13:51:55.484946+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "DAY6",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "DAY6 첫 정규 앨범, ‘SUNRISE’ 발표 - KBS 뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51RndpRmN6bjV5clhwV0IwbkRoalFqTWtjaUt0cEN3ajR6eVVfT2xYV1VxUHdsVWVuR1ZkQlhQRFEyQ09CbHl6M21pNzN5QlpPVGVXMm9aLXVvWlU?oc=5",
       "discovered_at": "2026-11-29T13:51:55.484946+00:00",
       "verification_status": "UNVERIFIED_NEWS_SIGNAL"
     }

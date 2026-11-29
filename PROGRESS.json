@@ -1,5 +1,84 @@
 {
   "schema_version": 1,
-  "status": "PENDING_FIRST_GENERATION",
-  "notes": "Generated from repository data; no completion claim."
+  "generated_at": "2026-11-29T14:27:19.337311+00:00",
+  "coverage_status": "PARTIAL_NOT_A_COMPLETE_CENSUS",
+  "counts": {
+    "ip_count": 124,
+    "agency_count": 74,
+    "company_group_count": 20,
+    "source_linked_events_2024_2026": 40,
+    "event_records_2024_2026": 40,
+    "artists_with_source_linked_events": 6,
+    "events_with_priced_ticket_tiers": 9,
+    "events_with_sourced_facility_capacity": 0,
+    "events_with_sourced_sellable_capacity": 0
+  },
+  "changes_since_previous_snapshot": {},
+  "events_by_year": {
+    "2024": 2,
+    "2025": 7,
+    "2026": 31
+  },
+  "research_tiers_stored": {
+    "S": 0,
+    "A": 5,
+    "B": 37,
+    "C": 82,
+    "D": 0
+  },
+  "qualification_missing_for_ip_count": 0,
+  "agency_verification_labels": {
+    "OFFICIAL_VENUE_ORGANIZER_NOTICE": 1,
+    "REQUIRES_CURRENT_ROSTER_CHECK": 63,
+    "USER_ARCHIVE_ONLY_NEEDS_ROSTER_CHECK": 60
+  },
+  "event_verification_labels": {
+    "EVENT_SOURCE_ONLY": 38,
+    "OFFICIALLY_ANNOUNCED_FUTURE_EVENT": 2
+  },
+  "activity_db": {
+    "available": true,
+    "updated_at": "2026-11-29T14:27:17.748106+00:00",
+    "ip_count": 42,
+    "success_count": 42,
+    "failed_count": 0,
+    "selection_policy": "SAB_DAILY_C_WEEKLY_D_ROSTER_ONLY",
+    "note": "Stored collector output only. Missing or stale data is not a successful run."
+  },
+  "automation": {
+    "schedule_kst": "17:17 daily (08:17 UTC; GitHub may delay scheduled runs)",
+    "status_generation_run": "https://github.com/atelierchoi-cmyk/tidebridge-intelligence/actions/runs/46272895779",
+    "deployment_status": "CHECK_LATEST_PAGES_RUN_SEPARATELY",
+    "paid_api": "NOT_REQUIRED_BY_STATUS_SCRIPT"
+  },
+  "limitations": [
+    "Source-linked events are not independently verified or necessarily held.",
+    "Existing qualification labels have not been fully migrated to approved S/A/B/C/D policy.",
+    "Agency census, three-year history completeness, capacity and ticket coverage, roster monitoring and automatic promotion are unfinished.",
+    "Counts are inventory counts, not percent completion; no reliable total population denominator."
+  ],
+  "resume": [
+    "PROJECT_RULES.md",
+    "RESEARCH_RULES.md",
+    "NEXT_TASKS.md"
+  ],
+  "recent_snapshots": [
+    {
+      "at": "2026-11-29T14:27:19.337311+00:00",
+      "counts": {
+        "ip_count": 124,
+        "agency_count": 74,
+        "company_group_count": 20,
+        "source_linked_events_2024_2026": 40,
+        "event_records_2024_2026": 40,
+        "artists_with_source_linked_events": 6,
+        "events_with_priced_ticket_tiers": 9,
+        "events_with_sourced_facility_capacity": 0,
+        "events_with_sourced_sellable_capacity": 0
+      },
+      "delta": {},
+      "activity_updated_at": "2026-11-29T14:27:17.748106+00:00",
+      "run": "https://github.com/atelierchoi-cmyk/tidebridge-intelligence/actions/runs/46272895779"
+    }
+  ]
 }
