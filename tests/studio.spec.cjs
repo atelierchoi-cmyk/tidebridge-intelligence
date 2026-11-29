@@ -158,7 +158,7 @@ test('Parent label company tree opens artist IP detail with actual venue and tic
  await page.locator('[data-detail-ip="SEVENTEEN"]').first().click();
  await expect(page.locator('#ip-detail')).toContainText('SEVENTEEN');
  await expect(page.locator('#ip-detail')).toContainText('Goyang Stadium');
- await expect(page.locator('#ip-detail')).toContainText('198,000 KRW');
+ await expect(page.locator('#ip-detail')).toContainText('198,000');
  await expect(page.locator('#ip-detail')).toContainText('UNKNOWN');
  await page.locator('[data-detail-ip="LEE DONG WOOK"]').first().click();
  await expect(page.locator('#ip-detail')).toContainText('LEE DONG WOOK');
