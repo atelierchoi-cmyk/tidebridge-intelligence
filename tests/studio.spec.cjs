@@ -68,3 +68,24 @@ test('Arbitrary IP search builds a dossier and saves it automatically',async({pa
  await expect(page.locator('#overview')).toContainText('SEVENTEEN');
  expect(errors).toEqual([]);
 });
+
+
+test('Taipei finalized venue and official ticket tiers displayed, with separate unverified 1400 claim',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await page.locator('#artist').fill('이동욱');
+ await page.locator('#search button').first().click();
+ await expect(page.locator('#history')).toContainText('NTU Sports Center 1F');
+ await expect(page.locator('#history')).toContainText('Taipei Heping Basketball Gymnasium');
+ await expect(page.locator('#history')).toContainText('SVIP: 5,880');
+ await expect(page.locator('#history')).toContainText('VIP: 4,880');
+ await expect(page.locator('#history')).toContainText('1,400');
+ await expect(page.locator('#history')).toContainText('사용자 제보/미검증');
+ await expect(page.locator('#history')).toContainText('실제 판매 가능 좌석은 미확인');
+ const dossier=await page.evaluate(async()=>{const x=await fetch('./data/artist-research.json');const d=await x.json();return d.artists.find(a=>a.id==='LEE_DONG_WOOK').events.find(e=>e.city==='Taipei')});
+ expect(dossier.sellable_capacity).toBeNull();
+ expect(dossier.paid_tickets).toBeNull();
+ expect(dossier.venue_seated_estimate).toBe(2000);
+ expect(dossier.ticket_prices).toEqual([5880,4880,3880,2880,1440]);
+ expect(errors).toEqual([]);
+});
