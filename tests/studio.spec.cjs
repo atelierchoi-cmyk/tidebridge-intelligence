@@ -5,7 +5,7 @@ test('Studio loads JISOO data, production, valuation and language',async({page})
  await expect(page.locator('#routing-bars .cityrow')).toHaveCount(10);
  await expect(page.locator('#pl-results .kpi')).toHaveCount(4);
  await expect(page.locator('#mg-results .scenario > div')).toHaveCount(3);
- await expect(page.locator('table')).toHaveCount(2);
+ await expect(page.locator('table')).toHaveCount(3);
  await expect(page.getByText('TIDE BRIDGE INTELLIGENCE')).toBeVisible();
  const prev=await page.locator('#pl-results').innerText();
  await page.locator('[data-range="sell"]').fill('70');
