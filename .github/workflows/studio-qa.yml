@@ -5,6 +5,7 @@ on:
       - 'index.html'
       - 'studio.js'
       - 'research-engine.js'
+      - 'venue-deal.js'
       - 'studio.css'
       - 'tests/studio.spec.cjs'
       - '.github/workflows/studio-qa.yml'
@@ -30,4 +31,5 @@ jobs:
           sleep 2
       - name: Test live UI
         run: node --check research-engine.js
+          node --check venue-deal.js
           npx playwright test tests/studio.spec.cjs --browser=chromium --workers=1 --reporter=line
