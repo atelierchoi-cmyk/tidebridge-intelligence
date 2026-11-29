@@ -7,10 +7,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parents[1]
 DEST = HERE / "data" / "public-intelligence.json"
 CATALOG = HERE / "data" / "ip-catalog.json"
+QUALIFICATION = HERE / "data" / "ip-qualification.json"
 def catalog_artists():
  try:
-  data=json.loads(CATALOG.read_text(encoding="utf-8"))
-  return list(dict.fromkeys([r["name"] for r in data.get("records",[]) if r.get("name")]))
+  data=json.loads(QUALIFICATION.read_text(encoding="utf-8"))
+  return list(dict.fromkeys([r["name"] for r in data.get("records",[]) if r.get("tier") in ("A","B")]))
  except (ValueError, OSError, KeyError):
   return ["ATEEZ","JISOO","P1Harmony","LEE DONG WOOK"]
 ARTISTS = catalog_artists()
