@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T13:56:51.762332+00:00",
+  "updated_at": "2026-11-29T14:21:33.814791+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -44,7 +44,8 @@
     "신예은",
     "이성경",
     "김태리",
-    "수지"
+    "수지",
+    "김윤식"
   ],
   "watched_today": [
     "손예진",
@@ -55,7 +56,8 @@
     "신예은",
     "이성경",
     "김태리",
-    "수지"
+    "수지",
+    "김윤식"
   ],
   "watch_batch": 2,
   "observations": [
@@ -164,6 +166,20 @@
       "published_at": "Wed, 29 Jul 2026 07:00:00 GMT",
       "category": "rights-signal",
       "source_name": "조선일보",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "1dfe0882a428c8dab667",
+      "title": "Presale for BigBang’s Oct 17 National Stadium show starts Aug 11, tickets from $158 - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2F6dXB2ZnNtRVpWT0R2cmhHSGl3Uk1NaEd2V2RWLW9NWEhDcWVVWm1TT2FzTUc2TW9fMzZ6WHgxZGFaRE1BaDZGOTZ6NFVaNXZySWJ4Tms5YnAxYUV6Tk9jUW1JNjg0czRvRjVoT2VRMk9Pc09mZUZ3ZFlzTWZTMWFJeVVDQmRjSWdVZ05qb0RsQWpSNFREa2JOUWJWUzBudHB4OTQydWZ0TlpORGRGdFZ5RmhyeWRfdk9sRmhlbTVQY1lieWd3?oc=5",
+      "published_at": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "The Straits Times",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7802,6 +7818,34 @@
       "gross_boxoffice": null
     },
     {
+      "id": "3f3b26ce99f967329f9b",
+      "title": "‘KPop Demon Hunters’ Brings “Golden” To Arenas With Massive 2027 World Tour - That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlZGMkVZMVVYQkdDd2ZrVzVkRHBDZTNQU0hwX3dTVF9seVhfOE44eFRyVEZWUWx6bHpJWloyN3NyTXVnbWZ5VEo1QVdnS2E4TDU2U2VyQzlhMUYwSTJpNmhuZTNwdFc2WWRYWFB6cENDUFpQbEJMRm0yVjBIRENwdThqNU5mY0NiVV9EOGFmSl9QMzFvbVhzQm5leXQ2N1hnYXR4alRFQTh1bkdubVRFb29lWQ?oc=5",
+      "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "category": "world-tour",
+      "source_name": "That Eric Alper",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "039bc5dd47eff2e9ef9f",
+      "title": "KPop Demon Hunters Golden World Tour: Tickets, dates, and locations for the 2027 HUNTR/X live concert - Clarin.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQWdQUTBvQVJIQ0FBTldhcnk2dTUtejVNMmJ2bzZPWTRLQWRCX19OSXl0UUt3S2RJUFFOUDA0N2lOTzMxSS13VDFKX0EyM0tkd3NYTWVDa3ZTcnB1T29nMXdiZGJHMmFfb0F5SV9FYXVoUnQxUU0wblhuT256QlhkdldzWXdZZjR4UzFQSkR2eUZobWVLcHY3VnlqSmx2TlNrUG9fd3NlV3pXWGttbW5aQTBHbldFYlRCdmZEcUYwTHRJMmJYMXdNZDQtZ3NiQ0lSWUdGbG9ReGlGdTJwTWdn0gHkAUFVX3lxTE43bnFMSDZPR3VDWTBWRllEaThhVGhUVGdkaEdJV08xSXhranBmSy1iMTk2Mk5zY3dOa0JhMnctMkdWS2R2LU15Ry1jRnlFSm0xM2NhWUlqd1h5XzhvMGdQX2lfcHpyR0RsLVNyQlpvT1NIb0VYdnVhdnJPRmdHYXl3dFJfeTRxZXRkZFBSVDl5VmlMRW54dEJLR0UwRXo4a2Y2SkY2OHF5Q2hmbnNVQlNhOHpWVTZ1cU8waE5FSS1qVmdla2w3OTVHX3daWTR2RVFOaUczYVREZW1MM0JCSlp6emdDTg?oc=5",
+      "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "Clarin.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "d5c89b63779c0ab4bf34",
       "title": "NMIXX Announce Debut Global Run 1ST WORLD TOUR - Live Nation Newsroom",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeS0zZjJfdEtGMzZzS0pvQms1ZklQa3k4QW85QXVyLXVQQ1lSNlRsaVBNTU9BWENDUU94VjVlbm95cHdQOWx4VmxLMk9UVUdocTcyWFBqdVlTb0xxU1ZqQV9tSHV0VDhpMXVydjNBSkJFVEJaZFA1RTc5WE1JMkRiNFVlMHhCdmlockI4Mm5uSzFIRFV1YlJUZ3pCTzRMLVdJZjFaWjYwc3BXMlpHZ002c2ZxQTNQQkk?oc=5",
@@ -8199,61 +8243,70 @@
       "rate": 1339.25,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "JPY": {
       "rate": 8.3998,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "TWD": {
       "rate": 40.615,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "THB": {
       "rate": 39.41,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "HKD": {
       "rate": 170.84,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "EUR": {
       "rate": 1469.03,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "PHP": {
       "rate": 21.018,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "SGD": {
       "rate": 1038.2,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     },
     "CNY": {
       "rate": 201.27,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-11-29T13:56:51.762332+00:00"
+      "retrieved_at": "2026-11-29T14:21:33.814791+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 14,
-    "rss_feeds_total": 14,
+    "rss_feeds_succeeded": 13,
+    "rss_feeds_total": 15,
     "fx_pairs_succeeded": 9
   },
-  "errors": []
+  "errors": [
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
