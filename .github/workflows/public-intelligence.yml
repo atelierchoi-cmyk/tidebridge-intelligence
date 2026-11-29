@@ -1,6 +1,10 @@
 name: Public IP Intelligence Collector
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/public-intelligence.yml'
+      - 'scripts/collect_public.py'
   schedule:
     - cron: '17 8 * * *'
 permissions:
