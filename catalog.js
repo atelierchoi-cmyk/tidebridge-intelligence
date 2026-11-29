@@ -2,11 +2,13 @@
 const esc=x=>String(x??"").replace(/[&<>"']/g,z=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[z]));
 let db=null,history=null,groups=null,curated=null,language="ko",selectedIP=null,researchLoading=false,researchError="";
 const state={q:"",category:"",agency:"",fit:"",year:""};
+let searchTimer=null;
+const normalizeSearch=x=>String(x||"").normalize("NFKC").toLocaleLowerCase().replace(/[\s._-]+/g,"");
 const tr=(ko,en)=>language==="ko"?ko:en;
 const columns=[["배우","Actor"],["남자 아이돌","Boy Group"],["여자 아이돌","Girl Group"],["여성 솔로","Female Solo"],["남성 솔로","Male Solo"],["밴드","Band"],["보컬 그룹","Vocal Group"]];
 const categoryLabel=(id)=>({ACTOR:tr("배우","Actor"),BOY_GROUP:tr("남자 아이돌","Boy Group"),GIRL_GROUP:tr("여자 아이돌","Girl Group"),SOLO_FEMALE:tr("여성 솔로","Female Solo"),SOLO_MALE:tr("남성 솔로","Male Solo"),BAND:tr("밴드","Band"),VOCAL_GROUP:tr("보컬 그룹","Vocal Group")})[id]||id;
 async function load(){if(db&&history)return;const [r1,r2,r3,r4]=await Promise.all([fetch("./data/ip-catalog.json?v="+Date.now()),fetch("./data/ip-events.json?v="+Date.now()),fetch("./data/agency-groups.json?v="+Date.now()),fetch("./data/artist-research.json?v="+Date.now())]);if(!r1.ok||!r2.ok||!r3.ok||!r4.ok)throw Error("IP catalog source not available");db=await r1.json();history=await r2.json();groups=await r3.json();curated=await r4.json()}
-function filtered(){return (db?.records||[]).filter(x=>!state.q||[x.name,x.agency,x.category].join(" ").toLowerCase().includes(state.q.toLowerCase())).filter(x=>!state.category||x.category===state.category).filter(x=>!state.agency||x.agency===state.agency).filter(x=>!state.fit||x.overseas_sales_fit===state.fit).filter(x=>!state.year||history.events.some(e=>e.artist===x.name&&String(e.year)===state.year))}
+function filtered(){const term=normalizeSearch(state.q);return (db?.records||[]).filter(x=>!term||[x.name,x.agency,x.category,...(x.aliases||[])].some(v=>normalizeSearch(v).includes(term))).filter(x=>!state.category||x.category===state.category).filter(x=>!state.agency||x.agency===state.agency).filter(x=>!state.fit||x.overseas_sales_fit===state.fit).filter(x=>!state.year||history.events.some(e=>e.artist===x.name&&String(e.year)===state.year))}
 function exportFile(type,filename){const rows=filtered();let contents,mime;if(type==="json"){contents=JSON.stringify({schema_version:db.schema_version,exported_at:new Date().toISOString(),classification:db.categories,ip_records:rows,source_events:history.events.filter(e=>rows.some(x=>x.name===e.artist))},null,2);mime="application/json"}else{const keys=["name","category","agency","overseas_sales_fit","fit_basis","rights_availability","review_status","known_international_activity","tour_evidence_url","agency_source_url","history_2024","history_2025","history_2026"];contents=[keys.join(","),...rows.map(r=>keys.map(k=>'"'+String(r[k]??"").replaceAll('"','""')+'"').join(","))].join("\r\n");mime="text/csv;charset=utf-8"}const u=URL.createObjectURL(new Blob(["\ufeff",contents],{type:mime}));const a=document.createElement("a");a.href=u;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 
 const norm=x=>String(x||"").normalize("NFKC").toLowerCase().replace(/[\s._-]+/g,"");
@@ -51,12 +53,31 @@ slot.innerHTML=companyTree(rows)+detailIP()+'<section class="section" id="ip-mas
 '<div class="field"><label>'+tr("소속사","Agency")+'</label><select id="catalog-agency"><option value="">'+tr("전체 소속사","All Agencies")+'</option>'+agencies.map(x=>'<option value="'+esc(x)+'" '+(x===state.agency?"selected":"")+'>'+esc(x)+'</option>').join("")+'</select></div>'+
 '<div class="field"><label>'+tr("해외 세일 조사 우선순위","Overseas Sales Research Priority")+'</label><select id="catalog-fit"><option value="">'+tr("전체","All")+'</option>'+["HIGH","MEDIUM","RESEARCH"].map(x=>'<option '+(x===state.fit?"selected":"")+'>'+x+'</option>').join("")+'</select></div>'+
 '<div class="field"><label>'+tr("실증 공연 연도","Source-Linked Event Year")+'</label><select id="catalog-year"><option value="">2024–2026</option>'+["2024","2025","2026"].map(x=>'<option '+(x===state.year?"selected":"")+'>'+x+'</option>').join("")+'</select></div></div>'+
-'<div class="chips"><button class="btn" id="catalog-csv">'+tr("필터 결과 CSV 다운로드","Download Filtered CSV")+'</button><button class="btn" id="catalog-json">'+tr("DB + 공연이력 JSON 다운로드","Download DB & Events JSON")+'</button><span class="chip">'+tr("결과 ","Results ")+rows.length+'</span></div>'+
+'<p class="desc">'+tr("소속사 트리에서 IP를 클릭하면 개요·공연 이력·베뉴·공식 티켓가·판권 상태를 확인합니다. 아래 원자료 표는 상세 조회와 다운로드를 위한 보조 자료이며 직접 입력할 필요가 없습니다.","Click an IP in the agency tree for profile, venues, ticket tiers and deal status. The raw table is optional for verification and downloads; no manual input needed.")+'</p><div class="chips"><button class="btn" id="catalog-csv">'+tr("필터 결과 CSV 다운로드","Download Filtered CSV")+'</button><button class="btn" id="catalog-json">'+tr("DB + 공연이력 JSON 다운로드","Download DB & Events JSON")+'</button><span class="chip">'+tr("결과 ","Results ")+rows.length+'</span></div>'+
 '<div class="tablewrap"><table><thead><tr>'+[tr("IP","IP"),tr("분류","Category"),tr("소속사","Agency"),tr("해외 영업 조사","Sourcing Priority"),tr("판권 판매 상태","Rights Status"),tr("실증 공연","Sourced Shows"),tr("출처","Source")].map(h=>'<th>'+h+'</th>').join("")+'</tr></thead><tbody>'+rows.map(x=>{const count=history.events.filter(e=>e.artist===x.name).length;return '<tr><td><a href="#" data-catalog-artist="'+esc(x.name)+'">'+esc(x.name)+'</a></td><td>'+esc(categoryLabel(x.category))+'</td><td>'+esc(x.agency)+'</td><td><span class="chip '+(x.overseas_sales_fit==="HIGH"?"assumed":"")+'">'+esc(x.overseas_sales_fit)+'</span></td><td><span class="chip">'+tr("미확인","UNKNOWN")+'</span></td><td>'+count+' / '+tr("3개년 미완료","3-year pending")+'</td><td><a href="'+esc(x.agency_source_url)+'" target="_blank" rel="noopener">'+tr("로스터 확인","Roster source")+' ↗</a></td></tr>'}).join("")+'</tbody></table></div>'+
 '<h3 style="margin-top:20px">'+tr("2024–2026 공연 이력 원자료","Source-Linked 2024–2026 Show History")+'</h3><p class="desc">'+tr("검색·소속사·분류·연도 필터가 공연 이력에도 연동됩니다. 기록이 없는 IP는 아직 조사 대기이며 공연이 없다는 뜻이 아닙니다.","Filters apply to historical shows too. No recorded events means research pending, NOT no concert activity.")+'</p><div class="tablewrap"><table><thead><tr>'+[tr("아티스트","Artist"),tr("일자","Date"),tr("도시","City"),tr("베뉴","Venue"),tr("공식 티켓 등급","Published Ticket Tiers"),tr("원출처","Source")].map(x=>'<th>'+x+'</th>').join("")+'</tr></thead><tbody>'+history.events.filter(e=>rows.some(x=>x.name===e.artist)&&(!state.year||String(e.year)===state.year)).map(e=>'<tr><td>'+esc(e.artist)+'</td><td>'+esc(e.date)+'</td><td>'+esc(e.city)+'</td><td>'+esc(e.venue)+'</td><td>'+esc(e.published_ticket_tiers.length?e.published_ticket_tiers.map(x=>x.tier+" "+x.price.toLocaleString()).join(" / ")+" "+(e.ticket_currency||""):"—")+'</td><td><a href="'+esc(e.source_url)+'" target="_blank" rel="noopener">'+tr("원문","Source")+' ↗</a></td></tr>').join("")+'</tbody></table></div>'+
 '<div class="warn">'+tr("판권 구매 가능 판단: 판권 보유 주체·지역 독점·현지 프로모터 선계약·아티스트 승인·MG 오퍼 확인 전에는 모두 UNKNOWN입니다. 예매·투어 이력이 있다는 이유만으로 해외 리세일 가능으로 분류하지 않습니다.","Rights purchasing status remains UNKNOWN until rights holder, territory exclusivity, promoter restrictions, artist approval and MG terms are verified. Historic touring ≠ available rights.")+'</div></section>';
-const bind=(id,k)=>{const e=slot.querySelector("#"+id);if(e)e.addEventListener(k==="q"?"input":"change",()=>{state[k]=e.value;render(slot);const input=slot.querySelector("#catalog-search");if(k==="q"){input?.focus();input?.setSelectionRange(input.value.length,input.value.length)}})};
-bind("catalog-search","q");bind("catalog-category","category");bind("catalog-agency","agency");bind("catalog-fit","fit");bind("catalog-year","year");
+/* Do not replace an input element while Korean IME is composing. */
+const searchInput=slot.querySelector("#catalog-search");
+if(searchInput){
+ let composing=false;
+ const schedule=()=>{
+  state.q=searchInput.value;
+  clearTimeout(searchTimer);
+  searchTimer=setTimeout(()=>{
+   if(composing)return;
+   const start=searchInput.selectionStart,end=searchInput.selectionEnd;
+   render(slot);
+   const next=slot.querySelector("#catalog-search");
+   if(next){next.focus({preventScroll:true});try{next.setSelectionRange(start,end)}catch(_){}}
+  },180);
+ };
+ searchInput.addEventListener("compositionstart",()=>{composing=true;clearTimeout(searchTimer)});
+ searchInput.addEventListener("input",event=>{if(composing||event.isComposing)return;schedule()});
+ searchInput.addEventListener("compositionend",()=>{composing=false;schedule()});
+}
+const bind=(id,k)=>{const e=slot.querySelector("#"+id);if(e)e.addEventListener("change",()=>{state[k]=e.value;render(slot)})};
+bind("catalog-category","category");bind("catalog-agency","agency");bind("catalog-fit","fit");bind("catalog-year","year");
 slot.querySelector("#catalog-csv").onclick=()=>exportFile("csv","TideBridge_IP_Catalog_2024-2026.csv");
 slot.querySelector("#catalog-json").onclick=()=>exportFile("json","TideBridge_IP_History_2024-2026.json");
 const choose=name=>{selectedIP=name;render(slot);document.getElementById("ip-detail")?.scrollIntoView({behavior:"smooth",block:"start"});researchSelected()};
