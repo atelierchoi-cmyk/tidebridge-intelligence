@@ -26,3 +26,23 @@ test('Research source and scenario data are clearly distinguished',async({page})
  await expect(page.locator('#overview')).toContainText('ATEEZ');
  await expect(page.locator('#history')).toContainText('검증된 아티스트 공연 이력');
 });
+
+
+test('Lee Dong-wook search loads actor fan meeting dossier and never carries over JISOO scenario',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await page.locator('#artist').fill('이동욱');
+ await page.locator('#search button').first().click();
+ await expect(page.locator('#overview')).toContainText('KINGKONG by STARSHIP');
+ await expect(page.locator('#history')).toContainText('Grand Cube Osaka');
+ await expect(page.locator('#history')).toContainText('22,000 JPY');
+ await expect(page.locator('#routing-bars .cityrow')).toHaveCount(8);
+ await expect(page.locator('#routing-bars')).not.toContainText('Kuala Lumpur');
+ await expect(page.locator('#history')).not.toContainText('168,000');
+ await expect(page.locator('#mg-results')).toBeVisible();
+ await expect(page.locator('#v-mg')).toContainText('$0');
+ await page.locator('[data-lang="en"]').click();
+ await expect(page.locator('#overview')).toContainText('KINGKONG by STARSHIP');
+ await expect(page.locator('#history')).toContainText('Grand Cube Osaka');
+ expect(errors).toEqual([]);
+});
