@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const nav=document.getElementById('nav'),main=document.getElementById('main');
-const dataUrl='data/public-intelligence.json';
+const dataUrl='https://raw.githubusercontent.com/atelierchoi-cmyk/tidebridge-intelligence/main/data/public-intelligence.json';
 function elt(tag,attrs={},s){const e=document.createElement(tag);for(const [k,v] of Object.entries(attrs)){if(k==='class')e.className=v;else e.setAttribute(k,v)}if(s!==undefined)e.textContent=String(s);return e}
 function p(parent,s){parent.append(elt('p',{},s))}
 function href(parent,url,s){const a=elt('a',{href:url,target:'_blank',rel:'noopener noreferrer'},s);parent.append(a)}
