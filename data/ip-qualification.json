@@ -10,7 +10,7 @@
     "C": "No documented qualifying live-show history. Retain in catalog; omit daily high-cost research."
   },
   "counts": {
-    "A": 4,
+    "A": 5,
     "B": 37,
     "C": 82
   },
@@ -2053,6 +2053,25 @@
       "archive_tour_note": "WITH (2018 Asia)",
       "rights_availability": "UNKNOWN",
       "verification_state": "ARCHIVE_LEAD_REQUIRES_PRIMARY_VERIFICATION"
+    },
+    {
+      "ip_id": "IP0124",
+      "name": "김윤식",
+      "agency": "애닉이엔티",
+      "category": "ACTOR",
+      "tier": "A",
+      "daily_research": true,
+      "reason": "OFFICIAL_DOMESTIC_FANMEETING_TWICE_2026_12_19",
+      "evidence_urls": [
+        "https://www.ticketlink.co.kr/help/notice/66623",
+        "https://yonsei-arts.com/product/554"
+      ],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 2,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "EVENT_SOURCE_LINKED_RIGHTS_UNKNOWN"
     }
   ]
 }
