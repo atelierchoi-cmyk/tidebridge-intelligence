@@ -59,6 +59,7 @@ test('Arbitrary IP search builds a dossier and saves it automatically',async({pa
  const record=await page.evaluate(()=>window.TBIResearch?.saved('SEVENTEEN'));
  expect(record).toBeTruthy();
  expect(record.source_links.length).toBeGreaterThan(1);
+ console.log("research_providers",JSON.stringify({summary_chars:record.profile.summary?.length||0,profile_source:record.profile.source_url,news:record.news?.length,errors:record.quality?.errors}));
  expect(record.metrics.paid_attendance).toBeNull();
  expect(record.metrics.show_sellable_capacity).toBeNull();
  await page.reload();
