@@ -131,3 +131,17 @@ test('IP catalog groups actors, male and female K-pop by agency, filters histori
  expect(catalog.records.every(x=>x.rights_availability==='UNKNOWN_NOT_OFFERED')).toBe(true);
  expect(errors).toEqual([]);
 });
+
+
+test('IVE official tour history covers 2025 Seoul and 2026 international venue names',async({page})=>{
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await page.locator('#catalog-search').fill('IVE');
+ await expect(page.locator('#ip-master-catalog tbody').nth(1)).toContainText('Scotiabank Arena');
+ await expect(page.locator('#ip-master-catalog tbody').nth(1)).toContainText('Taipei Arena');
+ await page.locator('#catalog-year').selectOption('2025');
+ await expect(page.locator('#ip-master-catalog tbody').nth(1)).toContainText('KSPO DOME');
+ await expect(page.locator('#ip-master-catalog tbody').nth(1)).not.toContainText('Taipei Arena');
+ const rows=await page.evaluate(async()=>{const d=await(await fetch('./data/ip-events.json')).json();return d.events.filter(x=>x.artist==='IVE')});
+ expect(rows.length).toBe(23);
+ expect(rows.every(x=>x.paid_attendance===null&&x.show_sellable_capacity===null)).toBe(true);
+});
