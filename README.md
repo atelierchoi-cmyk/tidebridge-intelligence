@@ -1,27 +1,41 @@
-# TIDE BRIDGE INTELLIGENCE V7.2
+# TIDE BRIDGE INTELLIGENCE · V8.1
 
-**전용 독립 플랫폼** (기존 Claude DealDesk와 분리)
+**실제 실행 웹페이지:** https://atelierchoi-cmyk.github.io/tidebridge-intelligence/
 
-- [웹사이트](https://atelierchoi-cmyk.github.io/tidebridge-intelligence/)
-- [자동 실행 기록](https://github.com/atelierchoi-cmyk/tidebridge-intelligence/actions/workflows/public-intelligence.yml)
-- [공개 데이터 JSON](https://raw.githubusercontent.com/atelierchoi-cmyk/tidebridge-intelligence/main/data/public-intelligence.json)
-- [Google Sheets 마스터 DB](https://docs.google.com/spreadsheets/d/1PxQ3Scs2W5ZJFhACXss1tGoCeXvjv08zDp7Ov5vy4zU/edit)
+## Research-first behavior
 
-## VERIFIED OPERATIONS (2026-11-29)
-- GitHub Actions workflow `Public IP Intelligence Collector` first run **completed: success**
-- RSS 5/5 successful, public article signals 129 entries
-- Frankfurter published reference FX 9/9 currencies
-- GitHub Actions schedule: daily at 08:17 UTC (17:17 KST); actual start can be delayed by GitHub
-- Results at `data/public-intelligence.json`, referenced by website through raw GitHub to avoid Pages rebuild delays
-- Live Radar and Live FX UI present in `public-feed.js`
+1. Type any artist or IP in the search box, e.g., `JISOO`, `이동욱`, `SEVENTEEN`.
+2. `research-engine.js` fetches encyclopedic artist profile candidates via Wikimedia Action API using CORS (`origin=*`).
+3. Searches current media coverage through GDELT DOC 2.0 browser API; also checks the repository's daily GitHub Actions public-news feed for matching entries.
+4. Merges reviewed event and ticket facts from `data/artist-research.json` when available.
+5. Creates a date-stamped, per-IP evidence dossier and **automatically saves it in the browser's localStorage** (`tbi-research-dossiers-v1`).
+6. Presents artist overview, source URLs, event history when actually available, news signals, hypothetical city capacity / ticket prices, production costs, live financial simulation, and target-margin MG ceilings.
+7. `IP 리서치 DB` table lists researched IPs; export all dossiers with the JSON download button.
 
-## Important limitations
-- Discovery headlines are **PENDING / C_PRESS**, not officially verified shows, tickets, rights, sales, attendance, or boxoffice.
-- The source links are Google News RSS links, not guaranteed to be final promoter/agency documents.
-- Private Google Sheets currently **not automatically connected to public GitHub Pages**. Website manual records reside in browser localStorage; not cross-device synced.
-- Apps Script backend source exists but authorization and deployment not verified.
-- No Pollstar/Billboard licensed ingestion, sellable seat proof, or complete MG/ROI investor waterfall.
-- Public repository must never hold proprietary contract MG or API secrets.
+**Known limitation:** a browser-local dossier DB is not the shared Google Sheets DB. Cross-device authenticated Google Sheets read/write is NOT connected. Existing Google Sheet database and Apps Script template are not deployed as a safe authenticated runtime API.
 
-## Security
-Keep all privileged API keys, identifiable contact details, unpublished guarantees and investment financials out of this public repository. Do not publish an unauthenticated Sheets write endpoint.
+## Evidence quality
+
+- Encyclopedic summaries: context only, not official agency announcements.
+- GDELT and Google News articles: `UNVERIFIED_SIGNAL`, not verified rights/box-office data.
+- Curated original ticket / promoter / agency links: clearly attached to their source.
+- Paid attendance, actual event sellable capacity, realized gross, and rights availability remain `null / UNKNOWN` without original primary evidence.
+- Scenario capacity and average ticket price are **editable assumptions** and are **not presented as demand forecasts**.
+- New artists are automatically classified `ACTOR / MUSIC / UNKNOWN` from encyclopedic text as a heuristic; any classification needs review.
+- Previously used JISOO `168,000` attendance is an **unverified historical example**, not independently substantiated paid attendance.
+
+## Automatic centralized public collection
+
+- `.github/workflows/public-intelligence.yml` runs daily at 17:17 KST.
+- `scripts/collect_public.py` saves public discovery signals and FX reference rates in `data/public-intelligence.json`.
+- This does **not** automatically enroll arbitrary browser-search IPs for global monitoring (a secure authenticated write API is needed).
+
+## Tests
+
+- `.github/workflows/studio-qa.yml` runs Playwright Chromium E2E tests on push, including generic IP research + local persistence.
+- `.github/workflows/validate.yml` checks preservation of unknown-source evidence fields.
+- `.github/workflows/public-intelligence.yml` checks scheduled public-news data collection and FX.
+
+## Privacy & security
+
+This is a public GitHub Pages repository. **Never upload confidential guarantees, royalty rates, promoter terms, personal contacts, or API tokens** to the public site repository or public data JSON. Keep private deal records in secured Google Drive/Sheets.
