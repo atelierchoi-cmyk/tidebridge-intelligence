@@ -145,3 +145,26 @@ test('IVE official tour history covers 2025 Seoul and 2026 international venue n
  expect(rows.length).toBe(23);
  expect(rows.every(x=>x.paid_attendance===null&&x.show_sellable_capacity===null)).toBe(true);
 });
+
+
+test('Parent label company tree opens artist IP detail with actual venue and ticket tiers',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await expect(page.locator('#company-tree .agency-group')).toHaveCount(20);
+ await expect(page.locator('#company-tree')).toContainText('HYBE');
+ await expect(page.locator('#company-tree')).toContainText('BIGHIT MUSIC');
+ await expect(page.locator('#company-tree')).toContainText('PLEDIS Entertainment');
+ await expect(page.locator('#company-tree')).toContainText('KINGKONG by STARSHIP');
+ await page.locator('[data-detail-ip="SEVENTEEN"]').first().click();
+ await expect(page.locator('#ip-detail')).toContainText('SEVENTEEN');
+ await expect(page.locator('#ip-detail')).toContainText('Goyang Stadium');
+ await expect(page.locator('#ip-detail')).toContainText('198,000 KRW');
+ await expect(page.locator('#ip-detail')).toContainText('UNKNOWN');
+ await page.locator('[data-detail-ip="LEE DONG WOOK"]').first().click();
+ await expect(page.locator('#ip-detail')).toContainText('LEE DONG WOOK');
+ await expect(page.locator('#ip-detail')).toContainText('NTU Sports Center 1F');
+ await expect(page.locator('#ip-detail')).toContainText('SVIP');
+ await page.locator('#detail-analyze').click();
+ await expect(page.locator('#overview')).toContainText('KINGKONG by STARSHIP');
+ expect(errors).toEqual([]);
+});
