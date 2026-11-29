@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T13:51:48.719687+00:00",
+  "updated_at": "2026-11-29T13:53:35.785239+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -7821,6 +7821,34 @@
       "gross_boxoffice": null
     },
     {
+      "id": "1cc097dfa91d490977ea",
+      "title": "KPop Demon Hunters Golden World Tour brings live-action show to Baltimore's CFG Bank Arena - WBAL-TV",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2h3aWNtREVxM2pSVlF5LVBneUs1bW1STjgzTjN5R2xXS0lJTWgydWFJRTItblJFcHNfTGxLMHRXQnJDamZEX1dOVF9fZFUxNktCN1RHbGQxTG44cXh2eVdSNEVPUUVaMlJDVHV1VlJqTUJTbDNjSnoxMUxNZ1VZSFV5UFBCYk5KOFhlc3lRVQ?oc=5",
+      "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "category": "world-tour",
+      "source_name": "WBAL-TV",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "1a32996e3a36170658c5",
+      "title": "KPop Demon Hunters to bring Golden World Tour to Columbus - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUUYzUldjSmpkVXdhM2pnRWcxNVppQnBia2E3VnlJdkFqSmhwRjBqa1pLN3NTX3M4Uzk3Nk1neHRzMkZpNVN5cF9PR21sOUZqTTFTMnZoOHpkUzFGXzVqTFUtSDNhWDlsc2djZzVKTklrU2FNVjlSWGxQSEhYaFYya0VXX3FuUGZXSy12bXZ4NUxQMkJhdFExVzVVSE9CYmNaUEpZR2FtQjJTa21kRXRqR0FBMndvRkNNUHZvNkVNbkVEVkJx?oc=5",
+      "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "category": "world-tour",
+      "source_name": "10TV",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "d5c89b63779c0ab4bf34",
       "title": "NMIXX Announce Debut Global Run 1ST WORLD TOUR - Live Nation Newsroom",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeS0zZjJfdEtGMzZzS0pvQms1ZklQa3k4QW85QXVyLXVQQ1lSNlRsaVBNTU9BWENDUU94VjVlbm95cHdQOWx4VmxLMk9UVUdocTcyWFBqdVlTb0xxU1ZqQV9tSHV0VDhpMXVydjNBSkJFVEJaZFA1RTc5WE1JMkRiNFVlMHhCdmlockI4Mm5uSzFIRFV1YlJUZ3pCTzRMLVdJZjFaWjYwc3BXMlpHZ002c2ZxQTNQQkk?oc=5",
@@ -8218,55 +8246,55 @@
       "rate": 1339.25,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "JPY": {
       "rate": 8.3998,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "TWD": {
       "rate": 40.615,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "THB": {
       "rate": 39.41,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "HKD": {
       "rate": 170.84,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "EUR": {
       "rate": 1469.03,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "PHP": {
       "rate": 21.018,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "SGD": {
       "rate": 1038.2,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     },
     "CNY": {
       "rate": 201.27,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
+      "retrieved_at": "2026-11-29T13:53:35.785239+00:00"
     }
   },
   "checks": {
