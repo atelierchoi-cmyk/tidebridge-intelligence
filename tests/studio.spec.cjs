@@ -89,3 +89,26 @@ test('Taipei finalized venue and official ticket tiers displayed, with separate 
  expect(dossier.ticket_prices).toEqual([5880,4880,3880,2880,1440]);
  expect(errors).toEqual([]);
 });
+
+test('Lee Dong-wook Taipei source ticket tiers enable venue-level BEP and guarantee simulation without paid-sales data',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await page.locator('#artist').fill('이동욱');
+ await page.locator('#search button').first().click();
+ await expect(page.locator('#venue-deal')).toContainText('NTU Sports Center 1F');
+ await expect(page.locator('#venue-deal')).toContainText('SVIP');
+ await expect(page.locator('#venue-deal')).toContainText('5,880 TWD');
+ await expect(page.locator('#venue-deal')).toContainText('BEP 판매 장수');
+ await expect(page.locator('#venue-deal')).toContainText('개런티');
+ await expect(page.locator('#vdeal-seats')).toHaveValue('2000');
+ await expect(page.locator('#history')).toContainText('실제 판매 가능 좌석은 미확인');
+ const prev=await page.locator('#vdeal-outputs').innerText();
+ await page.locator('#vdeal-guaranteeUsd').fill('25000');
+ const changed=await page.locator('#vdeal-outputs').innerText();
+ expect(changed).not.toBe(prev);
+ const e=await page.evaluate(()=>window.TBI_Venue.calculate({seats:2000,occupancy:70,mixes:[15,25,35,25,0],productionUsd:0,guaranteeUsd:0,withholding:0,feePercent:0,taxPercent:0,riskPercent:0,targetMargin:12,krwPerTwd:45,krwPerUsd:1450},[{name:'SVIP',price:5880},{name:'VIP',price:4880},{name:'A',price:3880},{name:'B',price:2880},{name:'Accessible',price:1440}]));
+ expect(e.bepTickets).toBe(0);
+ expect(e.weighted).toBe(4130);
+ expect(e.sold).toBe(1400);
+ expect(errors).toEqual([]);
+});
