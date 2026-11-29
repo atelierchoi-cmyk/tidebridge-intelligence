@@ -141,6 +141,211 @@
           "source_type": "OFFICIAL"
         }
       ]
+    },
+    {
+      "id": "LEE_DONG_WOOK",
+      "name": "LEE DONG WOOK",
+      "aliases": [
+        "이동욱",
+        "Lee Dong-wook",
+        "Lee Dong Wook",
+        "LEEDONGWOOK",
+        "Lee Dongwook"
+      ],
+      "agency": "KINGKONG by STARSHIP",
+      "official_url": "https://www.dongwook.jp/news/9624",
+      "event_type": "Actor Fan Meeting",
+      "tour_name": "MY SWEET HOME",
+      "year": 2025,
+      "confirmed_cities": 8,
+      "confirmed_by": "KINGKONG by STARSHIP via press release coverage",
+      "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
+      "verification": "AGENCY_STATEMENT_REPORTED",
+      "rights_status": "UNKNOWN",
+      "paid_attendance": null,
+      "realized_gross": null,
+      "scenario_kind": "actor_fanmeeting",
+      "suggested_planning_cities": [
+        [
+          "Tokyo",
+          5000,
+          150
+        ],
+        [
+          "Osaka",
+          2500,
+          150
+        ],
+        [
+          "Taipei",
+          3000,
+          120
+        ],
+        [
+          "Bangkok",
+          3000,
+          110
+        ],
+        [
+          "Manila",
+          3000,
+          100
+        ],
+        [
+          "Hong Kong",
+          3000,
+          130
+        ],
+        [
+          "Shanghai",
+          3000,
+          120
+        ],
+        [
+          "Singapore",
+          2000,
+          150
+        ]
+      ],
+      "planning_note": "Unverified illustrative capacities and USD average ticket prices. Not confirmed venue configurations, demand forecasts, or local promoter bids.",
+      "events": [
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "date": "2025-05-06",
+          "venue": "Tokyo International Forum Hall A",
+          "ticket_currency": "JPY",
+          "ticket_prices": [
+            13500
+          ],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://www.leedongwook.jp/2025fm/0001.html",
+          "source_type": "ORGANIZER_OFFICIAL"
+        },
+        {
+          "city": "Osaka",
+          "country": "Japan",
+          "date": "2026-02-12",
+          "venue": "Grand Cube Osaka",
+          "ticket_currency": "JPY",
+          "ticket_prices": [
+            14000,
+            22000
+          ],
+          "ticket_price_note": "General seat ¥14,000 and VIP total ¥22,000 (¥8,000 upgrade). VIP fee is included in the total, not an additional stand-alone ticket.",
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://www.dongwook.jp/news/9617",
+          "source_type": "OFFICIAL_FANCLUB"
+        },
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "date": "2026-02-14",
+          "venue": "Tokyo International Forum Hall A",
+          "ticket_currency": "JPY",
+          "ticket_prices": [
+            14000,
+            22000
+          ],
+          "ticket_price_note": "General seat ¥14,000 and VIP total ¥22,000, tax included.",
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20260214_1125",
+          "source_type": "VENUE_OFFICIAL"
+        },
+        {
+          "city": "Manila",
+          "country": "Philippines",
+          "date": null,
+          "venue": null,
+          "ticket_currency": null,
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
+          "source_type": "AGENCY_STATEMENT_REPORTED"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "date": null,
+          "venue": null,
+          "ticket_currency": null,
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
+          "source_type": "AGENCY_STATEMENT_REPORTED"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "date": null,
+          "venue": null,
+          "ticket_currency": null,
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
+          "source_type": "AGENCY_STATEMENT_REPORTED"
+        },
+        {
+          "city": "Bangkok",
+          "country": "Thailand",
+          "date": null,
+          "venue": null,
+          "ticket_currency": null,
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
+          "source_type": "AGENCY_STATEMENT_REPORTED"
+        },
+        {
+          "city": "São Paulo",
+          "country": "Brazil",
+          "date": null,
+          "venue": null,
+          "ticket_currency": null,
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
+          "source_type": "AGENCY_STATEMENT_REPORTED"
+        },
+        {
+          "city": "Mexico City",
+          "country": "Mexico",
+          "date": null,
+          "venue": null,
+          "ticket_currency": null,
+          "ticket_prices": [],
+          "venue_capacity": null,
+          "sellable_capacity": null,
+          "paid_tickets": null,
+          "boxoffice_gross": null,
+          "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
+          "source_type": "AGENCY_STATEMENT_REPORTED"
+        }
+      ]
     }
   ]
 }
