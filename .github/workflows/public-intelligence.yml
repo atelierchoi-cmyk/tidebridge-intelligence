@@ -36,5 +36,6 @@ jobs:
             echo "No public data changes"
           else
             git commit -m "data: update public IP signals and reference FX"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
