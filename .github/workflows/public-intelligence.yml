@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/public-intelligence.yml'
       - 'scripts/collect_public.py'
+      - 'scripts/refresh_ip_db.py'
+      - 'data/ip-catalog.json'
   schedule:
     - cron: '17 8 * * *'
 permissions:
@@ -27,11 +29,13 @@ jobs:
           python-version: '3.12'
       - name: Collect public metadata and rates
         run: python scripts/collect_public.py
+      - name: Update per-IP activity database (all artists, actor works and K-pop releases)
+        run: python scripts/refresh_ip_db.py
       - name: Commit public data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/public-intelligence.json
+          git add data/public-intelligence.json data/ip-activity.json data/ip-activity-changes.json
           if git diff --cached --quiet; then
             echo "No public data changes"
           else
