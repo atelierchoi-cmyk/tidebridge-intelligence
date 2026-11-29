@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T12:51:44.971669+00:00",
+  "updated_at": "2026-11-29T13:51:48.719687+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -66,27 +66,87 @@
     "KANG HOON",
     "KIM JI WON",
     "A.C.E",
-    "FORESTELLA"
+    "FORESTELLA",
+    "서인국",
+    "노상현",
+    "이준혁",
+    "남궁민",
+    "김성철",
+    "황인엽",
+    "김지석",
+    "소지섭",
+    "이제훈",
+    "허남준",
+    "현빈",
+    "박성훈",
+    "우도환",
+    "안보현",
+    "최진혁",
+    "김재영",
+    "고경표",
+    "임시완",
+    "양세종",
+    "배인혁",
+    "김재원",
+    "공명",
+    "주지훈",
+    "채종협",
+    "김무열",
+    "공유",
+    "차우민",
+    "김요한(위아이)",
+    "윤계상",
+    "위하준",
+    "신승호",
+    "주종혁",
+    "배현성",
+    "문상민",
+    "김동희",
+    "지창욱",
+    "조인성",
+    "강하늘",
+    "박보영",
+    "임지연",
+    "손예진",
+    "나나",
+    "이나영",
+    "정은채",
+    "이청아",
+    "최수영",
+    "박신혜",
+    "설인아",
+    "김혜윤",
+    "박은빈",
+    "고윤정",
+    "신예은",
+    "함은정",
+    "장나라",
+    "이성경",
+    "김태리",
+    "정채연",
+    "추자현",
+    "신세경",
+    "수지"
   ],
   "watched_today": [
-    "BTS",
-    "TOMORROW X TOGETHER",
-    "CORTIS",
-    "SEVENTEEN",
-    "TWS",
-    "ENHYPEN",
-    "ILLIT",
-    "LE SSERAFIM",
-    "BOYNEXTDOOR",
-    "EXO",
-    "NCT 127",
-    "NCT DREAM",
-    "NCT WISH",
-    "RIIZE",
-    "aespa",
-    "Hearts2Hearts"
+    "노상현",
+    "이준혁",
+    "남궁민",
+    "김성철",
+    "황인엽",
+    "김지석",
+    "소지섭",
+    "이제훈",
+    "허남준",
+    "현빈",
+    "박성훈",
+    "우도환",
+    "안보현",
+    "최진혁",
+    "김재영",
+    "고경표"
   ],
-  "watch_batch": 0,
+  "watch_batch": 4,
   "observations": [
     {
       "id": "b4238792e5180f3398ca",
@@ -109,6 +169,20 @@
       "published_at": "Wed, 30 Sep 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "SBS Star",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "692d59332beef28b3853",
+      "title": "South Korean actor Hwang In-youp is coming to Manila for his “In Love” fan meeting tour, his agency says. Further details, such as the event’s exact date and venue, have yet to be announced. In-youp is known for starring in dramas such as “True Beauty,” “The - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV201VHJhdHpnYWdicW4teHJGNlBRel8xYy1UYjNTa1Exa2l4bzRYYXpMLTVXc1Y3eHVlZ0pmaTZrd1NYSjNXWlZOTTJ0TFo3cndPUnRCRUNVSDcydDdWMUR3YWFQN1BKY0pQanIzUnAtbnBvSGdOZ2NJQ2NwaHFkUzdJaHM0UjJ0dGZrNFFqZ3pGSWJvWGwzRk9uVUk5cU0zOHR1UFktWUZmS3ZkNm16bER1WU1HWFdWZzNVeDA0SXgwbUdYQU9oXzVfU1ZVSElpSjhFRHByQQ?oc=5",
+      "published_at": "Wed, 30 Oct 2024 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -1657,6 +1731,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "b19fad3f4581f153526c",
+      "title": "South Korean actor Hwang In-youp is returning to Manila on Oct. 31 for his “To You” fan meeting tour, according to his agency KN Studio and local promoter L-Squared Productions. He is known for starring in dramas such as “True Beauty,” “Family By Choice,\" - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGQ1TXhHOTJSaFBuQU1GUF9NX09FMXhKT2tZbl9Kc0k1cXZnOVM5bDEwaEFZSEg3SHU5aUQyckYyRmM2WFpiYkNfTjdVUi10TFZqZjdyRjZ4cEJTSmdjeUFVNXZtaGxuaEh5TWdGbFVVV3hEUHBVazNzLVdyUXN5UVJnUzRiYkZnaGR0VGhacFpVWnZIYmsxS19MMzVGblN0dWJ1V2FPZUZaLW8wSjMxZUNsRmltMl9wR2lLakVkdkR1dm51X2FDM2tQV0dRVmNHUHRmRUpxVQ?oc=5",
+      "published_at": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "dea6ed0037242c8f4d47",
       "title": "Singer Tiffany Young, best known as a member of the iconic K-pop group Girls' Generation, is set to return to Manila in July for a \"fan concert,\" her agency said. - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMHQ0cWN1YkM3YU9HR05JcXZMZmVWMmZQei0wUkVIVzF2cy1yNFFNa3h5clhwT3MtZWhla2hVVHN4Y1o2dE51aWJBM3VWeC04c1p2NlhHMjZpek5ET2FpZUc3cXVTNjVHbWhTMXdMX3hkNjB4c3NUM3pCSERvOG42MXd0NmQtcVFVS05yejBfSzgxZXEtTzRqamVLWTJTenhENW5uMGVndGV0amVzcTVHa240VXZvX3R4aV9oTDlia2lqX0ZRTTVpc2JtdUNqMlQ2Q3ZVcFBQUQ?oc=5",
@@ -2511,6 +2599,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "885ce023ab05dbeadf0a",
+      "title": "BIGBANG announces spring 2027 Los Angeles concert. Get tickets today - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc2JORm92Z3Buc01HeXJ1WW81ZVFrRE9yRmlpY3dyWGw1eHk1MlVBMGY2ZUQtNF9MU1JwZ05PbU9PRnFZU1JvWnZSTGxpNnlDSHJvcTNjQ3poXzhETEpyYm94cjJZRy0tdkpMVVNCTnUyWmNzOVJXVi1HRnJFazItV0k0X19pMHREWDZsZGIyUlpPalBFbEhITHVYZHpBc2RsOGRrN1l6OXg?oc=5",
+      "published_at": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "New York Post",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "551481c114ddd641bdd1",
       "title": "BTS on Netflix: What to Know About the Comeback Performance and Documentary - Netflix",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHpuY3RQdTVNWnZfRnMxREFTdGJKZTkxZENRNFZjRUV0Szh0bXFkWUVYNzE2N2tjai1DUXQ4MHIwMG5TTTVqdUs1Y0hRQjQ0dHFMMnZ6ZEpWNWhfQ00wSG1KemJ6dWp2NGNKMmtPWlRDaEd5YkhPNU1Dc2xLRHFrbG1UeE5tdUw5ZXJROVZR?oc=5",
@@ -3035,6 +3137,20 @@
       "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
       "category": "tickets",
       "source_name": "Big Country News |",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "31d32940521d8d0766da",
+      "title": "HUNTR/X announces 2027 ‘KPop Demon Hunters’ Golden World Tour - 101.5 CIL-FM",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXJrcG95bVV1bGJoV1pJTEVzQUFwNUtCVzh4YjBtOWt6ZEZSa3NNN1JleF9hRjdSNzhYX3AxYVdUU0x6a0s4R3REblF4cjg4SlQwSl84ZTlwbFIwTGxjMTh0Y2R5YVJNTno0aUFudXhpd0NMMkQwXzQ5eHVIeC14Qkt5NWZQbjRtVy02c0UzX1NkMHpvalY4Sk5Fbw?oc=5",
+      "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "category": "world-tour",
+      "source_name": "101.5 CIL-FM",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -4177,6 +4293,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "3249444eeb7eabe785e2",
+      "title": "HANDA NA BA ANG WALLETS N'YO? 💸 Ticket prices for South Korean actor Hwang In-youp’s “To You” fan meeting in Manila have been announced. Tickets are priced from P5,000 to P11,500 and will go on sale beginning Aug. 30, promoter L-Squared Produ - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdEFDbzNLWVg2OW9IYTJneno4eEFPZklkN0J4d19iV0UzZDRSWi04a09qZGx1VllLaFhGZFVNQkZVVWh2TllzT0N1LVJqelUwUXlPWXRKM28xSnFJZkRJbjdFVzR3SXdGRmJEczRsakJyX1MwWFRQX1o0THBTLW5WQnNxLTJoLV9NanNFakZRd3ZQc1ljcXRhSGptLTBtTTdoaDREbUlsTGxDMFdLVkxabkVNMExnVUNWdTVRTkl3SjFJOFU5Tl9YWFVHalRjQ0haU3g2RmdB?oc=5",
+      "published_at": "Sun, 09 Aug 2026 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "5e39378dfd7f4be3d78b",
       "title": "BOYNEXTDOOR — K-Pop Group Rocks Historic New York Venue - The Korea Daily",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56YlpMWWZKRWpVUzJKT3hWMU1vVGh2cGRKZWdGczRJUHVkUTkxTHpmeF9UT0VKc0poNnNWRmxsWTN5YlVlYU1VNUttWm9kSGtUTFFXLVBIanZ5Z1hSUmNjZ1hDekhuZw?oc=5",
@@ -4309,6 +4439,20 @@
       "published_at": "Sun, 02 Mar 2025 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "GMA Network",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "937410e4103fd8f0a294",
+      "title": "IN LOVE MALALA KAY HWANG IN-YOUP OPPA! 🫰 Hwang In-youp made his Filipino fans, called HIYLIY, swoon over his charm and great fan service during his “In Love” fan meeting on January 25, 2025 at the New Frontier Theater. The South Korean actor is - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODlnbk1RLWd0dTlWUWFUU0NnNHFrQV9jdlFaWHhDanEtR05PX0Nzd25tbzV3U3U1b2NMMEYyODBGbUZQY3ZrcWwtMVJTanZ0WDNSVmRHNXNCcmdiTjVnd3I5MldCYk9VeldSUTI0aEk4eWgxS05RT3pmeXM2aWxMV1BibnhrQzJpamozNUgxbEo1Z29KS19sSnQ2UjFTLTF4blVVM0tscm1QNjE3WnpMaDloN2JVbzY0SDM5OFJhalZiYjAyajVyOGpHM0NoeXpoQVpNWFNrTEVVclVY?oc=5",
+      "published_at": "Sun, 02 Feb 2025 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -6389,6 +6533,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "3a437509613d01aa5738",
+      "title": "K-drama Star Woo Do-Hwan To Meet Fans At Lancôme Singapore Pop-Up - Travel and Leisure Asia",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWxvdEdYRGUtM0NSOVN0N3RKSHhjdEhhYTdqa3FWX045Mk1WdWpsUUFTcGMyNU82VzRFSFpsZElzVWF1NDlLSkNab3ViTW1zbEtKamdSLV8wbE40RDJ1a2VscGJXRjlzd0s4VXZFQmU3RlJOaTVGR1lQckpiU3p6T3hYbU9lME9mdndMcF9DNFlMRTZhNnBweERjeXBlTUVnX0ww0gGoAUFVX3lxTE5Kemt2TXBuUDh1QV9FRUpPNmF2QjNkaGc4Y1hCZEtmQUxYWlFZbDAyaEdpWFpSSG44MGNkUl9NNTlEMkR5YTJoaElLaTh5c2QtOGJtb1Z4WnlGeXRQVXJYNWE0WWlYYUQ0YlN4MmhVYjk1NjBabmZfd3luRllpQl9NX3lyMWNxd2hlU1NJNGRjYl9STXpCbkwwSWhYekQzQk9fNmg2WkNuNQ?oc=5",
+      "published_at": "Mon, 07 Aug 2023 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Travel and Leisure Asia",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "7757f19714247fe60e5b",
       "title": "FTISLAND’s Lee Hong Ki Explains Why He Would Never Publicly Date Again - Soompi",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTTVZeV9fLWxCX3dob19BY0hGelEzWGtFZzVIcGhqVmVWTVlVV0d1cWh6cGYyZFg3Q0hOdFJELV9pSnV3OU9QdVJmNFVyLVRxM3hoMUExMkZsdTVCbVlhTTNvRFZQZzFWZWFZT0t1Wmw1MnAwcWxPWDVWWlVUYUx1S2NQVTlycVZjU3JkdmNkdDFVRXBNRlhn?oc=5",
@@ -6717,6 +6875,20 @@
       "published_at": "Fri, 31 Jul 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "조선일보",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "a0a766c131ff0e7034e7",
+      "title": "South Korean actor Hwang In Youp arrived in Manila Friday night, Oct. 30, for his “To You” Fan Meet produced by L-Squared Productions The Fan meet will be held at the New Frontier Theater in Quezon City on Saturday, Oct. 31. | via Anna Cerezo, ABS-CBN - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS1NjbWc1eV9udnMzWmNaZ2dhSDFZTVJBVE9BY1BZZ0JTMjlDRkJudmZpOUJWSE1Mc1NEWS15LTI1YkhTOFVNNllZbXBKN1N2dkt2N0NfUGVnZ1dzQm5YZ3J0QkpTZU1wV1duN0hmeURuV01sUVc4YTRSQkxSWWRjdUhwYkJvY2pHS1RSLVZVUC1PcVh6M1hSRlRtOFJiNG9RY01reDBmU1hnT2ladkxiWWxHaVIyUkV4WmRhMjhTUGRvSmxxUEQteWpGaEYydUg3cHY0VExKWQ?oc=5",
+      "published_at": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7887,6 +8059,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "ccdf32ef9cf2a4c2ef21",
+      "title": "CAN’T WAIT TO SEE YOU, IN-YOUP! 🫶 Viu Philippines reveals the ticket prices and fan perks for the highly anticipated Hwang In Youp fan meeting tour \"In Love,\" scheduled for January 25, 2025, at the New Frontier Theater in Manila. Tickets will go on sale sta - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeE9PblhTdG5PWnBGYXRZOVlvM19jRkF0VlBoekh0MERGSnRtNUFjbUFTYjRSSjBaRzJ1NndTSzhRSlJ2MlIxWHhKRmIydjc3Y2VPWERTclpEOFJYOGlSejE4S1JCRlByM1IwakFKWk9Lc0EtcUl4c1NTa3c1Z1FzT05SN09Qa2NvZHhSR1htaHpXTnRaQUhham1CQ3hPZGUzZXNhZTY0dlRGb0YyT0M2d1pObjQ2MTdrcGE3Z3JmdHFqRm1JSDlEc1F2a2M0UGNUaHZYcHgtVGRRUTdE?oc=5",
+      "published_at": "Fri, 06 Dec 2024 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "286bd682ed955765d853",
       "title": "Kim Seon-ho on reuniting with Filipino fans during 'Love Factory' fan meeting: 'It makes me happy' - ABS-CBN",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWGkyd0VyZnlFNmlQZXc3TGhIVUt3UE5Yb0xETnhPU2gxV3J5VmdpTlFmYUwyak5MelVnY016RmJLbklMMkNkQlN6M0JXdmpIWnhaWlRVWHpjUTU4WlJKdUk1SFVUbkY2a3htS1hXV2ZteGJxUnZSdW1pTWI1dUQtRXQtVG1pZ2RyN0xjQjVpeWVYWE5UWktwR25BMDFBdk9VYWRSZDNIZmkzN1hoaDZiZjVPSms0bDctNXE3eVM0Ulo4N0ZpOE9zTlVidUJpSGdjZ2Z0QXJtOXUtU2xCYVBCaE5TQ0NzY0pKTGc2cHFSY01BQQ?oc=5",
@@ -8032,55 +8218,55 @@
       "rate": 1339.25,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "JPY": {
       "rate": 8.3998,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "TWD": {
       "rate": 40.615,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "THB": {
       "rate": 39.41,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "HKD": {
       "rate": 170.84,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "EUR": {
       "rate": 1469.03,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "PHP": {
       "rate": 21.018,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "SGD": {
       "rate": 1038.2,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     },
     "CNY": {
       "rate": 201.27,
       "date": "2026-11-29",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-11-29T12:51:44.971669+00:00"
+      "retrieved_at": "2026-11-29T13:51:48.719687+00:00"
     }
   },
   "checks": {
