@@ -1,0 +1,27 @@
+name: Validate Intelligence Data
+on:
+  push:
+    paths:
+      - 'data/**'
+      - 'artist-intelligence.js'
+      - 'index.html'
+      - 'tests/verify.py'
+      - '.github/workflows/validate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify curated facts and unknown capacity invariants
+        run: python tests/verify.py
+      - name: Verify browser JavaScript syntax
+        run: |
+          node --check artist-intelligence.js
+          node --check public-feed.js
+          node --check language.js
