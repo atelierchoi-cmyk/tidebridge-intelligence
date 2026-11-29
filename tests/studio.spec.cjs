@@ -22,7 +22,7 @@ test('Research source and scenario data are clearly distinguished',async({page})
  await expect(page.locator('#evidence')).toContainText('ASSUMPTION');
  await expect(page.locator('#evidence')).toContainText('UNKNOWN');
  await page.locator('#artist').fill('ATEEZ');
- await page.locator('#search button').click();
+ await page.locator('#search button[type=submit], #search button:not([type])').first().click();
  await expect(page.locator('#overview')).toContainText('ATEEZ');
  await expect(page.locator('#history')).toContainText('검증된 아티스트 공연 이력');
 });
