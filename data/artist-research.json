@@ -178,7 +178,7 @@
         ],
         [
           "Taipei",
-          3000,
+          2000,
           120
         ],
         [
@@ -207,7 +207,7 @@
           150
         ]
       ],
-      "planning_note": "Unverified illustrative capacities and USD average ticket prices. Not confirmed venue configurations, demand forecasts, or local promoter bids.",
+      "planning_note": "Taipei 2,000 seats is a planning assumption supported only by a venue-level ~2,000 seated guide, NOT a confirmed show-specific sellable inventory. 1,400 sold is user-reported, not verified. All other city capacities and USD ATPS are scenario assumptions.",
       "events": [
         {
           "city": "Tokyo",
@@ -292,16 +292,58 @@
         {
           "city": "Taipei",
           "country": "Taiwan",
-          "date": null,
-          "venue": null,
-          "ticket_currency": null,
-          "ticket_prices": [],
+          "date": "2026-01-31",
+          "venue": "NTU Sports Center 1F (National Taiwan University Sports Center)",
+          "ticket_currency": "TWD",
+          "ticket_prices": [
+            5880,
+            4880,
+            3880,
+            2880,
+            1440
+          ],
           "venue_capacity": null,
           "sellable_capacity": null,
           "paid_tickets": null,
           "boxoffice_gross": null,
-          "source": "https://news.tf.co.kr/read/entertain/2314961.htm",
-          "source_type": "AGENCY_STATEMENT_REPORTED"
+          "source": "https://toofish.kktix.cc/events/1fc8a87d",
+          "source_type": "ORGANIZER_TICKETING_OFFICIAL",
+          "time_local": "16:00",
+          "previously_announced_venue": "Taipei Heping Basketball Gymnasium",
+          "venue_changed": true,
+          "venue_change_reason": "Organizer announced change for stage planning, sightlines and acoustics.",
+          "ticket_tiers": [
+            {
+              "name": "SVIP",
+              "price": 5880
+            },
+            {
+              "name": "VIP",
+              "price": 4880
+            },
+            {
+              "name": "A",
+              "price": 3880
+            },
+            {
+              "name": "B",
+              "price": 2880
+            },
+            {
+              "name": "Accessible",
+              "price": 1440
+            }
+          ],
+          "venue_seated_estimate": 2000,
+          "capacity_basis": "Local venue guides suggest approximately 2,000 seated for NTU Sports Center 1F. This is NOT confirmed configured sellable capacity for Lee Dong-wook 2026-01-31.",
+          "capacity_source": "https://memeon-music.com/2020/02/29/ntusportscenter/",
+          "reported_paid_tickets_unverified": 1400,
+          "reported_paid_tickets_provenance": "User-provided provisional claim; ticketing/settlement report not verified. Do not use as official paid tickets.",
+          "show_sellthrough_if_user_figures_valid_percent": 70,
+          "organizer": "兩隻魚娛樂科技有限公司 (Two Fish Entertainment)",
+          "ticketing_platform": "KKTIX",
+          "ticket_price_note": "Organizer KKTIX final venue announcement: SVIP NT$5,880; VIP NT$4,880; A NT$3,880; B NT$2,880; accessible NT$1,440. These are advertised face values, not achieved average ticket price.",
+          "verification": "OFFICIAL_VENUE_DATE_TICKET_PRICE; CAPACITY_ESTIMATED; SALES_UNVERIFIED"
         },
         {
           "city": "Bangkok",
