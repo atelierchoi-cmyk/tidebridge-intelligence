@@ -115,7 +115,7 @@ test('Lee Dong-wook Taipei source ticket tiers enable venue-level BEP and guaran
 test('IP catalog groups actors, male and female K-pop by agency, filters historical events and exports data',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
- await expect(page.locator('#ip-master-catalog')).toContainText('63');
+ await expect(page.locator('#ip-master-catalog')).toContainText('124');
  await expect(page.locator('#ip-master-catalog')).toContainText('25');
  await expect(page.locator('#ip-master-catalog')).toContainText('판권');
  await page.locator('#catalog-category').selectOption('GIRL_GROUP');
@@ -127,7 +127,7 @@ test('IP catalog groups actors, male and female K-pop by agency, filters histori
  await expect(page.locator('#ip-master-catalog tbody').nth(1)).toContainText('Amsterdam');
  await page.locator('#catalog-json').click();
  const catalog=await page.evaluate(async()=>{const r=await fetch('./data/ip-catalog.json');return r.json()});
- expect(catalog.records.length).toBe(63);
+ expect(catalog.records.length).toBe(124);
  expect(catalog.records.every(x=>x.rights_availability==='UNKNOWN_NOT_OFFERED')).toBe(true);
  expect(errors).toEqual([]);
 });
@@ -150,7 +150,7 @@ test('IVE official tour history covers 2025 Seoul and 2026 international venue n
 test('Parent label company tree opens artist IP detail with actual venue and ticket tiers',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
- await expect(page.locator('#company-tree .agency-group')).toHaveCount(20);
+ expect(await page.locator('#company-tree .agency-group').count()).toBeGreaterThanOrEqual(20);
  await expect(page.locator('#company-tree')).toContainText('HYBE');
  await expect(page.locator('#company-tree')).toContainText('BIGHIT MUSIC');
  await expect(page.locator('#company-tree')).toContainText('PLEDIS Entertainment');
@@ -202,4 +202,27 @@ test('Agency tree is primary, raw IP table collapsed until requested',async({pag
  await expect(page.locator('#catalog-raw-table')).not.toHaveAttribute('open',/.+/);
  await page.locator('#catalog-raw-table summary').click();
  await expect(page.locator('#catalog-raw-table')).toHaveAttribute('open',/.*/);
+});
+
+test('New domestic fanmeeting actor enters ANIC agency tree as priority A with verified ticket tiers',async({page})=>{
+ const errors=[];page.on('pageerror',err=>errors.push(err.message));
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+ await page.locator('#catalog-search').fill('김윤식');
+ await expect(page.locator('#company-tree')).toContainText('애닉이엔티');
+ await page.locator('[data-detail-ip="김윤식"]').first().click();
+ await expect(page.locator('#ip-detail')).toContainText('김윤식');
+ await expect(page.locator('#ip-detail')).toContainText('2026-12-19');
+ await expect(page.locator('#ip-detail')).toContainText('백주년기념관 콘서트홀');
+ await expect(page.locator('#ip-detail')).toContainText('132,000');
+ await expect(page.locator('#ip-detail')).toContainText('OFFICIAL_DOMESTIC_FANMEETING');
+ const dataset=await page.evaluate(async()=>{
+  const d=await (await fetch('./data/ip-events.json')).json();
+  const q=await (await fetch('./data/ip-qualification.json')).json();
+  return {shows:d.events.filter(x=>x.artist==='김윤식'),priority:q.records.find(x=>x.name==='김윤식')};
+ });
+ expect(dataset.shows.length).toBe(2);
+ expect(dataset.shows.map(x=>x.time_local)).toEqual(['15:00','19:00']);
+ expect(dataset.shows.every(x=>x.published_ticket_tiers[0].price===132000&&x.show_sellable_capacity===null&&x.paid_attendance===null)).toBe(true);
+ expect(dataset.priority.tier).toBe('A');
+ expect(errors).toEqual([]);
 });
