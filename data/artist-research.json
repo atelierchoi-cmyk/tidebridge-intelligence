@@ -30,12 +30,14 @@
             13000
           ],
           "ticket_price_note": "Published range, not exhaustive seat tiers",
-          "venue_capacity": null,
+          "venue_capacity": 20000,
           "sellable_capacity": null,
           "paid_tickets": null,
           "boxoffice_gross": null,
           "source": "https://billboardphilippines.com/music/news/blackpink-jisoo-to-bring-lights-love-action-fanmeet-tour-to-manila-tickets-concert-fanmeet-march-2025/",
-          "source_type": "PRESS"
+          "source_type": "PRESS",
+          "capacity_basis": "Published venue maximum, not sellable capacity for this JISOO show",
+          "capacity_source": "https://www.aranetagroup.com/group-uniprom"
         },
         {
           "city": "Bangkok",
@@ -115,12 +117,14 @@
             988,
             788
           ],
-          "venue_capacity": null,
+          "venue_capacity": 14000,
           "sellable_capacity": null,
           "paid_tickets": null,
           "boxoffice_gross": null,
           "source": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/jisoo2025/?ebmsid=25015",
-          "source_type": "VENUE_OFFICIAL"
+          "source_type": "VENUE_OFFICIAL",
+          "capacity_basis": "Published venue maximum, not sellable capacity for this JISOO show",
+          "capacity_source": "https://www.asiaworld-expo.com/en-us/planning/venues/asiaworld-arena/specifications/"
         },
         {
           "city": "Hanoi",
