@@ -40,6 +40,18 @@ jobs:
             echo "No public data changes"
           else
             git commit -m "data: update public IP signals and reference FX"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            if ! (git pull --rebase origin main && git push origin HEAD:main); then
+              echo "Concurrent data changes detected; rebuild on latest main."
+              git rebase --abort || true
+              git fetch origin main
+              git reset --hard origin/main
+              python scripts/collect_public.py
+              python scripts/refresh_ip_db.py
+              git add data/public-intelligence.json data/ip-activity.json data/ip-activity-changes.json
+              if ! git diff --cached --quiet; then
+                git commit -m "data: refresh IP intelligence after concurrent update"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+            fi
           fi
