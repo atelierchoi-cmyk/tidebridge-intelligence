@@ -6,6 +6,9 @@ on:
       - 'studio.js'
       - 'research-engine.js'
       - 'venue-deal.js'
+      - 'catalog.js'
+      - 'data/ip-catalog.json'
+      - 'data/ip-events.json'
       - 'studio.css'
       - 'tests/studio.spec.cjs'
       - '.github/workflows/studio-qa.yml'
@@ -32,4 +35,5 @@ jobs:
       - name: Test live UI
         run: node --check research-engine.js
           node --check venue-deal.js
+          node --check catalog.js
           npx playwright test tests/studio.spec.cjs --browser=chromium --workers=1 --reporter=line
