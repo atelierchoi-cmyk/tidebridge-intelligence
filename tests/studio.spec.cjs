@@ -108,7 +108,7 @@ test('Lee Dong-wook Taipei source ticket tiers enable venue-level BEP and guaran
  expect(changed).not.toBe(prev);
  const e=await page.evaluate(()=>window.TBI_Venue.calculate({seats:2000,occupancy:70,mixes:[15,25,35,25,0],productionUsd:0,guaranteeUsd:0,withholding:0,feePercent:0,taxPercent:0,riskPercent:0,targetMargin:12,krwPerTwd:45,krwPerUsd:1450},[{name:'SVIP',price:5880},{name:'VIP',price:4880},{name:'A',price:3880},{name:'B',price:2880},{name:'Accessible',price:1440}]));
  expect(e.bepTickets).toBe(0);
- expect(e.weighted).toBe(4130);
+ expect(e.weighted).toBe(4180);
  expect(e.sold).toBe(1400);
  expect(errors).toEqual([]);
 });
