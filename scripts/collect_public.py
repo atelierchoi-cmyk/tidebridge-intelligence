@@ -12,7 +12,8 @@ QUERIES = [
  ("fan-meeting","Korean actor fan meeting 2027"),
  ("tickets","K-pop concert tickets 2027"),
  ("promoter","K-pop promoter tour announcement 2027"),
- ("rights-signal","K-pop 2027 tour announcement agency")
+ ("rights-signal","K-pop 2027 tour announcement agency"),
+ *[("artist-watch",name+" concert fan meeting 2027 tour tickets announcement") for name in ARTISTS]
 ]
 FX = ["USD","JPY","TWD","THB","HKD","EUR","PHP","SGD","CNY"]
 HEADERS = {"User-Agent":"TideBridgeIntelligence/0.1 (public metadata research; contact repository maintainer)"}
@@ -49,7 +50,7 @@ def run():
    for o in fetch_news(q,category):
     if o["id"] not in seen:seen[o["id"]]=o
   except Exception as ex:problems.append({"feed":category,"error":str(ex)[:200]})
- observations=sorted(seen.values(),key=lambda x:x.get("published_at",""),reverse=True)[:450]
+ observations=sorted(seen.values(),key=lambda x:x.get("published_at",""),reverse=True)[:900]
  # Never fabricate rates if provider is down.
  rates={}
  for currency in FX:
