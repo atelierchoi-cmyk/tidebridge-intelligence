@@ -32,5 +32,5 @@ function renderResults(target,query){target.replaceChildren();const lower=query.
 }
 function renderNews(host,observations){if(!observations.length){make("p",host,H("해당 검색어와 일치하는 기사 신호가 아직 없습니다.","No matching news signals found yet."));return}const ul=make("div",host);for(const a of observations){const p=make("p",ul);link(p,a.url,a.title);make("small",p," · "+(a.published_at||H("발표일 미확인","No publication date"))+" · "+a.verification_status)}}
 const b=document.createElement("button");b.type="button";b.dataset.page="Artist Intelligence";b.textContent="Artist Intelligence";b.onclick=()=>{[...NAV.children].forEach(x=>x.classList.remove("sel"));b.classList.add("sel");show()};NAV.prepend(b);
-const quick=make("button",document.querySelector("header"),H("아티스트 인텔리전스","Artist Intelligence"),"primary");quick.type="button";quick.onclick=()=>{location.hash="intelligence";b.click()};b.click()
+const quick=make("button",document.querySelector("header"),H("아티스트 인텔리전스","Artist Intelligence"),"primary");quick.type="button";quick.onclick=()=>{location.hash="intelligence";b.click()};window.addEventListener("tbi-language-changed",()=>{if(b.classList.contains("sel")){quick.textContent=H("아티스트 인텔리전스","Artist Intelligence");show()}});b.click()
 })();
