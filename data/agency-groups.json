@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-29",
+  "purpose": "Navigation grouping by company and known operating labels, NOT a verified beneficial ownership/contract rights graph",
+  "entity_kinds": {
+    "LABEL": "Officially listed HYBE music label; does not independently certify exact equity percentage",
+    "ACTOR_MANAGEMENT_LABEL": "Actor management brand/division, not necessarily separate legal subsidiary",
+    "DIRECT_ARTIST_ROSTER": "Direct company roster bucket; may contain separate management divisions",
+    "INDEPENDENT_OR_UNVERIFIED_GROUP": "No parent relationship asserted, other than agency as catalogued"
+  },
+  "groups": [
+    {
+      "id": "HYBE",
+      "name": "HYBE",
+      "kind": "PARENT_GROUP",
+      "source": "https://hybecorp.com/en/company/business",
+      "entities": [
+        {
+          "name": "BIGHIT MUSIC",
+          "kind": "LABEL",
+          "source": "https://hybecorp.com/en/company/business"
+        },
+        {
+          "name": "PLEDIS Entertainment",
+          "kind": "LABEL",
+          "source": "https://hybecorp.com/en/company/business"
+        },
+        {
+          "name": "BELIFT LAB",
+          "kind": "LABEL",
+          "source": "https://hybecorp.com/en/company/business"
+        },
+        {
+          "name": "SOURCE MUSIC",
+          "kind": "LABEL",
+          "source": "https://hybecorp.com/en/company/business"
+        },
+        {
+          "name": "KOZ Entertainment",
+          "kind": "LABEL",
+          "source": "https://hybecorp.com/en/company/business"
+        }
+      ]
+    },
+    {
+      "id": "SM",
+      "name": "SM Entertainment",
+      "kind": "MANAGEMENT_COMPANY",
+      "source": "https://www.smentertainment.com/",
+      "entities": [
+        {
+          "name": "SM Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER",
+          "source": "https://www.smentertainment.com/"
+        }
+      ]
+    },
+    {
+      "id": "JYP",
+      "name": "JYP Entertainment",
+      "kind": "MANAGEMENT_COMPANY",
+      "source": "https://www.jype.com/JYP",
+      "entities": [
+        {
+          "name": "JYP Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER",
+          "source": "https://www.jype.com/JYP"
+        }
+      ]
+    },
+    {
+      "id": "YG",
+      "name": "YG Entertainment",
+      "kind": "MANAGEMENT_COMPANY",
+      "source": "https://www.ygfamily.com/",
+      "entities": [
+        {
+          "name": "YG Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER",
+          "source": "https://www.ygfamily.com/"
+        }
+      ]
+    },
+    {
+      "id": "STARSHIP",
+      "name": "Starship Entertainment",
+      "kind": "MANAGEMENT_COMPANY",
+      "source": "https://www.starship-ent.com/about",
+      "entities": [
+        {
+          "name": "Starship Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER",
+          "source": "https://www.starship-ent.com/about"
+        },
+        {
+          "name": "KINGKONG by STARSHIP",
+          "kind": "ACTOR_MANAGEMENT_LABEL",
+          "source": "https://www.starship-ent.com/about"
+        }
+      ]
+    },
+    {
+      "id": "FNC",
+      "name": "FNC Entertainment",
+      "kind": "MANAGEMENT_COMPANY",
+      "source": "https://www.fncent.com/",
+      "entities": [
+        {
+          "name": "FNC Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER",
+          "source": "https://www.fncent.com/"
+        }
+      ]
+    },
+    {
+      "id": "KQ",
+      "name": "KQ Entertainment",
+      "kind": "MANAGEMENT_COMPANY",
+      "source": "https://kqent.com/",
+      "entities": [
+        {
+          "name": "KQ Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER",
+          "source": "https://kqent.com/"
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "name": "CUBE Entertainment",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "CUBE Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "name": "S2 Entertainment",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "S2 Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "name": "WAKEONE",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "WAKEONE",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "name": "THEBLACKLABEL",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "THEBLACKLABEL",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "name": "BLISSOO",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "BLISSOO",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "name": "VARO Entertainment",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "VARO Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "name": "MYM Entertainment",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "MYM Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "name": "Awesome ENT",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "Awesome ENT",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "name": "Fantagio",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "Fantagio",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "name": "npio Entertainment",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "npio Entertainment",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "name": "HighZium Studio",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "HighZium Studio",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A19",
+      "name": "BEAT Interactive",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "BEAT Interactive",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "A20",
+      "name": "Arts & Artists",
+      "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
+      "source": null,
+      "entities": [
+        {
+          "name": "Arts & Artists",
+          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
+          "source": null
+        }
+      ]
+    }
+  ],
+  "disclaimer": "2026-roster and legal ownership changes need independent confirmation. Artist overseas sales rights remain UNKNOWN."
+}
