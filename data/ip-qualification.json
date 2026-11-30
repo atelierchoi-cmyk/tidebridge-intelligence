@@ -7,12 +7,14 @@
   "tiers": {
     "A": "Confirmed source-linked overseas show or domestic fanmeeting evidence. Rights not verified.",
     "B": "Historical actor tour/fanmeeting lead. Must validate original source; no guarantee of available rights.",
-    "C": "No documented qualifying live-show history. Retain in catalog; omit daily high-cost research."
+    "C": "No documented qualifying live-show history. Retain in catalog; omit daily high-cost research.",
+    "D": "Official roster entry awaiting event qualification; monitor agency roster changes when supported."
   },
   "counts": {
     "A": 5,
     "B": 37,
-    "C": 82
+    "C": 82,
+    "D": 8
   },
   "records": [
     {
@@ -1331,7 +1333,7 @@
     {
       "ip_id": "IP0081",
       "name": "임시완",
-      "agency": "더블랙레이블",
+      "agency": "THEBLACKLABEL",
       "category": "ACTOR",
       "tier": "B",
       "daily_research": true,
@@ -2072,6 +2074,134 @@
       "archive_tour_note": null,
       "rights_availability": "UNKNOWN",
       "verification_state": "EVENT_SOURCE_LINKED_RIGHTS_UNKNOWN"
+    },
+    {
+      "ip_id": "IP0125",
+      "name": "ALLDAY PROJECT",
+      "agency": "THEBLACKLABEL",
+      "category": "MIXED_GROUP",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
+    },
+    {
+      "ip_id": "IP0126",
+      "name": "LEE KANG IN",
+      "agency": "THEBLACKLABEL",
+      "category": "ATHLETE",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
+    },
+    {
+      "ip_id": "IP0127",
+      "name": "KWAK DONG YEON",
+      "agency": "THEBLACKLABEL",
+      "category": "ACTOR",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
+    },
+    {
+      "ip_id": "IP0128",
+      "name": "TAEYANG",
+      "agency": "THEBLACKLABEL",
+      "category": "SOLO_MALE",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
+    },
+    {
+      "ip_id": "IP0129",
+      "name": "Vince",
+      "agency": "THEBLACKLABEL",
+      "category": "SOLO_MALE",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
+    },
+    {
+      "ip_id": "IP0130",
+      "name": "LEEJUNG LEE",
+      "agency": "THEBLACKLABEL",
+      "category": "DANCER",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
+    },
+    {
+      "ip_id": "IP0131",
+      "name": "ROSÉ",
+      "agency": "THEBLACKLABEL",
+      "category": "SOLO_FEMALE",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
+    },
+    {
+      "ip_id": "IP0132",
+      "name": "LEE JONG WON",
+      "agency": "THEBLACKLABEL",
+      "category": "ACTOR",
+      "tier": "D",
+      "daily_research": false,
+      "reason": "OFFICIAL_ROSTER_LISTED_EVENT_RESEARCH_PENDING",
+      "evidence_urls": [],
+      "source_linked_overseas_events": 0,
+      "source_linked_fanmeeting_events": 0,
+      "archive_tour_lead": false,
+      "archive_tour_note": null,
+      "rights_availability": "UNKNOWN",
+      "verification_state": "ROSTER_ONLY"
     }
   ]
 }

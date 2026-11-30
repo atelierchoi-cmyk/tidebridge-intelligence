@@ -168,14 +168,20 @@
       "id": "A11",
       "name": "THEBLACKLABEL",
       "kind": "INDEPENDENT_OR_UNVERIFIED_GROUP",
-      "source": null,
+      "source": "https://theblacklabel.com/?lang=ko",
       "entities": [
         {
           "name": "THEBLACKLABEL",
-          "kind": "DIRECT_ARTIST_ROSTER_OR_UNVERIFIED",
-          "source": null
+          "kind": "DIRECT_ARTIST_ROSTER",
+          "source": "https://theblacklabel.com/?lang=ko"
         }
-      ]
+      ],
+      "roster_verification": {
+        "scope": "OFFICIAL_HOMEPAGE_PUBLIC_LISTINGS",
+        "as_of": "2026-11-30",
+        "listed_ip_count": 12,
+        "source_url": "https://theblacklabel.com/?lang=ko"
+      }
     },
     {
       "id": "A12",
