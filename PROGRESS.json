@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T14:27:19.337311+00:00",
+  "generated_at": "2026-11-30T07:13:30.472168+00:00",
   "coverage_status": "PARTIAL_NOT_A_COMPLETE_CENSUS",
   "counts": {
-    "ip_count": 124,
-    "agency_count": 74,
+    "ip_count": 132,
+    "agency_count": 73,
     "company_group_count": 20,
     "source_linked_events_2024_2026": 40,
     "event_records_2024_2026": 40,
@@ -13,7 +13,10 @@
     "events_with_sourced_facility_capacity": 0,
     "events_with_sourced_sellable_capacity": 0
   },
-  "changes_since_previous_snapshot": {},
+  "changes_since_previous_snapshot": {
+    "ip_count": 8,
+    "agency_count": -1
+  },
   "events_by_year": {
     "2024": 2,
     "2025": 7,
@@ -24,13 +27,14 @@
     "A": 5,
     "B": 37,
     "C": 82,
-    "D": 0
+    "D": 8
   },
   "qualification_missing_for_ip_count": 0,
   "agency_verification_labels": {
+    "OFFICIAL_SITE_ROSTER_LISTED": 12,
     "OFFICIAL_VENUE_ORGANIZER_NOTICE": 1,
-    "REQUIRES_CURRENT_ROSTER_CHECK": 63,
-    "USER_ARCHIVE_ONLY_NEEDS_ROSTER_CHECK": 60
+    "REQUIRES_CURRENT_ROSTER_CHECK": 60,
+    "USER_ARCHIVE_ONLY_NEEDS_ROSTER_CHECK": 59
   },
   "event_verification_labels": {
     "EVENT_SOURCE_ONLY": 38,
@@ -38,16 +42,16 @@
   },
   "activity_db": {
     "available": true,
-    "updated_at": "2026-11-29T14:27:17.748106+00:00",
-    "ip_count": 42,
-    "success_count": 42,
+    "updated_at": "2026-11-30T07:13:26.942682+00:00",
+    "ip_count": 124,
+    "success_count": 124,
     "failed_count": 0,
     "selection_policy": "SAB_DAILY_C_WEEKLY_D_ROSTER_ONLY",
     "note": "Stored collector output only. Missing or stale data is not a successful run."
   },
   "automation": {
     "schedule_kst": "17:17 daily (08:17 UTC; GitHub may delay scheduled runs)",
-    "status_generation_run": "https://github.com/atelierchoi-cmyk/tidebridge-intelligence/actions/runs/46272895779",
+    "status_generation_run": "https://github.com/atelierchoi-cmyk/tidebridge-intelligence/actions/runs/46372044118",
     "deployment_status": "CHECK_LATEST_PAGES_RUN_SEPARATELY",
     "paid_api": "NOT_REQUIRED_BY_STATUS_SCRIPT"
   },
@@ -63,6 +67,26 @@
     "NEXT_TASKS.md"
   ],
   "recent_snapshots": [
+    {
+      "at": "2026-11-30T07:13:30.472168+00:00",
+      "counts": {
+        "ip_count": 132,
+        "agency_count": 73,
+        "company_group_count": 20,
+        "source_linked_events_2024_2026": 40,
+        "event_records_2024_2026": 40,
+        "artists_with_source_linked_events": 6,
+        "events_with_priced_ticket_tiers": 9,
+        "events_with_sourced_facility_capacity": 0,
+        "events_with_sourced_sellable_capacity": 0
+      },
+      "delta": {
+        "ip_count": 8,
+        "agency_count": -1
+      },
+      "activity_updated_at": "2026-11-30T07:13:26.942682+00:00",
+      "run": "https://github.com/atelierchoi-cmyk/tidebridge-intelligence/actions/runs/46372044118"
+    },
     {
       "at": "2026-11-29T14:27:19.337311+00:00",
       "counts": {

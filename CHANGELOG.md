@@ -7,5 +7,6 @@
 ## Recent automated snapshots (last 14)
 | UTC | IP | Agencies | 3y source-linked shows | Ticket-price shows | Delta shows |
 |---|---:|---:|---:|---:|---:|
+| 2026-11-30T07:13 | 132 | 73 | 40 | 9 | +0 |
 | 2026-11-29T14:27 | 124 | 74 | 40 | 9 | +0 |
 <!-- AUTO STATUS END -->
