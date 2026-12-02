@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T21:24:02.945077+00:00",
+  "updated_at": "2026-12-02T05:45:52.748840+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,18 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "손예진",
+    "최수영",
+    "박신혜",
+    "김혜윤",
+    "박은빈",
+    "신예은",
+    "이성경",
+    "김태리",
+    "수지",
+    "김윤식"
   ],
-  "watch_batch": 0,
+  "watch_batch": 2,
   "observations": [
     {
       "id": "b4238792e5180f3398ca",
@@ -712,6 +706,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "3d6f505a27d1dcda0515",
+      "title": "'KPop Demon Hunters' to Launch Golden World Tour in 2027: What to Know - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTlZsTGxvQ1dQMC04b3NqOHR2RVhvQmkwTzlpUmVmWEUyWTMwOVhQLTltel9Mdm51WFdPc1hYZW5aVktGRjU5dEhuSlZnQ3ZkcHZGWTY0SGFmcmNXVGZXTU4yeVFwWUFPdGFybEtZcjA4SFhlNndKQjV1YnhodzU4VjY2V0hXZ1h5TTc2VVRtN3JnT1RXQkRkejNQMVdHVEJrMzJZUTh6TTJYbjQ?oc=5",
+      "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "category": "world-tour",
+      "source_name": "Yahoo",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "3334ed6beff25e6a385d",
       "title": "Disney Worlds Collide Concert Tour - Chase Center",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFJFQk5vUExBazJGcVZCMm1tUDg5NHFYY2FBbjMzU3hoSEFsVi1oR01mNzRjT2t0ZHRSeXBNQTJTMC1mRjlpYWxxbWhDUDg1ZzV6c0RHWTd6eHhKTGF0TmNLc0Z6Q3VrVC1yMkdUREptSzgtNEhueF9id193S0ZhSGxwel91Zw?oc=5",
@@ -1096,6 +1104,20 @@
       "published_at": "Wed, 11 Jun 2025 07:00:00 GMT",
       "category": "fan-meeting",
       "source_name": "ABS-CBN",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "61967f85b5979a53caaf",
+      "title": "Ju Ji Hoon To Bring the Magic to Manila with First-Ever ‘JUNIVERSE’ Fan Meeting - hellokpop",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaS0xTGh1VDc3c2lUSWcxT1FRUW5lVTBLWGdnbFpJa1B3UlZGNjI3OXRYUTVham9nTnJFMUpQaHRuQmZ2bzV5ZDJ1T2hHdE02Mnozb3EtYlVLTUpZYzVmTUpnY3N6MTZDdHdYWFdraFFnZVlfRFNydTI5NmdoTV9weVFTTElycjJVcmc?oc=5",
+      "published_at": "Wed, 11 Jun 2025 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "hellokpop",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -2440,6 +2462,20 @@
       "published_at": "Tue, 14 Jul 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Ticketmaster Blog",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "9df2d2142cdee08ffeda",
+      "title": "GUMANA ANG DASAL, FILO VIPs! 😭👑\n \nK-pop icons BIGBANG have added a Manila stop to their \"XX : COSMOS\" world tour.\n \nTheir concert will take place at SMDC Festival Grounds on February 20, 2027. Ticket details have yet to be announced. (📸: BIGBANG/Facebook) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2ttbW9QcEVteVpJSFlYX0RmRWQ0UnRHRENlMjI0S0VRZG1DQk1pM1EzQmJ2ZnhlWDl1UzlwUnJMODZHTjFGeXdtUTM4M2ZjSXZlOVVkdVpDNXVrVGhIZnRUdU1jNHppSnN2Wi1PVmpJRjNWa2MyajhfM05kOXVjeGJxcGtWaHFoZFNPVmY4cGgyN2haaFFYckV2bHhuejhKXzQ3WTBXaWs1S0FRME9sMmxFZ1pwNFJSMFNiOHdYSXBVSkkzbVBZTTh2ejByc3BkbWxORVNkZw?oc=5",
+      "published_at": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -3890,6 +3926,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "08af966f03e8d14e9fac",
+      "title": "JUN-HO OPPA MEETS GREG GEGE! 👑 📼\n\n2PM member and ‘‘King The Land\" lead Lee Jun-ho meets Taiwanese actor and “Someday or One Day” lead Hsu Kuang-han, also known as Greg Hsu or Greg Han, in Taiwan!\n\nJunho recently went to Taiwan for his fan meeting tour titled, “Junho The Moment 2023.\" He is also set to visit the Philippines for the said event on November 11, 2023 at the Mall of Asia Arena. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc3E3cHd3ZDJPY2YzT3lQdDZSTnd3VGFRNTdJNWV3X0w2TFdwdVk1ZmVQZXhTbGFxT1c3R0M1TVJxTDFfd3pWUDAzOHZENnQtWVlsdXpVYVlTcnJ0QjlIQUs2dHQyN19ZaDkwc0tfdFZzaTI4ZnVUUTdQUE5KbXdlY29fSW0wYUJDbmlqNENQdWNhcjVEdWZSZ2Y5LUdvX0N5eW9lbDNaLWNRWFItSkhrV3VtZlRCcHdqMzVIcVNtMzI3eEFTSl9ENEdwcEkwN0N5VjJPYUpCY2RTQTg?oc=5",
+      "published_at": "Thu, 19 Oct 2023 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "7af311a1074b97b80353",
       "title": "Jisoo Sets Jakarta Fan Meeting: Here's What to Know - Tempo.co English",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTQtV014X09HQlJtNTd0N25rRGY5OERPQWJ0U0Z3T2NTOHhNcUFvZjRTTldHeDNLT2FoY2lGdHFLOGRIajF6b0V4Zk9nUFRfNlVaUzd1Y3pud2M2dzBaeEpCdDgxV0hWMmJENm1xSzVKaWc0NVREMXNzY0tGcjdraTFwZHVmZXB1OFE?oc=5",
@@ -4316,6 +4366,20 @@
       "published_at": "Thu, 09 Jul 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Chosunbiz",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "bb28851c9ca430605f51",
+      "title": "HELLO, BINGO! \"Extraordinary Attorney Woo\" Park Eun Bin can now call her fans \"Bingo.\" According to Soompi, Eun-bin announced through her official Twitter account that her official fandom name will be \"Bingo.\" She also announced that violet pink and light - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMm5GWW1Lb3hXX0haRmRZbWtNTkoyV3Q4Tmh6UTZFb19GYmlFalhuTUJLd0hRS0pZMzhlTXNpYURXOVFlWHo1SlhTS3dnTWU2cXNVOVg1aWF0YkxNNDgwVFJBd1pQUURyV2p4dFRxYWlicXlTaE9UMnR2a3lxZTdfYTAzT2FERjc4VTRmSnVjOEIzQnhMRUpKN2dXRzBaV2pmWlZuTHJSMEV3RG1nLURQSDFiT09fNm9KaHVaREZsU0R0TnJmVk5PdmR4SEY3UmtJQWs2bkhQLWdSOWdlcUE?oc=5",
+      "published_at": "Thu, 09 Feb 2023 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -4876,6 +4940,20 @@
       "published_at": "Sun, 26 Jul 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "allkpop",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "84ea4eedf05106af9119",
+      "title": "Rappler. . GOT7’s Jinyoung opens “Rendezvous” fan meeting in Manila on Sunday, February 26, with the JJ Project song “Coming Home.” #PARKJINYOUNGinMNL2023 rplr.co/entertainment - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2tvRTBzWkc1R2NWTHczVElhZ2VETUsyMXdfLWc0ZDJaMlhJREJQS0k4ZXVmbllpYTI5dXNhVG54WmZvVk9KX2dsYVlhVWVZbV9XVnZEME5ULW9NS2xvUUpsVm5fdE5TazI3b0xRMEJvRlRwRU1YcjBzSDVvOWRSX1VEOUpnU3pkSXJLeTQ0TlNGMm9GS1ptVkZOdTZ2NWhhQmR3Rg?oc=5",
+      "published_at": "Sun, 26 Feb 2023 08:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -6102,6 +6180,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "ffff84b9deb4f86a327e",
+      "title": "Yoo Yeon Seok Sells Out Fan Meeting Tickets In One Minute - hellokpop",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBybWp2VUVKVWZvVWdRV1NnV2pfNDlpTmhMMVRRQjFBaTJmb003amlpaXM3YTU1ckpKaDJJT18zLWNFWHlDamxWdXJJdXpTSUZ1Snk4dmhNdjdGNU94VXJXRmVKaVphOUpIQng3dVhZd2RrSjc0ZG9lVQ?oc=5",
+      "published_at": "Sat, 15 Sep 2018 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "hellokpop",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "c012d5f25f98f7e9e7e2",
       "title": "‘KPop Demon Hunters’ world tour coming to Oakland Arena for two shows in 2027 - RIFF Magazine",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56dGJtRm5sMHJkU09UMkxLTURDXzhOZFliejN5WXVuTjFXRjlsNzVWOUFnUjZDc3kxTFJ1SFgtRFBtN3ZmeHM1djVRemt0MDlMQXRzZ2h2aTdXV1RkNFZjVG9PZU5heWhDbTEtWUY5X2o0ZmtZaGhiZmZLNXI?oc=5",
@@ -6122,6 +6214,20 @@
       "published_at": "Sat, 14 Nov 2026 08:00:00 GMT",
       "category": "world-tour",
       "source_name": "Rockum",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "567e56a95dab815e7e49",
+      "title": "Netflix Confirms Massive New KPop Demon Hunters Event for 2027 - Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aZTc5bHJlMndCZmwzSXdLWE9hY0FaYmZRZnU1Q05xUGkzVERINE9Jd3ZURzUwcGxUV3pvRVg0ZEg5RXlNY0M3LVFOVXBwdTgwREV2R2tYVzNaQzB1Q2J5dVp5aFJXNV85RzYyQWxHdGdHcXdOYjFrbHZR?oc=5",
+      "published_at": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "category": "world-tour",
+      "source_name": "Comic Book Resources",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -6528,6 +6634,20 @@
       "published_at": "Mon, 31 Mar 2025 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "VnExpress International",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "635f63f0be9e596dbba2",
+      "title": "TAEMIN Expands His Global Tour Into 2027 with Seven New Stops Across Asia & Oceania - Mama's Geeky",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zdnhUdXdMRzVLQ2NzOW1hUFRReHdWZlBHckNJWHRQSkw3ZEtvb2Vha2lqbG9oZWlTNTU3VlF3NWY0a0hDbmRtajk2akhKWmRqWVZsaHB2aGFpcmtIWFEzSXh4Ym9PcHR5czlTS1Z3RncyOWQ5?oc=5",
+      "published_at": "Mon, 30 Nov 2026 19:00:36 GMT",
+      "category": "world-tour",
+      "source_name": "Mama's Geeky",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7144,6 +7264,20 @@
       "published_at": "Mon, 23 Mar 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "BBC",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "9ecd76ccfca3e26cd2cb",
+      "title": "Park Bo Gum Kicks Off First Fan Meet Tour in 6 Years — Singapore to Host Opening Southeast Asia Stop - hellokpop",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aNjJvQm1fbHBqS2FFSTlvN1dQQ0pOMWZtZTU5OGxPNFVTQmNySk9qeWM0VXRGcE95c1ByRUNOOUJBSTNxLTN4c0w1Q2lENjVocy1Ka2dGRmFMNFYxQzIxUmFTcjNXUlI1bmU2WXFoYmltUHRtRGt3cUlzT242Ukk?oc=5",
+      "published_at": "Mon, 23 Jun 2025 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "hellokpop",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -9098,6 +9232,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "e25438b4707ed611e8b3",
+      "title": "How to get KPop Demon Hunters tickets as general sale goes live for Golden UK tour - Radio Times",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TOHNsZVJ3enV3RjVadmN2ZjJXdkd4WkVyU3dDYnJET3NvYXJ1Vk5MREhQdTZQdUlZb2psMmRIazlfM0dvWVhJSVRuMWtRb0FsdXFGemNkQnZIMldTd1h6TjY5bzNpLS0ybDhwdEQ2d0RtWjRzdzhFVjVBZDQ?oc=5",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "Radio Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "547f2ae741d35cae59ef",
       "title": "K-pop girl group aespa joins Disney holiday special alongside global music stars - The Korea Times",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR2tYV3RkLVNfRHpMQmRZcGp4MlNYdHplaFQ1R3poYmF1S2FER0lyZDRIR1RCQTllNDUtblBMTHgtUzYySHFDRWt3ajBuZjVKaXJWNFAyNXJySDEwRkdFdURQMlRCY2NSeXFtRFlyNWtMWG56WDE4MmdLN18teXRXR0NrcUZULXNMUFl1TUh4N1Z3ek5MOGJhRVF2UEJRWjVCSXNYc3RJSmVkRVVUMDR1MEpmT0pVSW9RNDVpeS0xcWF2SlpPSi1nZkJHcXdXc3FaSUdBVNIB2gFBVV95cUxONHNFLV9ZWkkxM0l1THhGeVVUVnAwcU0zSlBfdk9iT2E2ZElNRFYzRmZOV3BKLUNaREw2QWhoRVJob1hhNS03bVRZVjJEbzVhdmt0LXNXNnprb3FJS2tRUjlWU1ByaTFCOVBBZ1Bnd0VfYjRYNUlyOWJpUDJFS0lwa1QzbkFzeVZFMHlsWkE5SThnbjFkZUxCSlBFbE9paXl5Tkc2T2RIeWxLS2R1Y0tuS2c4bkRhT250d2xYX0dkczFCemRPeVpZc0ZZaDFqVUR0Q0hhSDVCMmwxdw?oc=5",
@@ -9156,6 +9304,20 @@
     {
       "id": "d614f5332af21e8cc9d4",
       "title": "ABS-CBN News. . K-drama heartthrob Jung Hae-in thanks fans for attending the press conference for his \"Our Time\" fan meeting, which will be held this Saturday, December 21, at the New Frontier Theater. #JUNGHAEIN_OURTIME_MNL #HallyuCorner | via - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUtjalFreG5sOExXOVZXMFAtRzFmMGJYT1EtQTdDNFF4aU9PNHY4ZklibG5VUkZKLVB3dTRjUzdIbzlxdnVyTFVNQllIYWhqWGJJbWhxRU1kMTFULWMteFptajJyNnRONXdGcnBaYjctNnVLaGxuSEV2dl9qelliRU5FVlZwVldRbWtTczNJanh4VUt1eUx4VHVTaEJySlRCa1prN0tJMVZza3ZfRnczZWNNRmZyWjRKbmoxYVBMZnFYWWstaXJIMEQ2LU5RNloyQVFPT181c3I?oc=5",
+      "published_at": "Fri, 20 Dec 2024 08:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "189fbd5f147ba0033a2e",
+      "title": "ABS-CBN News. . K-drama heartthrob Jung Hae-in thanks fans for attending the press conference for his \"Our Time\" fan meeting, which will be held this Saturday, December 21, at the New Frontier Theater. #JUNGHAEIN_OURTIME_MNL #HallyuCorner | via April Benjamin, ABS-CBN News - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUtjalFreG5sOExXOVZXMFAtRzFmMGJYT1EtQTdDNFF4aU9PNHY4ZklibG5VUkZKLVB3dTRjUzdIbzlxdnVyTFVNQllIYWhqWGJJbWhxRU1kMTFULWMteFptajJyNnRONXdGcnBaYjctNnVLaGxuSEV2dl9qelliRU5FVlZwVldRbWtTczNJanh4VUt1eUx4VHVTaEJySlRCa1prN0tJMVZza3ZfRnczZWNNRmZyWjRKbmoxYVBMZnFYWWstaXJIMEQ2LU5RNloyQVFPT181c3I?oc=5",
       "published_at": "Fri, 20 Dec 2024 08:00:00 GMT",
       "category": "fan-meeting",
@@ -9341,6 +9503,20 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16aGJsV0F2MEtuOUtXNlM1MFZyYm9RSzdJMzFvWDlPLXNrelBtUDNZN2NGUWZrRERiWnZjcHhoV0JyZ2F4Ml9acVVmMUxCWVZEbC1WSGw1UnltVldtZl8tTERuYWhLTnMwRnc?oc=5",
       "published_at": "Fri, 13 Nov 2026 13:51:21 GMT",
       "category": "world-tour",
+      "source_name": "IMDb",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "330792f88df3c046b539",
+      "title": "KPop Demon Hunters Golden World Tour 2027: Dates, Tickets Available Now - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HdWxVYUlzRDJ5bmdKNDBfLUg3eXh3bm5ScTBlS05hYzhoM1NEXzU5ZW00WXdUMGdja001ellVTXdVOFhROEdLSUY0dFZGOUNCVkRZZVc3bFNVZDhuTXc5dTlwUlJpX0JXX2c5VlNn?oc=5",
+      "published_at": "Fri, 13 Nov 2026 13:50:08 GMT",
+      "category": "tickets",
       "source_name": "IMDb",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
@@ -9840,6 +10016,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "d454469e31bb143bff91",
+      "title": "HUNTR/X Is Coming to a City Near You! AEG Presents and Netflix Announce 'KPop Demon Hunters' Golden World Tour Starting June 2027 - Netflix",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU5UQy1xWFM3aTdNeXFGdXVNOHZETGlRS204Qm4xSGZqQTBhVHEtS2hmNXd5cDdqekpXMURoaUtLTk1XWVZOc0t3SFlxLVFDcG12cjJyN1kxWWY2Sld6emkyZU9sQWFTd0lkVGh0SWxnZ3J0SlF2LUhkWllGY1NhS0hjQ1VSZ3pXSExVbnhaUVh3UQ?oc=5",
+      "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Netflix",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "05b2d0bd80d857d9e192",
       "title": "BigBang adds Taiwan to its 20th anniversary tour - Taipei Times",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNXJtVURpRFZhVHgzTmE1RWI5cFlZY1FTWTkxdks0U1I0Qy10Z0FQamViV3kxc3llT21wemFwNko0UC1KYnBHSExURVNRVklMdzNuWVNRZWlJZmNWSzBYSHdKaDk2X21FTFExMnFveG5UZGxZcUxwN1F3?oc=5",
@@ -10304,64 +10494,69 @@
   ],
   "fx": {
     "USD": {
-      "rate": 1333.44,
-      "date": "2026-11-30",
+      "rate": 1328.26,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "JPY": {
-      "rate": 8.3542,
-      "date": "2026-11-30",
+      "rate": 8.3083,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "TWD": {
-      "rate": 40.451,
-      "date": "2026-11-30",
+      "rate": 40.359,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "THB": {
-      "rate": 39.327,
-      "date": "2026-11-30",
+      "rate": 39.208,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "HKD": {
-      "rate": 170.16,
-      "date": "2026-11-30",
+      "rate": 169.41,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "EUR": {
-      "rate": 1458.56,
-      "date": "2026-11-30",
+      "rate": 1448.5,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "PHP": {
-      "rate": 20.925,
-      "date": "2026-11-30",
+      "rate": 20.835,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "SGD": {
-      "rate": 1033.47,
-      "date": "2026-11-30",
+      "rate": 1029.03,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     },
     "CNY": {
-      "rate": 200.51,
-      "date": "2026-11-30",
+      "rate": 199.68,
+      "date": "2026-12-02",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-11-30T21:24:02.945077+00:00"
+      "retrieved_at": "2026-12-02T05:45:52.748840+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
-    "rss_feeds_total": 21,
+    "rss_feeds_succeeded": 14,
+    "rss_feeds_total": 15,
     "fx_pairs_succeeded": 9
   },
-  "errors": []
+  "errors": [
+    {
+      "feed": "rights-signal",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
