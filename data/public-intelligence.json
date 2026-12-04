@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T10:13:17.420996+00:00",
+  "updated_at": "2026-12-04T16:57:41.439043+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "김재영",
+    "고경표",
+    "임시완",
+    "양세종",
+    "배인혁",
+    "공명",
+    "주지훈",
+    "채종협",
+    "차우민",
+    "윤계상",
+    "위하준",
+    "주종혁",
+    "지창욱",
+    "조인성",
+    "강하늘",
+    "박보영"
   ],
-  "watch_batch": 0,
+  "watch_batch": 1,
   "observations": [
     {
       "id": "b4238792e5180f3398ca",
@@ -396,6 +396,20 @@
       "published_at": "Wed, 26 Jun 2024 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "hellokpop",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "c39d4dba85a1530194b1",
+      "title": "HELLO, GI CHEOL! 🖤\n\nEntertainment company Applewood announced that the South Korean actor Wi Ha Jun is bringing his “A Wively Day” fan meeting in the Philippines on September 15, 2024.\n\nHe is known for his roles in “The Worst of Evil,” “Little Women,” “Midnight,” and “Squid Game.” | via PhilSTAR Life  \n\nREAD: https://tinyurl.com/3k84ub32 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMmFhbkIyUlh5eDJwa196YnhfZjNveW5Ed2JPSkhXbmZXTE80VHBTZDBKTTFTNTZVeFMtYVk5S1JMQXNzal9ZRWxhdjlBSGFWcl9lNVFNMHlZS24tVlZsRlh1dVNNLUZTU0V4YXBwRGdmU0hGS0h4RjU0TlprY1IzYm4zdEVxZ2RScmhSd0I2dlNlb0VWVkFqNTFLdXIzcmhyZU1GZGVCVG5zdXNVN19PQWswbUFmXzAtT25zaDQtYXhpY1dqRVFEZWN0VUJjdEVOWE02SklMUHhFQ1k?oc=5",
+      "published_at": "Wed, 26 Jun 2024 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -1264,6 +1278,20 @@
       "published_at": "Wed, 11 Jun 2025 07:00:00 GMT",
       "category": "fan-meeting",
       "source_name": "hellokpop",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "c78916a1d15d9b1fe7bb",
+      "title": "Award-winning South Korean actor Ju Ji Hoon is set to visit the Philippines for the first time as part of his 2025 Asia-wide fan meeting tour, “JUNIVERSE”. https://tinyurl.com/3c3tfscc | via LatestChika.com - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSDhUbTYzMkc5MkItczNiZ2ZCZTB4bVBDWkVZT3JjaXcyel94Wk8zQ3NyMk9hdS0xNngzRjVIb3BCVDJNSkdoMHI2LVNuMENTeVczcWc3em43NUR5WGx2c244cGV1Yl9BVkttZnpxX1ExcWUyS0FoRE5KV1NiM3hUZVE0WjJiNHdOcUxQb0Vmek5WRTVjanFOM2g2Z1ppVU1FYXhZRFNvdFZ2enhqbzJRUERtZ09FeXpubzllMmFhdG9MR2VYYWdnU2Fvc1B2WlYzbmt6RUZMeHZnYzQ?oc=5",
+      "published_at": "Wed, 11 Jun 2025 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -2630,6 +2658,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "eb39d9e87882d5d7ae32",
+      "title": "Kiwoom: South Korea's Big 4 K-pop Agencies to Top 1 Trillion Won in 2027 Operating Profit on Concert, Inbound Tourism Boom - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NUkhhZG5tVGNlTWR6YW01VWNEeVBkQTRTWUw1aXZlWmo2azFmZWh0clVNZ1NBR0tCbk9BMllMUkI0M2tPTjFybE45WGQ4WW5Wc01WdDhtT3cxYmM4N2dpdlBNTXhoM3VXcWxOWXhJRVVMZEVmdGc?oc=5",
+      "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "BigGo Finance",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "1a6f07f3479fa4392e5c",
       "title": "SEVENTEEN Unveils Dates & Stops For 2022 World Tour “BE THE SUN” - hellokpop",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1RuZTd6TWNoRTYtZzJMamNFTmdFUmdUNndVZm9NRVNzZmhSMy1Ec245TVlyRHQ2TWZrX3Jta3pwRkt5alBjTmc1NGViZUxEd3I3Tk51a1F0aVRQNUJqUlZRbTNLeGtCZHNxaHliVE9nd1ZPTGJTYnRSbzJBQ29YZmZSZ2U2UDY2MHhkbjNoS25FLVpzcENNUg?oc=5",
@@ -3084,6 +3126,20 @@
       "published_at": "Tue, 13 Jan 2026 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "조선일보",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "065d8ffd83c38ab23224",
+      "title": "BTS IN PH! 🇵🇭💜\n\nBigHit Music has officially announced the schedule for the highly anticipated BTS world tour, and yes the Philippines is on the list.\n\nThe global K-pop group is set to bring their much-awaited concert to the country on March 13–14, 2027, sending Filipino ARMYs into a frenzy online.\n\nMore details on the venue and ticketing are expected to be released soon.\n\n📷 BigHit Music/X\n#AllYouNeedToKnow - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa3I3Vm5Ba3lOMXVxU1ZOemV6OXZHNUZNcjNzbWUyRWs4dkY1cFBCVmNoSklRMGE2YlZvNzViUTV5QUpXSGcwaWo1dnIzNE9kaXB4ZWJXeVJYSm5MZFJRYXFwdVM0eUFYMDVSRmx6eVVnVDJTcGhTOEx1OUlUamYtTkFRNmZsZThBTjhndld3amZJVHdKQTdjSnVHcmlFa05UR2FZTHNKNm15QU9jUFZwa0FJRlNjR1VBT2FHOWFnOHUxT3BXQmlGa1cyQjY0QjAyR2xGNjN0d2FDclZZNk9R?oc=5",
+      "published_at": "Tue, 13 Jan 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -5206,6 +5262,34 @@
       "gross_boxoffice": null
     },
     {
+      "id": "52562f79f5e30692e335",
+      "title": "Jung Hae-in to hold Manila fan meet in January 2027 - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXp6RFc1eHRNc1Z6RWlZcExPdHR5YVBQWlA4bU9jN05VRXdFaHZQVmlvMTVKbHg0MnBnY0RiUlR1V0hwNjM2eHl1NzRlREtnOEx6b1VyejBUd1RXTmxvZWw0azFhbTRzdWs1TGpvUzdVZFNjS0Vnd25SVjkzWnNCQkg2UFpfRzFuaWxYUzRJQXR5OEI3WjBQazdKSzJYTmNrTWQxQkl3VVNXQ0lxc25lbQ?oc=5",
+      "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "ABS-CBN",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "7df815c840e8a2dc44e9",
+      "title": "Jung Hae In Announces Stops For 2027 Fan Meeting Tour \"MEET ME THERE\" - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWdEVWpyb2xFVURDbmRLcHlhSmdvMmpZZUlHRGdlZzViSWhxWnpMUmpBUmY5a3RwMzJFallVUmdVcjJaUXhiYjFxWUtOakdqSkpoaFdqcWtDWlI2ZnpRZmRndTFCYUpvbWk1QkdSeDhnU0pMNTlXdjFQSS1CNzY2OHUwa0tYWUVfd2piNXZpWXpPNmJuejItdlY4aHA0Wk5ZWXN5UG8ybjJXU2pSTkE?oc=5",
+      "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Soompi",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "2feb94158533b9edfb9a",
       "title": "SEO IN GUK IS BACK IN MANILA! 🫶 South Korean actor Seo In Guk is back in Manila for his 'Heart Cookie' Asia fan meeting tour on September 20, 2025. Seo In Guk captured the hearts of K-drama fans for his roles in \"Reply 1997,\" \"Doom at Your Service,\" \"M - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDlNaGV0S2Ezaloyb3FRQVAyX2FEeGpwNEw0R0VQZGd4c2tRalByNlNUVnhKTk5Fc3UteHRFNG12MmhCSXVWVEVZV2p3V3FGc1YtYXBIbnZybUxTYVIxaHVzb3l1c1R6WGllNnJDSlNXdkg0YlVWb25kX09ubzVBRnVnOTBLU0tIc0dabno5UllMRWFzXzNjQWVRYVBVanZlYkN6Z0QwdnhhN09hTGdyU1ZoM2RaakZObDlnMkJfQldUYUxTMV9tSHpic0pSaEN0MHcw?oc=5",
@@ -5430,12 +5514,54 @@
       "gross_boxoffice": null
     },
     {
+      "id": "5fb486c4eaeb9879040b",
+      "title": "BABYMONSTER Take Their ‘Choom’ World Tour to Latin America and Europe in 2027 - That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDhKQXpVd2JtZDVDNzR1eFhIU2x4aUotVlVPd1VvMFBBVjFZUWs0RWVHZERrVnVHcXVrMm5DZkxVUlZva1NMNmlXb2VjOGZ6ZGNoNmV6Z3ZhSUV3dVRMVVBiRkJiSHBwSnNEbHhFamF2Q0ZkNzI1eU00YmhIc05IT2J5NEk5R2lwY2JmUUgyUGVLZkV3dFozcUJQblFfU1BIbFllSU5hclNlODdTdlcxbWhMZERzTldM?oc=5",
+      "published_at": "Thu, 03 Dec 2026 21:14:40 GMT",
+      "category": "world-tour",
+      "source_name": "That Eric Alper",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "4e3606f17fb48679433b",
+      "title": "BABYMONSTER will make its Mexico debut in 2027: Here are the presale and ticket-sale dates - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3kzdlNTdmROdXh4a3lFcFFTTUJFTFhSQy0wOVBvQmllQXZ4c2Z6WUltSWIyUXJpdUd6U0ZIYUVOQXlYa2N1U3ZqcXlIUy0yMGdqOWpfZ3B2U245al9FM0JEOW10TWNMR1BJUkRfUHdwN2VDRmpzR0xzSFVyVmZTVnB1ZzBsNDMzQ1JXMmhyUDhlR0ZLZHNXMXJWOUVNTEkwY0RhQWlma0owMUQ4bHRHak41SHpvdHduRlE?oc=5",
+      "published_at": "Thu, 03 Dec 2026 17:20:56 GMT",
+      "category": "promoter",
+      "source_name": "Latin Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "81c59688e6705495b6b3",
       "title": "Boy band ZeroBaseOne to tour North America for first time next year - Korea JoongAng Daily",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYmVmd25fU0Vtd3pzMEsxN09SU01ZcFFNWVZqY0dQWkdvN3RUZWdFNWRKMkh1WUc4ejYyTEhWQmRDUVhjSmVEX294RFNNQzVJc1NfemlRY3BUVnJCVGVSQUR0WnpkTHJnRTEzSF9wa29iZTA4NnBadklmX1lBX3BFYmR3X2dJTExPQy1mWWV3MHVFZnQxVEQxeV94Ynd2T3JWQkp6c25JeEZDRF9XQkE3eU1VNGxqM3A5ekZKX3pTSDJ0VTA?oc=5",
       "published_at": "Thu, 03 Dec 2026 08:17:03 GMT",
       "category": "rights-signal",
       "source_name": "Korea JoongAng Daily",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "a3bc6522ef1af720035e",
+      "title": "BABYMONSTER adds seven CHOOM world tour dates for 2027 - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0JQU0lGYWx6TjlIcGFEQ21CWXFaMzJsdXMwNWZXS0F6R3hYMlNmRGM0VXVtQmRpbVNheHVZR25fYUhoclVnd0lUTVFKN012eEFsbkNwSkNaSXlibXNQUDc0ZkJTWm5XdXppc2hac1pmanFRcDhvQm5HcnZILWc3TEo0NEVkWXVubUZfWHBkSVF4RUxkV2I0alUtWG5tLXNJRGRkMmtZN0x3YTY3cUJoT1RGYXhoZ0k?oc=5",
+      "published_at": "Thu, 03 Dec 2026 06:42:35 GMT",
+      "category": "world-tour",
+      "source_name": "KarloBag.eu",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -5800,6 +5926,20 @@
       "published_at": "Sun, 22 Mar 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "The New York Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "c6b064db41a2a0b408c1",
+      "title": "Ji Chang Wook has returned to the Philippines for the third time! - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnhGODBRWjlkTVM3MVlTMDU4eU1vUTZhMzJjNjg0TkFfclZwbVB6Q2dBTHQyOGtzQWdCeUFiVlJrcjgtZG5CLVV4Z2pwUjRYOE9OUkwwRGlHTE9Sdlk2dlowRm9xcWI3dTJkRGlHSWdjbGtmU0VaOHJIam92Y28zYmktMVd0YlNtdGhVSF9Od0lmUXJtYzg3M1BZRFp5QkFtWTNlMmxZa2NtckxyaHp5ZTVrVXkxN3RhLVNWYlJ3?oc=5",
+      "published_at": "Sun, 19 Oct 2025 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -6612,6 +6752,20 @@
       "published_at": "Sat, 28 Nov 2026 12:53:35 GMT",
       "category": "rights-signal",
       "source_name": "The Hype Magazine",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "eb51a8589f41f73b7848",
+      "title": "TWICE's Jihyo to perform at major Latin American music festival - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcm1wVGx2a0trQlZUTWg1TDhCazgtUFFsclZSaDVMWDlfMVdyMjBob3pIOU1sZTlmdWtMcmVoWmUtanlWbkVEbmJMVUlaNEtyaFhVcVZ3R1B6VFNBUXVzVGZLcWYzX1Zod2h3dG9yZlNFbkpOV1Q2d05tU0FFTmFSaVVNa2FvQ2FDNFNKaFFoZmNyQ01YOVYyUnI3VThZdHRzS3o0OU1NTWpmZlZFd3dUbXp6enLSAboBQVVfeXFMUGcyTVdLVXdoRDd3RGY4dmRTZ2Q3MFFTakpneDZsbEJKVE8teVJlcmlITDRzcXVWcUJnUkswX0xWVmhHcUwwUnRqdnFod3p3X2hkWkxwREZTc3pJZ1FvQ2wzR29LY0tnUl9PX0phbUZJc0xNc1d4alV0ZmwzNVNrMl9pWllXTXFSTFVyeGxMaVpwVHV4NHY4MWlDNE1oVm1uNHczT0ZQazJtZDhfNWlPVFBVR2hGWjFwcTdB?oc=5",
+      "published_at": "Sat, 28 Nov 2026 05:31:02 GMT",
+      "category": "rights-signal",
+      "source_name": "The Korea Times",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7502,6 +7656,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "44376ee58099c4a0ec4d",
+      "title": "Gigil din kami sa ‘yo, Ji Hoon! 😭🫶🏻✨\n\nA lucky fan interacts with Korean actor Ju Ji Hoon in his first Asia Tour fanmeeting “Juniverse” in Manila. #YouScoop - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkVOMG92cWJFS2g1U3M5b01KMTFvdFRrck1XRHY0cWNNbHd3NEk3QlNzMnBxUDFnZ3JfRzBlY2RYOGJjWEVGSTVlMjZNbTkwNkxWcVdjUXZLVG5WLWpFcXhYMlI0UFIxRVhyNi1TZVZVUUlLVUJwU24tbkFnMWh1Mkp0emhRTEZmMVNudjB4RmpZcjVBNEtXeVZHZk53U25OTjhwNzZpLWtNTkVxQjZjSm0xOHRGc3BjaTljY1hsYUlhWHpGeXh4MklaaGp1ZVBCd1E?oc=5",
+      "published_at": "Sat, 02 Aug 2025 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "14c26ca45a1339f12159",
       "title": "Ticket prices, seat plan for BLACKPINK Jisoo’s Manila tour unveiled - Philstar.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmJGbmRCSnNwenk0OHBJVWV3UUVDdFFSNHlSSVNQQjlDZTFVTktqUmlSMDA4NmpvbThHZmlNMkJHd3VXb2kxY0czVTJEY0plS3hBZ3pXTnZ6OE5GNGpOa1RnYldkNXYyQUtnRFhiNEw3S1ZuZVlFRmxUT1ZRZmdGQ2J4Sm5QOVN1c0FtR1hDc1l6S1NzdUtHdW9KNFkzclpSVzBBWUxnSzJaeDluRTNORU52eVJBa0ZvQ1NR0gHCAUFVX3lxTFBHQW5fRUppZU1YeWwxejNCY1lFRkpjX2Jjdl9rYndmLVFJTWt0T1cwVVgyeWRJUTFueE4tRFRvQWl0R3RiUjN4QkxfTHlnU1NVRnVGcHhEeGczaGU1X1V1bE1tYmROX2dnTzVRREZzb25QNXZrYndRTjUzakt1SUk2ckZSOGktYkVybWY2MW5vOEtIUGtqelZSQ1VWbVBsZWJqZnY2N1JZWlVXRU5hck1uSzh1Z1dteWJFWGtaTUhFTU1n?oc=5",
@@ -7536,6 +7704,20 @@
       "published_at": "Mon, 31 Mar 2025 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "VnExpress International",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "1c571382887fc8a13d81",
+      "title": "AGENT KIM IS COMING TO MANILA! South Korean actor So Ji Sub is coming to Manila for his “Soulmate The Timeless” fanmeeting at the New Frontier Theater on November 5, 2026. Ticket prices are yet to be announced. Ji Sub is known for his roles in “Agen - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdFk0aFdScmZyczRsVTduU3g3Z1BjSGpTN0dvaURqb0RWVjZmd3J1cWlsWk1peVVzYjlUZmdEZDhDMGZJanNvSWc3anhmUkFRXzRpdGJXdUpUeWJHOENYM25oQkxsbkFtRVFPYWJFM1RPYllnRGs5amdwQTFkWVpZSmlWYWs3dnY3dU5iWDJ1N2NicUItZGhqblJMWm1qbWJxTGhCZ3FfZjVKNWhERTBRRm1KdHR2Z3MtQXR2Y1lTZWtWOHc0all6Zm5rdDU3RGNZWHdRcXR4c2JPdVhi?oc=5",
+      "published_at": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -8138,6 +8320,20 @@
       "published_at": "Mon, 23 Nov 2026 10:50:00 GMT",
       "category": "artist-watch",
       "source_name": "Chosunbiz",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "325ea49def69219b9730",
+      "title": "IU Announces 2027 World Tour: Dates, Venues, Tickets & Everything Else - Travel and Leisure Asia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0QtYmhYTnUxaC1wUFJSR2lOR1FUMG5XNmlEeUxEamdnTFNNWS0zY1A5NUNId2dXLUtScFpCYnJHYTZxSHNjSnFhUVJ6eGh1UUNTeDJ5TzV6OGQ3Yk1iWjl3RkhOVkRzdm1OR1lXOGhIckM3cEpoekpVUndFVzVyU3hfV0s1R2dNYVEwaV8zbkVWem96N25VTXpnQnNwcEM5aGtjMTlLQWE2cmhmS1Y3SG5rdzVFdHIt0gG-AUFVX3lxTE9HUzNTVm00XzBFQ1g1SW1hY090bG5HWmhNZDctai1WbzZQaUw3XzZ3bFl1NFp1dDNtNWJ2d2duNUlhRG8yOVdpaFBpVk0yUW0xcEV2T29jOTZXT1REWEloZXJIWm1nUmVtcGlyMGFmTDJJandCcXBoMUVSTXk2UU8tN0E3WW9Ua1QyVGlPOTFFSC1nNHh2WEpFdDlLZDhJY3h0Vl9KZno2b0RScVp4QXEyRXV3UV9PTC1TV18tRmc?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Travel and Leisure Asia",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -11184,6 +11380,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "e0c301a2bec815b6926a",
+      "title": "'KPop Demon Hunters' goes global as Netflix and AEG announce 2027 world tour - KGW",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX295Tm54bGNGNldBSndVaTcxdDBWT3JFM0ZOYlloZXRnd2ZVSU9wYnF5TzhXRWFKcU42Smp2VU5tcFNKdTNaMVZYUTFUTVg2WFpSRlo4ci03X0MxREdyT2x5bXRTSk52ZVl5YnFvUG1fSXZvSVFPd3EzeUs1VHZlLUhtTVdlcEl0S3FjR0hObkQ0TnlXZTd4RTZtbjZrZnhUQVd2WUtldUNHMFNLbGczV0Nta3AtYzZ1RmhDMWtHZ0d6VlJNeks0?oc=5",
+      "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "KGW",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "05b2d0bd80d857d9e192",
       "title": "BigBang adds Taiwan to its 20th anniversary tour - Taipei Times",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNXJtVURpRFZhVHgzTmE1RWI5cFlZY1FTWTkxdks0U1I0Qy10Z0FQamViV3kxc3llT21wemFwNko0UC1KYnBHSExURVNRVklMdzNuWVNRZWlJZmNWSzBYSHdKaDk2X21FTFExMnFveG5UZGxZcUxwN1F3?oc=5",
@@ -11576,6 +11786,34 @@
       "gross_boxoffice": null
     },
     {
+      "id": "26ed3a47dd36149dcff8",
+      "title": "Fall Out Boy 2027: Here's Where to Shop Affordable Twilight of the Punks Tour Tickets Online - Billboard",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTd4LWxVTEMyZEM0QUN1cjI0dWEzYzhBdXV1dVpsQ2dtNFA4LWItVjJvcFAyWXBGaGQ1QzYwWnJaV3Y0QnJNaldEV3A1SE5iMm5FZllkWDQ3cXBuOW5mU2psam4tOENnSEZjTHkzalRNSmRtdGhxbXVMWm9fVGltVkRHNEtnbUo2Tm4zbFA2VFByeHBkZndMcGhFZlBvdDBkcDhMSHdMZzZ4Qm4xUlBWZ0EwY1ZZVms?oc=5",
+      "published_at": "Fri, 04 Dec 2026 15:42:13 GMT",
+      "category": "world-tour",
+      "source_name": "Billboard",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "717b51214de09c68b9ad",
+      "title": "K-pop's top 4 labels bet on new boy groups in 2027 - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1JiS0l3Y2I2TjgzbHZORXFpR0MwSzJlTE1TOU1oZDVtSjByTjJxWC1KNDBfRmdTQlFCN1BlYzFfelo5Rndzc2VRb01MMVhKVWF3S0JPeUxxYkt1RXJ1ckNzb0dDQXBYYjQ2NGY5NUx3a3BkUHBhd3JnWE1SQlVhVW5SaEJFMHpfdHFHc2tfNk11T19DdUR4ZjdhbmItMjc0a1IzYWxYNHhabG_SAbABQVVfeXFMTVY2TWE1Sk5qU1FQX1R4UHo5VXVuSGg2RUFiN1Y0TDd5MG9yV1NTSGxXbXpfU0FuVEdYUWFZQVVhREZXZThPcW5OSGdNY3JWcDNfTmFVN2t3dFdPSHVtVGo0WGRGRmNIU2VSTWhhaURzU0JfcTF6YXhrQ0gwUXI4MlI2Uk84YUtVY3U1OUpIYmw4UVJVOHVjaUVsX0JoTXlSd2hKRlBtV2RGR1R6VGFIR2c?oc=5",
+      "published_at": "Fri, 04 Dec 2026 03:00:07 GMT",
+      "category": "rights-signal",
+      "source_name": "The Korea Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "160607917943d32171b8",
       "title": "Treasure expand 'NEW WAV : LIVE' fan concert tour with new dates in Hong Kong and Kaohsiung - allkpop",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY3dCa0lqTEs5MzdJWk1SSHZCX2FaeGhRSDFFOVEyMFFJZEc2VFZlZVR6STVzVllMZElGanFaa2lKQjN0eWwtVWJndWR2eGF6aGtValdSQ3JKR2pxek51WV9QSVFsLWh1Q0FST1RFYmVYd0U0RnVsSmtqUTN4eVhoUEU5R1AzSVJEZ054Q051N0I4U0R4eFJ5eVFET3ZQQTkyWkh5ZzlKR3VWWjRzSHVqaGxaSjBuelRKR1ZJWmMwOGE5ekc1QXc?oc=5",
@@ -11718,64 +11956,69 @@
   ],
   "fx": {
     "USD": {
-      "rate": 1326.24,
-      "date": "2026-12-03",
+      "rate": 1321.24,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "JPY": {
-      "rate": 8.2446,
-      "date": "2026-12-03",
+      "rate": 8.2173,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "TWD": {
-      "rate": 40.231,
-      "date": "2026-12-03",
+      "rate": 40.068,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "THB": {
-      "rate": 39.008,
-      "date": "2026-12-03",
+      "rate": 38.932,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "HKD": {
-      "rate": 169.12,
-      "date": "2026-12-03",
+      "rate": 168.54,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "EUR": {
-      "rate": 1441.79,
-      "date": "2026-12-03",
+      "rate": 1430.8,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "PHP": {
-      "rate": 20.736,
-      "date": "2026-12-03",
+      "rate": 20.645,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "SGD": {
-      "rate": 1025.19,
-      "date": "2026-12-03",
+      "rate": 1020.56,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     },
     "CNY": {
-      "rate": 199.24,
-      "date": "2026-12-03",
+      "rate": 198.46,
+      "date": "2026-12-04",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-03T10:13:17.420996+00:00"
+      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
+    "rss_feeds_succeeded": 20,
     "rss_feeds_total": 21,
     "fx_pairs_succeeded": 9
   },
-  "errors": []
+  "errors": [
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
