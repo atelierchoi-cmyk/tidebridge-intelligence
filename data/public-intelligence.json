@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T16:57:41.439043+00:00",
+  "updated_at": "2026-12-05T17:10:51.855618+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,18 @@
     "김윤식"
   ],
   "watched_today": [
-    "김재영",
-    "고경표",
-    "임시완",
-    "양세종",
-    "배인혁",
-    "공명",
-    "주지훈",
-    "채종협",
-    "차우민",
-    "윤계상",
-    "위하준",
-    "주종혁",
-    "지창욱",
-    "조인성",
-    "강하늘",
-    "박보영"
+    "손예진",
+    "최수영",
+    "박신혜",
+    "김혜윤",
+    "박은빈",
+    "신예은",
+    "이성경",
+    "김태리",
+    "수지",
+    "김윤식"
   ],
-  "watch_batch": 1,
+  "watch_batch": 2,
   "observations": [
     {
       "id": "b4238792e5180f3398ca",
@@ -452,6 +446,20 @@
       "published_at": "Wed, 25 Nov 2026 22:45:45 GMT",
       "category": "world-tour",
       "source_name": "Latin Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "c57aed085379b96273d8",
+      "title": "Stray Kids to ring in 2027 with concerts at Gocheok Sky Dome - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHZsSGhWYWhFRnFRNUY5MzdITHJTTTQ5X2g5RnhhRmdxM0s2OXNNTFJtOXJXWkhCeXZkdGgwRktuTzdJOU84WXFCNGlldWpFS0ZHVzNDOWxtWU5wQzJMRHlXUkt1NWs4V2MzS2VmS1R1anZheFVMLUF3Sm45VUhrNmtTcDNmaDM3X0NOajd0M1NBMS1HaDBseUlPSWlDeU9BVkVuS1hDQWtpTkl6Z0tjVXJicm40NlljWlE?oc=5",
+      "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Korea JoongAng Daily",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -2574,6 +2582,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "0653100818b242806a24",
+      "title": "Lee Do-Hyun Will Be Holding His First Fan Meeting In Hong Kong; Details Here - Travel and Leisure Asia",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUF3d1hLeWFJNnJ6VlI1ZWUxN0MyZEZTeDN1YWFGZHg0WDRSWV8tSjFvemoxbDBzc0VvQkFhZEVUTTBORGFOaEhOTUNIWDE0Z1pacVZLNUk1M2ExYnhxV29lTG42MThrRk95bmtlVkJldk5JQXNrdE1FVmN5OUR0d0ZRRGI4UEZFQmQ2UWoyUm81RWI5bTJFVThXRF9CcmvSAaQBQVVfeXFMT2RBWlNfQWpfQUlCWjB1VjhtWHM2dVpXUEVidEM2Nk5sekw0WmF2UzJFVE9NWV9tTk9QYUplQVJnLWc5SUNRNnhXQ1BrQ1AwdVA2VEVhN1c1TmJoY1p6NERhSkY5UGJLOGZ2WjhfWUdQUmVMQmVqRk1MckFmZEEyWXRtX0hzX0thbl9hVGdrellWRWYzWm4wd0NkQjF5bGxJeExjUDk?oc=5",
+      "published_at": "Tue, 20 May 2025 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Travel and Leisure Asia",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "c031672950829fd52122",
       "title": "CIX Completes First Debut Concert \"REBEL in SEOUL\" - hellokpop",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGZEtYUHpKUXRBSGNJSlhUM09aVlE4U05GMmVKWXk2enlDbUtVUDdLNzRVbDJkdllLb19tVTFwaE95b1htdHJXQ2p5SjJpUzZWcUd6dVYzWVRUOHBlRmE2a0FlSlMzZW9RVkJyOWkxc3Q?oc=5",
@@ -2899,6 +2921,20 @@
       "id": "9df2d2142cdee08ffeda",
       "title": "GUMANA ANG DASAL, FILO VIPs! 😭👑\n \nK-pop icons BIGBANG have added a Manila stop to their \"XX : COSMOS\" world tour.\n \nTheir concert will take place at SMDC Festival Grounds on February 20, 2027. Ticket details have yet to be announced. (📸: BIGBANG/Facebook) - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2ttbW9QcEVteVpJSFlYX0RmRWQ0UnRHRENlMjI0S0VRZG1DQk1pM1EzQmJ2ZnhlWDl1UzlwUnJMODZHTjFGeXdtUTM4M2ZjSXZlOVVkdVpDNXVrVGhIZnRUdU1jNHppSnN2Wi1PVmpJRjNWa2MyajhfM05kOXVjeGJxcGtWaHFoZFNPVmY4cGgyN2haaFFYckV2bHhuejhKXzQ3WTBXaWs1S0FRME9sMmxFZ1pwNFJSMFNiOHdYSXBVSkkzbVBZTTh2ejByc3BkbWxORVNkZw?oc=5",
+      "published_at": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "1916f16966b74a80b711",
+      "title": "ARE YOU READY FILO VIPS? 🌟🤩\n\nBigBang is set to return to Manila in 2027! - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRXJGQjdDR2hTZjdzNHg0cWFxRTNCd2hlZnlpNzBnMXppa19YdFVnaHY0UFEwNUF3TUhBdW5NSENuYUs4am4xSUpYYmkyRjVCVHlsRy13ODF0UmFVYnM0Um4yZ0ZZTHRlVGlBWm4xT3ZvaUxydWk3aFExQmNTS1QxdjYyUm1qUkdkN29FcmxkXzJlOGpzdWpMMXp5ZmlxeWxoQkFNUk8tSXdYUDJJcFFYSmlMTk5Oem4wYjZoV256RUs?oc=5",
       "published_at": "Tue, 14 Jul 2026 07:00:00 GMT",
       "category": "promoter",
       "source_name": "Facebook",
@@ -4226,6 +4262,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "3403c726af3ca4691bd4",
+      "title": "Ovation Productions has released the seat plan and ticket prices for K-pop sensation BIGBANG’s “XX : COSMOS” concert in Manila.\n \nThe “BANG BANG BANG” and “Fantastic Baby” hitmakers are set to perform at the SMDC Festival Grounds in Parañaque on February 20, 2027, as part of the tour celebrating their 20th anniversary.\n \nTicket prices range from P4,888 to P25,888. A presale for BIGBANG V.I.P members is scheduled for September 17, ahead of the general sale on September 21. | via Jaehwa Bernardo, ABS-CBN News\n\n(📸: Ovation Productions/X) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYVZGSHJXQkFaNGFKNVZaUXhJUWdxckFvR2t1UVlPcFBjM3lwaXQxWkVBMWM0M3g3SnFZZzdYejhDTl94eThwRVVQbUw5VFQxbWt3QU9aTTdlRnJYUnpHNlBzZ0JxelhPeFgxX2xlcUF4ejl5MkJyWl9hWndWMGJIdEpnWXJwLW5vem9ib0N4bmxxSG83MXlybjhlcTFEMUxzbGpFMG9PcXFpS2dMZEQ1TXI3YUkwSnVaSWxBdGhfUEY1X2lpT3RCejYwdGxaTWg3X2t4dnRiQQ?oc=5",
+      "published_at": "Thu, 27 Aug 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "5986aff4b50caa60348f",
       "title": "BTS Set To Hold 2027 Encore Concerts as Fans Worry About Members' Health: 'They Are Human, Not Robots' - Fashion Times UK",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdDVtMDJncGllWmlFbi05VVpJOU0zakg0Q1hUaWt1VEVXbUoyVkR5ejVGYjFQcWJ3TEYtMjJTcWljd1FxOGp4N3hiel85akh5SzVwWXJmbHUtTzJMUHBHMW13dnlRQ3l2b2ZmQzlrakhXbGJvbzBFUUdyRk1tc0JMMUJLczU?oc=5",
@@ -4932,6 +4982,34 @@
       "published_at": "Thu, 11 Jun 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "The Straits Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "f5b6a874de15b495f4b7",
+      "title": "BIGBANG to Reunite For 31-Date World Stadium Tour - Billboard",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT1hKMUE1WFltZ2liUUZSbWE0clRDazRTTmZma3VBM0JKY09DaUFYWDNHb2JxTUZOaGNWeG5xd0JTcEM1bkozMUd1ejlrclN3Rm9ENDNsMG4zWVBFUk1tREt2Z3QtY2pXVTlkanV5dTY1OVNISlJoV2VNUm9DUW8wZWF6QkUxcXVCN002ckRNUlJVQ3hJ?oc=5",
+      "published_at": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Billboard",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "9174dd2817fcf5d807bc",
+      "title": "King of K-pop BIGBANG Confirms Singapore Show This October - Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDZGMGNCUG9QeHpGS2hRR0xHVHlpTXMyckRjdk5ZRDlia2t6clZheVJuYnZ6WHBXdVo0aTlBRExkNzM2N2hiXy1FWUtrOVI5bEJPRmJvVVNpMGp2QVF3M2pMZGU0UzZiWGNZaVNPT3RtMDZwNVI0TGV5c2dGTFBfTU5qeFhkV2VaZ05HQkl2MmFQV1Y4d2c?oc=5",
+      "published_at": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Tempo.co English",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7628,6 +7706,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "ff30b2ddca80240d7dcd",
+      "title": "P!nk Live at Sphere 2027-2028: Here’s Where to Shop Affordable Tickets Online - Billboard",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWxGaEJIc2dYLXNlTWM4cmJFT2NreW1Lck5uTVZFUHB3NkNrUUdrZTJfeGMxVy1QRnFKdzNYSktNTjZxT2pSczgwelRJRHNwR3lLel9EWGlsYk16Q2c3dzlmVjdNTTZmZmhOV18wYzhsRU1VUXN3QnRKeEEySFk1MTc1Ym9JNlJ0a1g3Z054bmtVNVlqWTZnRGExQy1sSDdIZHFKbW1ab29fSk1KMkNBUUZ1YlVuSHpwZWFYeGc0SVN2TmlC?oc=5",
+      "published_at": "Sat, 05 Dec 2026 09:13:25 GMT",
+      "category": "tickets",
+      "source_name": "Billboard",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "f92edcd4f8596a88d9e1",
       "title": "The group NCT Dream took the first step toward meeting fans around the world.On the afternoon of the.. - 매일경제",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lbHAyWDF1aUxiVkpVX3hQaF9QRmo5VVVjT1Fad1JVNTZ1eGpESWN0bmtiSVNxZnBfMEE5dWdqUUNWSThXZ3FhdGNDRXp3b09o?oc=5",
@@ -8664,6 +8756,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "a0e499f2afdfb4531f1b",
+      "title": "The BTS World Tour will start in April 2026 and make stops in Jakarta, Hong Kong, and more - Prestige Online Singapore",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMzFqYXpRRlFNT0VubmhGZGM4UXQ4SmJNRlJlTXdtSVB0Yl91a1NpazRpd2d3Smw3REdnNzlnRXJIVFBLS1dUbmNQWFZTRzFBVUtoU1cyeTV1MUdiMHVpV0pWNDMwanJHb0JyQnVMVEF1eTBwZW54aHRRcFg4R2VjYXVSbnpWbWhPY3RTbDczazg4ZUFfREdyWHBR0gGfAUFVX3lxTE8xc3pIalVXVWg3aV83VmJKU1BFRjlGclZmZl9qRTFfQVl3TkN1Q1NNcmVrWmZXSzg2VkI5aG5vcWRzOTA1d01GY3NoRW92eXF5ZUNKaVJwSXE0d28ydHV0eWdrOUEyVDQtZnpkcmwzWllMXy14dEFtcThra3A3MGs2QlVoU0w0NFRPWERvLWhDT2RXZmxLbkxFTzcwRlowNA?oc=5",
+      "published_at": "Mon, 19 Jan 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Prestige Online Singapore",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "bfd950fb8933030a9caf",
       "title": "South Korean actor Lee Jong Suk Manila fan meeting announced event cancellation - ABS-CBN",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkV1eGdlZXZXYS1CU3J2ME1MMl9KVDhmOUhSc1JtYm1lcG9seThnQnZ0WWlyY01JN3ZJaDFOV1BzX0NfNzJ0eWRJQmtGUkdFdkF5Q19wVGZUZ3czcFViR3hSODlKSV80Ri1FbVRYWkFSUi03VkpwbjN6c2tsTFJLamNvZkFacHRmMFJNb0dmUC12R081QUt5WmUyeFcxSWNpWDNwNGZjRzUwM01wdjN5N2NPM3hUdXNLOG5ZNHRMLTAzU3g4YmtyUjB4cUY5dTJIWVhISVRHSmNmdnNieHhfLWNn?oc=5",
@@ -9266,6 +9372,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "5843cafecea5e96bc081",
+      "title": "South Korean Heartthrob Lee Min-ho Is Coming To Macau For A Fan Meet In March 2025 - Travel and Leisure Asia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVE9JS2JibC1DcF9HTHdiQU1lWk51TEhBbkZuUUpZTk1uQU81YkdyOUxCU2E4dlZpY2t3MkhXZFQxRENaUDQwc2dqLXFZSVdBUnBOM0J3MXJIdVVLLTBFUFJqVWcwcmdOQTVZb3JmbFFZeHJpNEE5eU5OMVdTR0xEbWlKWVJGMUlhdFdYWkpFZnE0eUhQTnhZd2RadXpKekRFbnVuamtNZEFGUdIBrwFBVV95cUxNcjc2YXZiTVlJa05rWklsWmhEcFNkLWpBU09JZFpjdEttbUY5LWlzYnFDZl9obHNvS1VENXNFOU0zV3kyYlBDcDZmSkFtNERjWGtEUFBrejA4Yi1ta1FMcU1YR25KR0haWmt1b3djUVBxSUNZbG1JQnJPQ1N6aW5seFRqRG1Xck1IeWkwRlFZRXpHdEw1SUlLZlpTMDZhWkoyR3lGbmhabnhvenAwa2NZ?oc=5",
+      "published_at": "Mon, 10 Feb 2025 08:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Travel and Leisure Asia",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "01a36529e188ef88a077",
       "title": "Here’s what BTS fans should know before getting to the Arirang shows in Arlington. - Fort Worth Report",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUzFCYzkxc2ZXZXlmRGp5WC1jQm5wXzlhZ1ZjVXBFUHpHUVE0WmpXa0U5SEtnN1JXemVCSnA5aUtaVmdxT3YzU3l0QjJISnV2Mi16NjB2N3FxQXpkcXV6N1plcEhVbk5pb3lCSDVqX3Z2dUhxajhIbnRuMGhlN29HeUZvbFhxU2tNSklKOVdMamdGLXU3SUYyM3hhU0twVHNHaEZJNEIyZDVGcmtCMUI1MVgwR1VZOEVjLXBzZw?oc=5",
@@ -9482,6 +9602,20 @@
       "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Live Nation Newsroom",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "b55b43ddcfbd8cbfaded",
+      "title": "Stray Kids Announce Dates For 2027 RUN IT World Tour - Billboard",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcVVVdFBCUlk4UkEyWjF0dWppMzMwVmlpV1NIUEI3eFBxWTB1eHk3Y1BmNVBLZTA2MHJkOEYwTm5qSFlTSzdQblY1V0U4cXJKaVVYVVMtYWF3OXVzeDRxczY1RmFBcDZEOFBVTHppZDY1N2JaakFuaDlKT0JkdU9TSUxoSDhxUEdHYXB0NHROU19KdzJ0TmxNcWJHTzRGWWtvTVk2eWZKT3RjLTZORGZkUHRNLW0wUDhIX29lQUJhemdiOHlwS1hoU0F6RFVnZWJIWTZZZXQ4RXk2UllUTDcydWdYY09MenNBQTRieXg4S1cxOHVDTjNCWWpWSEwxYVlyMXY2aXQxSzNfeGE1ckUtSg?oc=5",
+      "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Billboard",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -9828,6 +9962,20 @@
     {
       "id": "a60cb809487885c9a5d0",
       "title": "South Korean actor Lee Do-hyun melted hearts as he met his Filipino fans for the first time at the “RE▶ DO HYUN” fan meeting at the EMV Convention Center in Quezon City on August 2. The final stop of his post-military Asian fan meeting tour was filled with m - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFRwNEVkMDNXa3RjUkUxZXVMdGJOVmNvOWtycFJPa19BNVJnM04tcl8wVDVGUm8yRXZKMmhWNXBvaUl2YVA0cFNoLTMyb3hnQVpoM3h1UXVlWEpuam0zdVdjX2xINWdPQXUwTGIwTWY1YmdMa2dHV3pfaHRCT2JybTZabnluNnVKcl9WejVSQmNVeUhpZWp3aEJ1Q1ZCNUxpcVI2bFVPTXYxazNDcTRibkxoRGEwUWxfT2tPU25uYkxIVGRFVmg5Y2E3ZXZ1R2hLdlNtSDFfaw?oc=5",
+      "published_at": "Mon, 04 Aug 2025 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "a6e93495d2a990859844",
+      "title": "South Korean actor Lee Do-hyun melted hearts as he met his Filipino fans for the first time at the “RE▶ DO HYUN” fan meeting at the EMV Convention Center in Quezon City on August 2.\n \nThe final stop of his post-military Asian fan meeting tour was filled with music, laughter, and touching moments, as the actor showed his playful and endearing side. He gamely embraced Pinoy culture, dancing to BINI’s “Pantropiko,” trying a local tongue twister, playing tumbang preso, and more.\n \n📸 Courtesy: Lee Do-hyun staff/Instagram - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFRwNEVkMDNXa3RjUkUxZXVMdGJOVmNvOWtycFJPa19BNVJnM04tcl8wVDVGUm8yRXZKMmhWNXBvaUl2YVA0cFNoLTMyb3hnQVpoM3h1UXVlWEpuam0zdVdjX2xINWdPQXUwTGIwTWY1YmdMa2dHV3pfaHRCT2JybTZabnluNnVKcl9WejVSQmNVeUhpZWp3aEJ1Q1ZCNUxpcVI2bFVPTXYxazNDcTRibkxoRGEwUWxfT2tPU25uYkxIVGRFVmg5Y2E3ZXZ1R2hLdlNtSDFfaw?oc=5",
       "published_at": "Mon, 04 Aug 2025 07:00:00 GMT",
       "category": "fan-meeting",
@@ -10654,6 +10802,20 @@
     {
       "id": "40cedc0978f2eedaceb8",
       "title": "ARMY, THREE IS A CHARM! The general ticket selling for Day 3 of the Bulacan leg of the BTS WORLD TOUR 'ARIRANG' is set to open today, 9:00 a.m., June 20, 2026. The March 16 show was added to the 2027 run after the tickets for March 13 and 14 were s - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSTNHZTVMR2RjTlJURGpGQ2ZpNFl3ZDJZSWIwemVSdURnX1NZT2ZBVVIyWFlNdzlfUm5sOGxLYWtXeGpBSDY1LUk0VDNwb1pZYnU0dER2eEdlbUlYLThiOC16VWZxQ202NFF2REh3S2pDQ2RvVE5BTndqWldpN0xuUXp0LUplU3lHcFc3OEJuckZHbnZnNy0wZXpudlo1QzlHN0k3Wnc1WmR4dW9lOHpuN1B0aGF4bzVMUTM1c1dnVktvZ214UjNuVDkyV1Z1T1EySEl4TXJHVktJU0pBamRz?oc=5",
+      "published_at": "Fri, 19 Jun 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "3ff17a48942c5c4d4d3e",
+      "title": "ARMY, THREE IS A CHARM!\n\nThe general ticket selling for Day 3 of the Bulacan leg of the BTS WORLD TOUR 'ARIRANG' is set to open today, 9:00 a.m., June 20, 2026.\n\nThe March 16 show was added to the 2027 run after the tickets for March 13 and 14 were sold out. | via Jeal Labiano/CMU, SunStar Intern \n\n📸 Live Nation PH/Instagram \n#AllYouNeedToKnow - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSTNHZTVMR2RjTlJURGpGQ2ZpNFl3ZDJZSWIwemVSdURnX1NZT2ZBVVIyWFlNdzlfUm5sOGxLYWtXeGpBSDY1LUk0VDNwb1pZYnU0dER2eEdlbUlYLThiOC16VWZxQ202NFF2REh3S2pDQ2RvVE5BTndqWldpN0xuUXp0LUplU3lHcFc3OEJuckZHbnZnNy0wZXpudlo1QzlHN0k3Wnc1WmR4dW9lOHpuN1B0aGF4bzVMUTM1c1dnVktvZ214UjNuVDkyV1Z1T1EySEl4TXJHVktJU0pBamRz?oc=5",
       "published_at": "Fri, 19 Jun 2026 07:00:00 GMT",
       "category": "promoter",
@@ -11800,6 +11962,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "a18e9dedd72e5c68a793",
+      "title": "K-Pop All Stars Prague 2027: Dates, Tickets, Venue - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHlyN3dINzJTS1VxLXM4TDBJeHItR3ktZ3E5T3hEVzNNdDdHVEw0U1B4SzBEVFVSU2tPLXkwM21vQUV5RXNTZGVMNktVQ0xURkFvZ2NnaU9mbDQ3RE1PbU9uTUQxRlJ3NXB4ZFAyNWl3VTlWcm1GWUhpUWhJWnFoVmpkaXI3MWFydC1oc18wZTY1UQ?oc=5",
+      "published_at": "Fri, 04 Dec 2026 04:55:09 GMT",
+      "category": "tickets",
+      "source_name": "Around Prague",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "717b51214de09c68b9ad",
       "title": "K-pop's top 4 labels bet on new boy groups in 2027 - The Korea Times",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1JiS0l3Y2I2TjgzbHZORXFpR0MwSzJlTE1TOU1oZDVtSjByTjJxWC1KNDBfRmdTQlFCN1BlYzFfelo5Rndzc2VRb01MMVhKVWF3S0JPeUxxYkt1RXJ1ckNzb0dDQXBYYjQ2NGY5NUx3a3BkUHBhd3JnWE1SQlVhVW5SaEJFMHpfdHFHc2tfNk11T19DdUR4ZjdhbmItMjc0a1IzYWxYNHhabG_SAbABQVVfeXFMTVY2TWE1Sk5qU1FQX1R4UHo5VXVuSGg2RUFiN1Y0TDd5MG9yV1NTSGxXbXpfU0FuVEdYUWFZQVVhREZXZThPcW5OSGdNY3JWcDNfTmFVN2t3dFdPSHVtVGo0WGRGRmNIU2VSTWhhaURzU0JfcTF6YXhrQ0gwUXI4MlI2Uk84YUtVY3U1OUpIYmw4UVJVOHVjaUVsX0JoTXlSd2hKRlBtV2RGR1R6VGFIR2c?oc=5",
@@ -11956,69 +12132,64 @@
   ],
   "fx": {
     "USD": {
-      "rate": 1321.24,
-      "date": "2026-12-04",
+      "rate": 1320.76,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "JPY": {
-      "rate": 8.2173,
-      "date": "2026-12-04",
+      "rate": 8.2109,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "TWD": {
-      "rate": 40.068,
-      "date": "2026-12-04",
+      "rate": 40.028,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "THB": {
-      "rate": 38.932,
-      "date": "2026-12-04",
+      "rate": 38.876,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "HKD": {
-      "rate": 168.54,
-      "date": "2026-12-04",
+      "rate": 168.48,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "EUR": {
-      "rate": 1430.8,
-      "date": "2026-12-04",
+      "rate": 1429.38,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "PHP": {
-      "rate": 20.645,
-      "date": "2026-12-04",
+      "rate": 20.626,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "SGD": {
-      "rate": 1020.56,
-      "date": "2026-12-04",
+      "rate": 1019.79,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     },
     "CNY": {
-      "rate": 198.46,
-      "date": "2026-12-04",
+      "rate": 198.33,
+      "date": "2026-12-06",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-04T16:57:41.439043+00:00"
+      "retrieved_at": "2026-12-05T17:10:51.855618+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 20,
-    "rss_feeds_total": 21,
+    "rss_feeds_succeeded": 15,
+    "rss_feeds_total": 15,
     "fx_pairs_succeeded": 9
   },
-  "errors": [
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
