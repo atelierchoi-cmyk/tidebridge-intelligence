@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T17:05:11.014847+00:00",
+  "updated_at": "2026-12-07T21:49:51.026567+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "김재영",
+    "고경표",
+    "임시완",
+    "양세종",
+    "배인혁",
+    "공명",
+    "주지훈",
+    "채종협",
+    "차우민",
+    "윤계상",
+    "위하준",
+    "주종혁",
+    "지창욱",
+    "조인성",
+    "강하늘",
+    "박보영"
   ],
-  "watch_batch": 0,
+  "watch_batch": 1,
   "observations": [
     {
       "id": "b4238792e5180f3398ca",
@@ -1250,6 +1250,20 @@
       "published_at": "Wed, 14 Jan 2026 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Tempo.co English",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "1e4737df224543216ab8",
+      "title": "BTS tease Middle East concerts as they announce biggest world tour yet - The National",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUdyc0w1SkE5TGlDcXlUUmFZTndkbmFTbVAwMnh4azFDZmRUZU14bzhLb0hFd2VwYy1hb1lPY21UVnFoMVg3M3VmZzdPVFFLVG1KLUNhd3JfTmh1a0RmOUdXS2ZLVGZyVE5vbWRhSFp2VC1OeU5vdDBFaV8wWGV2NUl0RFpZZDlmN3d1ZlEya0tJV3hlQWlLbVF5M1dZbjd6REFIRXVzeE5OYmxyOWtZ?oc=5",
+      "published_at": "Wed, 14 Jan 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "The National",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -6438,6 +6452,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "165ef0d3774335325f91",
+      "title": "OPPA NEXT DOOR IS COMING TO PH 💛🇵🇭\n\nSouth Korean actor Jung Hae-in is set to hold his fan meeting, “OUR TIME,” in the Philippines on December 21, 2024, at the New Frontier Theater in Quezon City. \n\nTickets will be available starting October 7, 2024, at 12 PM via TicketNet.\n\nCOURTESY: CDM Entertainment/Facebook - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWlqYTcyY2pzbFQyYjRJaE5VMnpSQkZaNXBiN255akFpQVRyNVcyQUpGOHNIVDVvVktVaXZvUDVKUVAyWjRldW82ZGh6NUZoM0VDeWMzYWdqenBYZGh5R19Vc3FzODJLWXdFemFhcVN3bHUyNXVkWm5rWnFQc3N1bmg3TDR1YW83NDRuVFpYWkhlUWZMOFRaYWVOWVk5cVYyX3pHT3Q0UmxBTklNdElvcFhqVHFFUFo3UVRaZVl3a1pnUFdWUTQxdF9pdjhFdmw1NFE?oc=5",
+      "published_at": "Sun, 22 Sep 2024 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "864c096cf7eb9fb95409",
       "title": "CYE’s First Fan-Con Sells Out All Seats for Three-Day Run: “Born Idols” - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFBwXzkxa0xiRGVvMkV5d0Q1dDhkZHZ5ajhreEp5X2ZtaVpmNTRocHZpMmd2VnExVXZReE00aFdwWHhDTnZLeHViVmxfckEwMkg3Yy0xNkItSUFXYlRMMmptUUNlTF9hOFNYWUNFX002bWlUUWVGaFlLUF9MWEF4NGNBdw?oc=5",
@@ -10806,6 +10834,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "8281cddce7e0e01befa0",
+      "title": "South Korean actor Kim Soo-hyun is set to hold a fan meeting at the Mall of Asia Arena on October 2. | via Jaehwa Bernardo, ABS-CBN News \n\n(📷: Bench) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSldWTzhuYU1nN1JBSmFsMHdDSnFKcGw0ekloZm1UdTFpRjkxRUlHVnZ4ZnBfaEhRRHRkdWRCemtwY1JPaV82UzRDVzNXU0N3NXlkZGlsNjVyREtfZ0JGM0xnZEJZZEtOa3l1OEtFLVBnWFg4R1kwLUhlekg0UERrM1hEQ29XRzJnYUpQVG5FOUVSZTZzTWV3SUp2NXpXcTZGOTJYTVRPUjctS3RtWjlLT3ZtdWdya0dPZWUtdWY2RVZTckNoeVhhSDVPblBVTHdFaVVTZGFKSQ?oc=5",
+      "published_at": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "a55aaa2a7e6365df749f",
       "title": "TOMORROW X TOGETHER bring MOAs to wondrous fantasy realms in Singapore debut — gig report - www.bandwagon.asia",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQTHpLSWVlM3VDek1TZU5qaVhDb2MxZldkenY5SnNaT1BZeTI0ZGJtSHRnRzFzVFpxNEltWTVWdmxqOW8yVG94ZDBHTW9na0JXaktmRlZWUTk4ME9mbGhuUXRSbGNDQm1STXE3dkY2azd5NTJRbUI0RVR3RFFpXzR3dUhhT2h2eW1rak4xWUhxYU1STk84Sm5qSkpWZnFqd1ZKNDRRbE55YS0zbDk2ZWtpTFpoZk9vbU5MZU9ZRXZRaW8wU19TMm1zNXdOVnJJUnQyNGdiWTNTWlFUYjhXc0xpTWI5ZnJaT2hMaWZpS2RMeXdWdHF1MC1vd0x0SFlHMjNfM2hnY29pamVtdXBNdzRiV1o2Xy1NWG9KVksySVcwcFc1clJ6RGFRQzhtUXNISzNaSGZCOQ?oc=5",
@@ -11355,6 +11397,20 @@
       "id": "eee5df35dd1cf63fdd99",
       "title": "BTS Announces Global Live Viewing for 'ARIRANG' Busan Concert in 80 Countries - Tempo.co English",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa29fbl9hd2k5UV9OZXhXR3lJbW1XSTRJelhvOEZLS203ZFBxeXU5ZV84cUx0bTdkc25jMnVYaUtfU1VNRUlZOFZGZENlSEVfNFlVUVZ6VFNpdGY0QXlOMWtORVA3anRaWDlaRkxUU1hEbnVFYkFDUnVrNkJ5RXFjX1k0bG1rRGJQbVV2WEhRamFkU3RWRElpZ3ZTNUhZSE5sMnFsTkwxN3UtSVdi?oc=5",
+      "published_at": "Fri, 22 May 2026 07:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Tempo.co English",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "d5127bc035ed8fc03269",
+      "title": "BTS Tour in Sydney 2027: Here's Price & Pre-Sale Guide - Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWi1DVGZ5c3NyY3VBZ1VGbWtSbi1ud09KcHR5UHAyRWdoZURpT0lJM3R4a2FJUEY2ZVVQVFR0WlVGQktDTGhUV1MtekJ1SlBpdm1yd2NSc2ZxQndTQ0xXNnVRNFEwUlBqRWIxcnNvb3p0cTdjRnhGOFAyWllINUNjUEtsaTdxRnVoc25r?oc=5",
       "published_at": "Fri, 22 May 2026 07:00:00 GMT",
       "category": "rights-signal",
       "source_name": "Tempo.co English",
@@ -12430,6 +12486,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "13223469546e0db434cb",
+      "title": "Date tickets go on sale for KPop Demon Hunters 2027 tour is confirmed - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLW56cUdhODhQbDVXU1R1aHQ1cG9DQ0VlbERybGFCcjg1R0tLS0VqdW5EaEpHYlhCSV9FOXNBRzg5OS14ZERpbDktcEFEY2s4NmhzWG8yazJpRnVmd2RYYXZfV0FUZFM4NGtMUnJ3Yml4ZDZYd2Rqb25LLWVzQ3hXVkRXMjdNUGNtWUh6YmFwemZzRjV3akZvRFJnb2dOQXc?oc=5",
+      "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "The Independent",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "05b2d0bd80d857d9e192",
       "title": "BigBang adds Taiwan to its 20th anniversary tour - Taipei Times",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNXJtVURpRFZhVHgzTmE1RWI5cFlZY1FTWTkxdks0U1I0Qy10Z0FQamViV3kxc3llT21wemFwNko0UC1KYnBHSExURVNRVklMdzNuWVNRZWlJZmNWSzBYSHdKaDk2X21FTFExMnFveG5UZGxZcUxwN1F3?oc=5",
@@ -12596,132 +12666,62 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "4430821db918e594b381",
-      "title": "Hearts2Hearts' Carmen named 'peak' K-pop star among those with new music in Feb: Poll - Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcHREbXoyWTV6MVB6SUhBaG5NNFQybGppdlpfdDdoVktyMmJlRF9ENU5TTFExX3puRG1yZnZXelY4bGtLcU1Tbkp5OTFxT2pibjE0NkU1NzRMZ2dzblRpa0dTRU9GNmhuWlNURWtDYTF1VnVKaDRhVDFHbFEzZXV1dzM5bmh1aGRPRWZyalB0dEE5dExlNlU3bHFadVpjSXFzcHpGcHk4dUdYd2FlSTB4QWptVHdYUk1LR0FGdWtjSy1kbTdjYUdqdTZ1cEl0UTFnc0h4NWVR?oc=5",
-      "published_at": "Fri, 10 Apr 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Korea JoongAng Daily",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "4f10ba429ebb6f0afa6e",
-      "title": "BTS leader urges fans to respect privacy during Latin America tour - upi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczMxZU1MRmpONGR6amw2Y1FoVDJTM21Hb0JOZVlQUERVNFVtQXQtVjZPWXVBSFNXQ1JsYkU3dWd4ZXBfdkZ6X1k0Q2tFMUJkZmdsSFRWa2FKTHpoSW16WTgxeEpoWFQwUXRKazBnYm9KQmdSWkZWYzl5bFhUaW5mNzJ6YnZHYk56aUs3NlFDQ0ZxSW45N1pLQjR5TVJpSHfSAaQBQVVfeXFMTTF6dW9ucU1XRWNFWlRWa2wzOGF3M0pjNjY1TzdESGFjYTRuV3VhVTVyajE5Um4xZTd4a2F6Um02V3dlSFpseEEtaHZmc1BIS1JGNHNTblBYcTJIUUw4dHBESnMyeVlzVlVreUpFeXYyVGhTd0NTQUplMm9hSFdzQVpFbWxEZEc3V0pPVndrS0pIYjZiR0xoZm5fZk14WTk3X1FDa0I?oc=5",
-      "published_at": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "upi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "70f37db9242d761b2154",
-      "title": "LE SSERAFIM sells out eight North America shows on PUREFLOW tour - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa2hnRm5CQVhYS1BISW9UNnB1Y3JLdE81WUJ1T2lTek1vTzEzczEzRlR2N1l5MERfZUFiOHhNZHhodG5WSC1WME9ETU9TbW1hNVZrdDdoVFBYLURPTGJCTTJTck5IbmZoay1rNzhSZXBLMkFRcXpWaXhkaGx6Y3pjRTVqRXRlUTFK0gGcAUFVX3lxTE52RWxabm9DQ0Z0ME1DdHRyVThWN2JaSmRWSGpqc0RfTzFHcFhBT1dXTTB6Zi1nRERDWEF5RkVmUnNiS2VwdHBHc3JSSXM4emtRU1JERTlMbkx5WXpiMGlvMUZCdFFFUWFoRjEtRENfcl9xQmoxZG5CLXdRN3Rrb3VlbjdfdENqXzEtdV9mTlVKMTNzMmRybXZEcEYyNw?oc=5",
-      "published_at": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Chosunbiz",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "22e73c766422e82b8e75",
-      "title": "ICYMI:  South Korean actor Byeon Woo-seok, who gained widespread popularity for his lead role in the 2024 romance drama \"Lovely Runner,\" is coming back to the Philippines for a fan meet happening on July 19 at the Araneta Coliseum in Cubao, Quezon City. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNWN5Rm1ZUW5zQVJ1RzVyVEVEOWpFUHFxLVZRUEJveWRsU2NZYmNta0VyN29uX0NuZXltRGgtdjhMZGprTVRsbHV6dFdoczNWeHI3enpzaDZfYl9COElOTm9sTnNGLUVMd3ltZDNtUkpqZ1NJZ2pYYjBJVGMwRUUwSl9QWXF0X2o3ODRkd1V5bjJOSzA1MVBFWDRZZTdDRk5wc3gxZmZVYVZTZkJLNm44eEZmNkUyYTg4NWVaUUNZenVNVXNfYVJNYlJXR01OSjFuZVFrbGNsbw?oc=5",
-      "published_at": "Fri, 09 May 2025 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "4d63a5e4d47d8dd3bd42",
-      "title": "PTV. . #PTVNewsTonight | Korean singer Choi Jung-hoon and actress Han Ji-min are dating - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVERKR3lLczd4LWRNUXVhTHFFXzdLeHVyNndLRlVjNjdPZmJsQ3A4eUlUdmR4MFB2WGZqLXJyVmlNWk9jZUVIZ2JQUnA1Y25wUEFFUFJZRl9oNzlPMnJzUUxQYTZvcXNBQWtXZXBuMzBKVy1OOWhoOFhMSGpoVEJfb1VZYVRBWEhwT0Y5RHdHSVZIZ1k3N2ZfUDNUbnFJbU5XZzdCOF9qT1hvb0prTUFGeF9zd3dRREY2?oc=5",
-      "published_at": "Fri, 09 Aug 2024 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1320.68,
-      "date": "2026-12-06",
+      "rate": 1317.66,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "JPY": {
-      "rate": 8.21,
-      "date": "2026-12-06",
+      "rate": 8.1952,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "TWD": {
-      "rate": 40.025,
-      "date": "2026-12-06",
+      "rate": 39.921,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "THB": {
-      "rate": 38.872,
-      "date": "2026-12-06",
+      "rate": 38.824,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "HKD": {
-      "rate": 168.47,
-      "date": "2026-12-06",
+      "rate": 168.04,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "EUR": {
-      "rate": 1429.12,
-      "date": "2026-12-06",
+      "rate": 1427.53,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "PHP": {
-      "rate": 20.621,
-      "date": "2026-12-06",
+      "rate": 20.546,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "SGD": {
-      "rate": 1019.69,
-      "date": "2026-12-06",
+      "rate": 1017.67,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     },
     "CNY": {
-      "rate": 198.23,
-      "date": "2026-12-06",
+      "rate": 197.84,
+      "date": "2026-12-07",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-06T17:05:11.014847+00:00"
+      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
     }
   },
   "checks": {
