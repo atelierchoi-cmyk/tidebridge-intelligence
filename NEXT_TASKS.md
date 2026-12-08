@@ -9,12 +9,12 @@
 
 <!-- AUTO STATUS START -->
 ## Latest automatic inventory
-- Updated UTC: 2026-12-07T21:50:07.824673+00:00
+- Updated UTC: 2026-12-08T20:23:13.982677+00:00
 - Catalog: 132 IPs, 73 distinct stored agency names, 20 company groups.
 - 2024–2026 source-linked shows: 40; priced ticket tiers: 9; sourced facility capacity: 0; sourced sellable capacity: 0.
 - Stored grades: S=0, A=5, B=37, C=82, D=8. Legacy definitions still require migration.
 - Missing qualification rows by artist name: 0.
-- Last stored activity refresh: 2026-12-07T21:50:02.344538+00:00; successful/failed IP fetches: 124/0.
+- Last stored activity refresh: 2026-12-08T20:23:11.719551+00:00; successful/failed IP fetches: 42/0.
 - Next action: verify official roster and source-linked events, then enrich missing ticket/capacity evidence. Do not interpret absence as zero.
 - Check GitHub Actions and Pages separately for execution and deployment status.
 <!-- AUTO STATUS END -->

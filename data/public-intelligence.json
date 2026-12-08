@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T21:49:51.026567+00:00",
+  "updated_at": "2026-12-08T20:23:02.140394+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,18 @@
     "김윤식"
   ],
   "watched_today": [
-    "김재영",
-    "고경표",
-    "임시완",
-    "양세종",
-    "배인혁",
-    "공명",
-    "주지훈",
-    "채종협",
-    "차우민",
-    "윤계상",
-    "위하준",
-    "주종혁",
-    "지창욱",
-    "조인성",
-    "강하늘",
-    "박보영"
+    "손예진",
+    "최수영",
+    "박신혜",
+    "김혜윤",
+    "박은빈",
+    "신예은",
+    "이성경",
+    "김태리",
+    "수지",
+    "김윤식"
   ],
-  "watch_batch": 1,
+  "watch_batch": 2,
   "observations": [
     {
       "id": "b4238792e5180f3398ca",
@@ -2770,6 +2764,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "57c6d68c1ed07f801952",
+      "title": "News - Frontier Touring",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNFV5SXJHbWVRZXI3ZHpHUDNDR1BrNC16QnFJeF85eGVjOTdhUDdWZV9GeGZ0eUFnU2cxVVdGWHU0bUx2dnZZQ0h3YldyYklJNjhkTzBZaGMxcFRORWVpSEZRcUJXZ0JQQWU4eVRIYkw2VFZzeURyTkJsV3hQcmFMTEhoUWx0ZHc1ZzN6T1BscHlCUVFMcGw0SEdGSnRpQ3dHNHNnOTltaW9ENXRJajFOQTNaMEs5ZV84aXJIcE9faUs0QU1pcXdKVVFxVDBaNlZ3cGc4QVl4U3J5SjM5MUlGLWc3RmtDTlNBaWdvM2FJbUNVYnA2TVdkM1pjVVdtZ2h1TGpPcmVTR1I2UUpTR0RWQ1JRZEhMMGpsSlpjMFpQQVFSNUE?oc=5",
+      "published_at": "Tue, 21 Jul 2026 21:46:14 GMT",
+      "category": "promoter",
+      "source_name": "Frontier Touring",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "6e9facebbc5d4b9c4a2f",
       "title": "CORTIS' Debut Tour Plagued by Repeated Songs, Shortened Show, and 'Fake Fan' Allegations - Kagit",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JLTZSTV84OGYwNnlXVjlhbVpqR0M4SkkzZzN2ZTZlTnFhZmdocTM2MDFxR1ZGNTh4RUYweS0xcTRINjYzVnNKMjl6ZzR1bV9udEhNRmZfSGRCQUpVSDZRd2F5NDhhRVpMT3c?oc=5",
@@ -3918,6 +3926,104 @@
       "gross_boxoffice": null
     },
     {
+      "id": "ec52420e7d14b985583a",
+      "title": "BABYMONSTER Expand 2027 World Tour With New Shows Across Latin America and Europe - That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEVTSlhXd1d1X3gxd2xRRjBVNlY1eWc2R3phSXFtVFdTUjlMWnBheEtsa3pkN3VxVW5NWndLcHhDWEsxa2Zib0wtMVZIcFFUdHVUSVFobEhLb1dzektUbGhWRDJzbTd0dUlTWGtNWUxlNUhxM2F1M2lBdXRMamFzUno1XzFmbkxvdXA1aEI4MTNGZjRPOHpPX2lVR0JvNEV1ZmRGNFU1VVEwS1NpbkRFRkd1TDhTWnl6ekREd2dxTFA?oc=5",
+      "published_at": "Tue, 08 Dec 2026 13:47:09 GMT",
+      "category": "world-tour",
+      "source_name": "That Eric Alper",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "034a0b8f360dabdeca1f",
+      "title": "NewJeans to Return as a Duo With Haerin and Hyein on New Album in 2027 - Indie Boulevard Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzF2ZC1sQUc0Q1pQT25fYVlZckFvQTN0V3RxMV9hT2x3Y2h1UWdzNnpNLTVtX0xzaHMtWG9zUzRKVlcyR2J0NlRHeVNneDJJeURNR2d1cGJUQ3FPWWZKcUZ1YUFOY3FJS0ttWGp2TUlwZ0xGMDhxRG51Sjdmb1BoWWZNY0d5UW10RHVZRnh6Q19ONV9JcHpzRzBzMWRPQWhSRzNNQUZpLWJtTTN3cUE?oc=5",
+      "published_at": "Tue, 08 Dec 2026 13:30:01 GMT",
+      "category": "rights-signal",
+      "source_name": "Indie Boulevard Magazine",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "7052f2324a384a207f1e",
+      "title": "NewJeans: K-pop group to return as duo after bruising legal battle with record label Ador - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGdEI2Y2p1S0hBLVRKNUxWMEhZX3NjQmtxME1UNDIxdFMyTkV1VXVBVUU0NVNpQ3lKUUwwdmg3dUJxOWVkWnhaZXBKd2o3X2JwUGIyek03TEw3a00?oc=5",
+      "published_at": "Tue, 08 Dec 2026 09:07:06 GMT",
+      "category": "rights-signal",
+      "source_name": "BBC",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "e9e1dd88475e602b2749",
+      "title": "NewJeans to Release New Album Featuring Haerin and Hyein in Early 2027 - hellokpop",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenVkMU01MXh5bk42T0RlOEpmV18zVXJyYUh3d1dndjNzRzNQNnVEdUF0RXplUTU5TzhtYk4ycXVJUXhYMHE2WVZhV0pEY1FWS1VFLTMzUGFzUFAwdUNUUWhJMnJYR1VCTUFmZzkzZmNTSkRaSmc3WG0tWTJjMnp0anFaYUVURWZRWWFEcWE0LVNWeUpBVGlyVzExRWlDSHNPYjYwcA?oc=5",
+      "published_at": "Tue, 08 Dec 2026 06:30:27 GMT",
+      "category": "rights-signal",
+      "source_name": "hellokpop",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "f601acabbd9e3b05f67a",
+      "title": "(LEAD) NewJeans to return in first half of 2027 with Haerin, Hyein - Yonhap News Agency",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwekJldHVhWUNGckFCcXktWnBvbndCM0V4TDBMS29GQ0w5WFRzNTYzYTlfS2F4dTNrYmFzYnFzZDJuRDRCV0pMTHVKSDdiSFBYRW5GZW0zdW9mdF96OG10c045RTNjWUExcnE5R2llcWhRUmdzY2c0?oc=5",
+      "published_at": "Tue, 08 Dec 2026 05:49:21 GMT",
+      "category": "rights-signal",
+      "source_name": "Yonhap News Agency",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "002017246d41f85c0c69",
+      "title": "NewJeans to return in first half of 2027 with Haerin, Hyein - Yonhap News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMMDR2OWlGbmp2REwwTDNIcUpRVjBpZGlMTExWWG5EQk1tWTRRb0FkQW9PdXV6cURBNGFacExWMEZFRXA2em1YUFZEYkdaU3VWaGlSRndqUVZjdw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 05:36:15 GMT",
+      "category": "rights-signal",
+      "source_name": "Yonhap News Agency",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "f5f887efba787647ad31",
+      "title": "YG Entertainment launches 2027 nationwide audition tour for aspiring young K-pop talent - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR3lBUkhYbzk0M1duU213ZXo2RDgxMWdFNGs3TnJDSGlqWGQwUVFPdGxSQS1Nd0JTbFo0eVNSQjl3eFRPM1Q3bGVOM2dHQTlPN051ZXRhUTRXOFF1QVdkd1UzZElReFJXcWhGTDZIWFVLakxwZVdXZWZSMVVkWnc0a3FWRkNtSlAzWHV1N3dqTlVPMmhwdGI3b09sR05wREF1VEhwODVoVERyQUM4QVhKZ0MxbUJUTjctNUJPSWxuekNOZlZwZm1DcHRQTm1PWjNSbEhUbjJnLVlNNW91?oc=5",
+      "published_at": "Tue, 08 Dec 2026 05:08:40 GMT",
+      "category": "rights-signal",
+      "source_name": "Korea JoongAng Daily",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "1c7f7c8f12a706ca5346",
       "title": "PTV. . #PTVNewsTonight | BLACKPINK's Jisoo wraps up first solo tour - Facebook",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjdXNElEVTJsZ2h3Zm5pWkxDSlFNTnpoSGcyY2xDaG56WDctbmpzQ3Zfdks1MGpFTkJMMG05R1VnZGxpUFdmNnRYRE9fak9NQV9qWHVfQktGMGtjSmJSeE5FVVo2SlpfQ2tCRFExRWg4NXh3RzJsRzEtbE9yR2xyRkpSV2Z4TW5XMXJKUjExVS0zd3JqeElWLVRtdnF4QQ?oc=5",
@@ -4716,6 +4822,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "de47a9768af44887739a",
+      "title": "THE MAKNAES ARE BACK! 🤩💜\n\nBTS members Jungkook, V, and Jimin–the maknae line of the K-pop supergroup–shared a photo on the group's official Instagram today, March 26.\n\nThe OT7 will begin their \"ARIRANG\" world tour in April, with the Philippine stop set in 2027.\n\nCOURTESY: BTS/Instagram\n\nVisit www.gmanetwork.com/news for updates. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQWpoaXJqSlNSNXkxMS01UmlTOC13b25PZHF5WDZBSGtZcGhLNGNESy1RZ2ZEQzFxYlU3OU5qUkl0OUlLektyUWJCcWVvcnB4ZWpSRWZzTGlBUVl1R2RhWExaUHZ2dU45ZFpXQ2puVEJlSkVJTzRDMDJzSFh1WEZoYkZfMEdjbl9oUWV0R3Vlam14ZGZ6WUtOczlqRDdiLXVPOGNOSE41WEZSTWVWTGF2d2Jid0ZPT2NZLWhpZ280Z2FTSUN5MUxUb0VuYkNQYzZ6VU44?oc=5",
+      "published_at": "Thu, 26 Mar 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "19ab253a37d660b0fa35",
       "title": "Get ready, PH K-pop fans! 🇵🇭✨ March 2026 is looking like a total dream for boy group stans. The \"K-pop fever\" is officially taking over with a stacked lineup of concerts and fan meets. Link to full story in the comment section. - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTGNZcGREaVY5TnVXWVJ4QzdkQ3dOYjk1LW12SzgtMmQ0TTlZeGNMclpZWFh4UDNldGJvbi1sOXJtdmlZRTNUYS1oOXp1QnhnWU1CUHg5XzZpZ2NMcVdEWDNGTUZXeUtCZ1pQaWc1d3NVYU9JSVE1WVNsMDBLcWlkcF9VNDBlQ3VXQ1pFX0lxZVQwa3RGWXdGZ0NreDZWUzJEUUpsQ2tnUC03QjcwRVlrM0FKeUxfc3g0M3d6OXRjaldOUV9DQlNGMkRQRHlYX3FvX0d4MWQzZw?oc=5",
@@ -5444,6 +5564,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "4ae2738230d9e0c83447",
+      "title": "SOLD OUT: BTS TWO-DAY \"ARIRANG\" CONCERT IN BULACAN\n\nOn Thursday, June 11, 2026, Live Nation Philippines, the local organizer, announced that the general sale for BTS' \"Arirang\" concert in Philippine Sports Stadium, Bulacan on March 13-14, 2027, is officially sold out.\n\nThe Bulacan stop of the global superstar 7-member group is one of the most anticipated leg of the massive Arirang world tour after the group's nearly four-year hiatus for mandatory service.\n\nBTS' global trek launched in April 2026, following the release of their titular comeback track \"SWIM.\" | via Jeal Labiano/CMU, SunStar intern\n\n📸 Live Nation Philippines\n#AllYouNeedToKnow - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb2w1ODVFU3lWN09hdUp6VFVnOUtWdTZqOUd3WThtVGlhZDZsMlNhWDlvRlI4dmRSYUotRHp5U21JLV9EOGIxdFBLb0FZcXZIMVZwRkNfc09icmU0RTBNazVNUEpab0xQUzNLUHI5Q2Q0Si1VMHp6RTFteE5jVmRtSkk4cVBJLXVYYVRkanNONWRWbk9SMkVyM3doZU50LUNfMm85bjFQRk1RRjkxVzFpazhBZWNraVVlMDRxbGNBUDdyM0x2Zi0tSDFyODJta2xaMUlFYjB4OUNyaW1YZW13?oc=5",
+      "published_at": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "977d912baa620f5b18ec",
       "title": "K-Pop & Beyond: 20 Top Concerts in Indonesia for the Rest of 2024 - Tempo.co English",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05tX1p6UDROM3prckJ3cTd4d2ZJWUJTNDNWVDdRcVBiOENWb25oblpQWEVXanlDTVB6TGxzTmpKMG1iNDJ3SlpqZHBObjREN2ZWcnRLUjJKQmRrSmNLeFdSUnkxOGYxVExsU3VzWTlYUjQ3MXZyRUFyVUhtbzRzLWVPaFNEU0ptNnVLa2d5YjlHQ3BZVmxLMXl6WQ?oc=5",
@@ -5800,6 +5934,20 @@
       "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
       "category": "fan-meeting",
       "source_name": "Soompi",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "24af14953621e08a15bf",
+      "title": "K-Pop Legends BIGBANG To Launch World Tour For 20th Anniversary - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWxzcnFWc0labXhHb3M5cm8tSmdNczhvUkJrWkVBcExfWXVCU1p6U0t1YnZBaVJkNG1WSlRJeHZ6MDBhU0tqZWhhZ2s5YXFLZmxsNEVESVotY0REWHhycHFFWHkxTU5mUDZxb0FKQjlESWxESlpjX0xobHA5MGR5OUxDWGF4c3hlZm9lWlo5dXJDemxsV0RtdTFZSDlXZFVQS0s2YmtISTJyVDVLRlU0Vlg3bzd6MHVJWWZVb3d3?oc=5",
+      "published_at": "Thu, 05 Mar 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Forbes",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -9168,6 +9316,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "421ae975ad446fc4f232",
+      "title": "Song Kang Wraps Up Fan Meetings in Tokyo and Osaka, Japan... “Hope You Stay Happy Until We Meet Again” - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13Q3Jra3o0SE1FRUtmVDN4VTZILTdQREQxWDZKckNQVUlVLThRb1puWmg5c005VlJJOExLbjJSS21nX3FXdVJVR01JQThEMUdwdXkzcnNB?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "매일경제",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "6d419b8464de151e5fb8",
       "title": "IU to Hold Singapore Concert at National Stadium in March 2027 - Tempo.co English",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPamxzTVotQ0tPQzUtSXVhaDVZU0MzY2RxcXE1LW1scVBIRUJVb01HX3BpRWtqTDdsRDNYVG9aeEZsT1FXaHZlM0lFalViVFQzQl9kZXgzS2xqV3kxSFRDUEdiSTdBUWMxSGkwVjJqU2F1aXVvR2xOaGVpZnlDYzNQWVI3WVIwTThDUzhjeDF5d0c3NEx6VlFDUG5xbw?oc=5",
@@ -12498,235 +12660,67 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "05b2d0bd80d857d9e192",
-      "title": "BigBang adds Taiwan to its 20th anniversary tour - Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNXJtVURpRFZhVHgzTmE1RWI5cFlZY1FTWTkxdks0U1I0Qy10Z0FQamViV3kxc3llT21wemFwNko0UC1KYnBHSExURVNRVklMdzNuWVNRZWlJZmNWSzBYSHdKaDk2X21FTFExMnFveG5UZGxZcUxwN1F3?oc=5",
-      "published_at": "Fri, 12 Jun 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Taipei Times",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "d5c89b63779c0ab4bf34",
-      "title": "NMIXX Announce Debut Global Run 1ST WORLD TOUR - Live Nation Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeS0zZjJfdEtGMzZzS0pvQms1ZklQa3k4QW85QXVyLXVQQ1lSNlRsaVBNTU9BWENDUU94VjVlbm95cHdQOWx4VmxLMk9UVUdocTcyWFBqdVlTb0xxU1ZqQV9tSHV0VDhpMXVydjNBSkJFVEJaZFA1RTc5WE1JMkRiNFVlMHhCdmlockI4Mm5uSzFIRFV1YlJUZ3pCTzRMLVdJZjFaWjYwc3BXMlpHZ002c2ZxQTNQQkk?oc=5",
-      "published_at": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Live Nation Newsroom",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "9b6c689bcaab0b0daf06",
-      "title": "K-pop, K-drama stars coming to PH in December 2025 - ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUZyc1hjWlZ4Q3JzbWctYUl5MXpBbEMyNXJHY0l3TUJ2SXduY3JHTl9jdnNNNWNGUTRwVlo5VGY5bmNaanlEUVJCTTJrS3VHOTF5S056QzhQNHk4RWlTZnJWQTVCVnY2V3FWUElpSXN4dFBuUkdJaFl4cVJSc0pIUnIxOFFBRU9GNzJKVVVXelczemFrMWxPTXFPaDRXU1RFX1Y2OENXUkowNVRMOUp6c0VESEpyS1BEd1E?oc=5",
-      "published_at": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "ABS-CBN",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "dd393a766ff0fa5a572f",
-      "title": "Hearts2Hearts to host 1st fan meeting - The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11V19zWGI4UTh6VlFYVUt4WTc3Q05PRzlteDRYQjRxLUVuaFVqdURlQ1p1UU5Bc0pDTVVhMXVmQXliaE1haW5USURIWmlfaUU1Qzk2elB1NA?oc=5",
-      "published_at": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "The Korea Herald",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "06c3c76c97862c9f7d30",
-      "title": "Hearts2Hearts to hold special concert as Spotify Closer's first artist - allkpop",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGFJOXhtanR6ZWFWTTc0dEJMRGNNZFFpMTl0TWlnS3BwMXlqVmFrUGI5WjFpVTJFNUlHYnBSdzJvUV9tZ0dzYkRuWS1TVi1tdkgycW9IODF1b3czNl9RTE96M0JHams0V0ZRM3BSQVU1V2l5Mm5NWXJ5aDExQjNYWlFyczdDSmtHc01yNWNyMXpwRGJIOXRBVEF5T1M4OEFzLXJzaFY0dWNrcmZoRkE?oc=5",
-      "published_at": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "allkpop",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "c91c90f5e8e4eb7587ae",
-      "title": "T.O.P cancels Jakarta concert nine days out, citing local circumstances - allkpop",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXNRRy10aElTVC1yZi1kV3Y1WHVnd2xMcDctaTU2T2lVOWg3aFEyQUlzalE1Wl9ZQ3FhVTZxUnFDSmkwLVc0V2hDUUs5NzZ1SEU3UjQwMTFpcmtWbUFYSHdja1VIUDhlSWhPYkZjM2s2dUJDNWRaOTE5WWtVZy05NVBGMmZ4RmxhYm9GZ2VDc0JGZE5FQ1hzRUY3VkoxTDdJYlhkNFB5U01HcWlj?oc=5",
-      "published_at": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "allkpop",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "5df6aec8d6324a5301fb",
-      "title": "Former BigBang Member T.O.P Abruptly Cancels Jakarta Show Nine Days Before Event: “Difficult to Proceed Due to Local Circumstances” - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYkZZc0czSUpPVXZQV1dMdUtfNFBCanVadjhfU0ZnSTVkYnNnSVJCbWtTaDB3S2JCS3ViaDFlbU9qOVNUdzBWcWFnNlFkZW5hUUI1aGJDVXhManJzQVIyelRHVlVrckFSVnNuMUhZNS1pOWF3TG9yT1JVWC1SMFRYM2RtTQ?oc=5",
-      "published_at": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "스포츠조선",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "7509ab1fb5d4838917fb",
-      "title": "EXO’s D.O. Is Coming Back To Malaysia For His Second Asia Concert Tour - SAYS",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51OGdGUm1oOWRCaTlxakhvQnpPQ2hQX0ZfYUs0VTRiaC0xT3E5Tnd0dlRtNDFzMURvdnc4M1NxR0VSQXg4ZkphT3VVVmgtOXZBMUd5TjVfQ0FLXzFWTGJsTnVwTE5FVmlHOTdGZkloNA?oc=5",
-      "published_at": "Fri, 11 Apr 2025 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "SAYS",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "d8784ba6fbfc48ece4c4",
-      "title": "Enhypen to return to Manila for fan meet in October - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHJ5eGN2YlZ3QVZTTFlCQ2tWQllrTmMxSmxCMDY1YzRpRUF4MjF5LWkwVEF6czRrbmxURzVBLW4xWmEydEtEWmYtUVcyTnJxNEtRdHlWaFNhM2EwcWFvcXV4OXc3YnhDUkxHLVRoYlg5a2xaMklITVZUVjI5aXc3SjhUdXhOeDVvNVRLaTB4c1dLZVBoSVFqY2UzT0RsNlNkcGF2d3lILUtEcloy?oc=5",
-      "published_at": "Fri, 10 Jul 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "632cc9b1198f03451912",
-      "title": "Gong Yoo to bring 2026 Asia fan meeting tour 'The Long Take' to Manila - ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbWN5LVo3a2Fyck01bm11bWJSeGNIbzVQaFJGTU50YTVvSFF0MVNXSUVVTkxkWFlucjZNcXpoREVZQWZBYmpwdGk2V1FST3d4Z0pjNXc3VS1ReG96bzhWV3I0ZnA0QzJjanlFdEtyeFZFNHY2VzgwdmtWM1hrcndGbDdXbXVwOE4yeF9XMXdJdXBZeXdkaG9nWERGSlpfY2FGbFNkT1RlVzhSMUZzd2d2MjBNcGd3NkFwejNRNXRnNVlndlpIV1RucVdBcHl3LU1fOVE?oc=5",
-      "published_at": "Fri, 10 Jul 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "ABS-CBN",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "06246ba4b0aed9fa7a9d",
-      "title": "Was That Heart Lee Jong-suk's? Not IU's After All... Sudden Breakup Shocks Fans - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTlmdmQxWWd3QnNPcFZmcHRmTEtaNVk1U19XME9jSGxYRFlBRHpfbFRrRVViZWUzNWk4TW9ZYkRXSDZsSXhHazNPMy1SSzE3aGVJd2VuaXZhMkNGcHVlOUlud3BPWkx0VXV3YzNMRXNyR3JLME5HSXhsbVNacU90amN1WQ?oc=5",
-      "published_at": "Fri, 10 Jul 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "스포츠조선",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "2d3ea3edfc2944b11829",
-      "title": "K-pop group NCT announces exciting 10th anniversary roadmap project with albums, tours, fan experiences, and more - MELODIC Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMTBkZEVKLXdGd3dCdDd4T0tEVF94Xzk5dV9mZmhkWmF4OXZNd3hkTFZDX0tLX2VzYkt6TTg0Zko2NE1GQkJJUTRqeVpkcm5pWHFiQ3ZobzNTOWdhb3BmTkxmRGV0RVVoMGJUS2tiVDVZUkJOaXlzZUhIRklmX2tiNnhKTHowNXJ0WVYwZngtcXRWWEJXVTMzQ1QxelpXQTdxYXlMajJvYkF4TEVMMmRuLS14OWRES1lBdW9wQWk5QVNiQzNCcFlpaU0wS1dMcXhwc3I5MlFoaDFSaXc?oc=5",
-      "published_at": "Fri, 10 Apr 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "MELODIC Magazine",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1317.66,
-      "date": "2026-12-07",
+      "rate": 1316.53,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "JPY": {
-      "rate": 8.1952,
-      "date": "2026-12-07",
+      "rate": 8.1966,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "TWD": {
       "rate": 39.921,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "THB": {
-      "rate": 38.824,
-      "date": "2026-12-07",
+      "rate": 38.851,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "HKD": {
-      "rate": 168.04,
-      "date": "2026-12-07",
+      "rate": 167.94,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "EUR": {
-      "rate": 1427.53,
-      "date": "2026-12-07",
+      "rate": 1428.54,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "PHP": {
-      "rate": 20.546,
-      "date": "2026-12-07",
+      "rate": 20.522,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "SGD": {
-      "rate": 1017.67,
-      "date": "2026-12-07",
+      "rate": 1017.85,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     },
     "CNY": {
-      "rate": 197.84,
-      "date": "2026-12-07",
+      "rate": 197.61,
+      "date": "2026-12-08",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-07T21:49:51.026567+00:00"
+      "retrieved_at": "2026-12-08T20:23:02.140394+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
-    "rss_feeds_total": 21,
+    "rss_feeds_succeeded": 15,
+    "rss_feeds_total": 15,
     "fx_pairs_succeeded": 9
   },
   "errors": []
