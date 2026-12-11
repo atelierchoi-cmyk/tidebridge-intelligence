@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T23:26:10.323857+00:00",
+  "updated_at": "2026-12-11T01:31:18.115952+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,18 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "손예진",
+    "최수영",
+    "박신혜",
+    "김혜윤",
+    "박은빈",
+    "신예은",
+    "이성경",
+    "김태리",
+    "수지",
+    "김윤식"
   ],
-  "watch_batch": 0,
+  "watch_batch": 2,
   "observations": [
     {
       "id": "b4238792e5180f3398ca",
@@ -424,6 +418,20 @@
       "published_at": "Wed, 26 Aug 2026 07:00:00 GMT",
       "category": "promoter",
       "source_name": "Soompi",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "c527b578dc8286ae67fc",
+      "title": "Galaxy Corporation Plans Humanoid Robot K-Pop Idol for 2027 World Tour - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZFFWQ3JleGd3YlhNbE5DZ0J0SldHRFZueS1MRGFpbzk0T29xd0R5b21EOE1tU24zem1kT1AwazdjQTdwVVhuRThySkJPNExIMmJVMkRIV0RxbzV3MXFSNk9CcDBlYmZkNjNqZHRLdEItcTBhN3FQNmttcnVXd3VZMFNsa0FTbHlmdjY1QWlNRWVOXzBTQlJRejVyM3FTcHYzRDRpNzlNYVE?oc=5",
+      "published_at": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Yahoo",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -942,6 +950,20 @@
       "published_at": "Wed, 18 Mar 2026 07:00:00 GMT",
       "category": "promoter",
       "source_name": "Kotaku",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "966cb551378d1059a82c",
+      "title": "Netflix Plans ‘KPop Demon Hunters’ Global Concert Tour - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbG5SMXFQb0JyZ1VrUXR2dThSeW1zUHJuWXhmNDhiaVJUM0hMOHRZcUN6NGFvcnFqVGtEaG5nRFlSQXZrSTdPRGhYY2FOX3UxY2sxYndEMUtZNVd3N0VPY0lDLTBxNFNoNWpVR3gwdGdzT3R5bG1OQmYtbVRDWHJUSWxXQ0JmTDZObEFWTndNODl5ZDlKT3pFSExLR0dpeEJ1R0p3cjhn?oc=5",
+      "published_at": "Wed, 18 Mar 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Bloomberg.com",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -1880,6 +1902,20 @@
       "published_at": "Wed, 08 Apr 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "The Korea Herald",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "317861b344357f97f0d3",
+      "title": "India gets its own Weverse Con Festival: HYBE, agency behind BTS, SEVENTEEN, to bring global K-pop event to New Delhi for the first time in March 2027 | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPOUl4ekZ1c0NvSUxQUTE0V21adDdHbWUxenRMMkJqVzZ1dUR6X0h4VWJ6ZmMxa0lfaW5kakxFQmd6elJrOEQ1REUyOVJBQWZCWDFYLUZNdVh1OHJ4RFdodVByVTJCR0M2N2h2bnBnaUpDd0dvYXRraEdFV1ZRXzNodjEyRkFST0hjaGZJNk1YaGRkelNOb2JzT2djRGRTQUFlcF8xNjEzOUpSVUdSX1Q5Qi0wZV9kTmNuNHVGRHFKWGU5eXpQeTJtUElTX3RvcHJrcmJkS3MxZTNrSWlzNkZvVnVZUVFkZDNvNXhoSGpGdDBoalZiRVB2Q0pWWGVjUjc4XzFfOU5rdU4ySnJwTW5mZmdDZmFVUHVqd3N6X2JIdWV1RWJYeTk1TXlOSC1KTnFZNlpJUUFlclVMVzY4U0HSAcMCQVVfeXFMTVRiME1oeHlFRE1GRkdiOXFzT2JLZkpEUFExbzVobVI4a0tVZWJkMmtId1hZY1dxUG5nUElCZkpEMGtTRWcxTmduYVA5T1daYkF5VnZGTjNsM0I2T2wzbktGN3FZX200b2EtbThYOWhnOXJJNEJGYVlSb3doMTgwbUF0WE5BdVNhazdrZmpVaml6RHJKN3JIVVRWbWlBZHR3RUstWFotV0ZTa3dVbVpzd3dHRTRSSWM1azF1MzRDSjhKM0RXTDlUbEpYMzNVSlVGTUt3QVB1ZV9oTzlaSlZMbGtUTTdpX3BTa1JiQ2kwMTJxVVlXRmhCTjA1Zm51ajVXUmFLTWQ5QUd4dkZELThmczc4Z2tldXZKTFo1WlRpUHVJNzVhTjhoRFMxa3YzZEZiczdZMS05ZGpqbGt5UC1jRk9rVWs?oc=5",
+      "published_at": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Hindustan Times",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -5920,6 +5956,34 @@
       "gross_boxoffice": null
     },
     {
+      "id": "4771eb38387691009c9c",
+      "title": "KPop Demon Hunters: Golden World Tour - www.njfamily.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYVU0N0lGQUprOHRuRnBTR0FZRzIzbTdlVFJOejM3UW04N3ZXRUhjZ0drT2hQajhYVDlLWXljdGZtOG5NZlBGYlZ4MGZ2UXo4Nlo5UGhCVGo3NmhEX3NUNlN3b18wazVNbXRJRHRkUUdyUTJOY3FMNHM2dWxCNmRsLWcyODNlWG5vR0E?oc=5",
+      "published_at": "Thu, 10 Dec 2026 19:26:33 GMT",
+      "category": "world-tour",
+      "source_name": "www.njfamily.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "6736ffe37a024d5454f2",
+      "title": "Ella Langley Has Extended Her 2027 Dandelion Tour: Here’s Where to Buy Tickets Online - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNWZrSEZQbmlROXAyVXE2dE9PZ200NW9ZZkl3aUNkV2tZRmNmZl9JZ2FRMnNJdFVxNTZMRW5xd3RWOXRaWS1vTDZBTThCdlBmbEVoTndpdkhENHh0Mk9XUGJjdWJ5YnMyQ2RMRHpPczlVY3NvT0h1MDdqRzFZZXVMQl8zSlNHLWEwaW15X0dUdUk1WktsYVFJeTY4SHNZZ1BLMVkxQ2dlWVg?oc=5",
+      "published_at": "Thu, 10 Dec 2026 16:30:00 GMT",
+      "category": "tickets",
+      "source_name": "Yahoo",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "5ca78cf39bbfbf2460a0",
       "title": "Show Picks: K-pop boy band NCT Dream return in new concert tour for their latest album - The Straits Times",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaTR3VnpCR2VyalZTSl9lcHAzYklJSFZTMXZPVmdkaDVwNEFHeWU5cTNsQjB6a2IwSkctWFItYUFQT3ZYT3ZzUmwxMzNBa2hvNGhXc2wzNlhYTDBQWUxKZXlUVGlIOFF1ZkJJRzBKMWhFd2lDMGhsdDhHTWtLeUxNckd5clM2dlBiT0hmNGVZQjA4UWhrZUlEdGMtZGVNTkRrSjJUTWR6TWFZMmYyR3RJdVBzN0dCd0VSVjhSZzRYRW1zMmRJWHF2VlV4c0FUZw?oc=5",
@@ -5978,6 +6042,20 @@
     {
       "id": "bb28851c9ca430605f51",
       "title": "HELLO, BINGO! \"Extraordinary Attorney Woo\" Park Eun Bin can now call her fans \"Bingo.\" According to Soompi, Eun-bin announced through her official Twitter account that her official fandom name will be \"Bingo.\" She also announced that violet pink and light - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMm5GWW1Lb3hXX0haRmRZbWtNTkoyV3Q4Tmh6UTZFb19GYmlFalhuTUJLd0hRS0pZMzhlTXNpYURXOVFlWHo1SlhTS3dnTWU2cXNVOVg1aWF0YkxNNDgwVFJBd1pQUURyV2p4dFRxYWlicXlTaE9UMnR2a3lxZTdfYTAzT2FERjc4VTRmSnVjOEIzQnhMRUpKN2dXRzBaV2pmWlZuTHJSMEV3RG1nLURQSDFiT09fNm9KaHVaREZsU0R0TnJmVk5PdmR4SEY3UmtJQWs2bkhQLWdSOWdlcUE?oc=5",
+      "published_at": "Thu, 09 Feb 2023 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "f4c709157580ed1c5cee",
+      "title": "HELLO, BINGO! \n\n\"Extraordinary Attorney Woo\" Park Eun Bin can now call her fans \"Bingo.\"\n\nAccording to Soompi, Eun-bin announced through her official Twitter account that her official fandom name will be \"Bingo.\" \n\nShe also announced that violet pink and light green yellow are her official colors.\n\n\"Violet pink, which has a lovely and bright image, and light green yellow, which symbolizes vibrant energy, meet together to represent Park Eun Bin’s colorful charms,” Soompi reported. \n\n📸 Instagram/Park Eun Bin via SunStar Cebu \n#SunStarEntertainment - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMm5GWW1Lb3hXX0haRmRZbWtNTkoyV3Q4Tmh6UTZFb19GYmlFalhuTUJLd0hRS0pZMzhlTXNpYURXOVFlWHo1SlhTS3dnTWU2cXNVOVg1aWF0YkxNNDgwVFJBd1pQUURyV2p4dFRxYWlicXlTaE9UMnR2a3lxZTdfYTAzT2FERjc4VTRmSnVjOEIzQnhMRUpKN2dXRzBaV2pmWlZuTHJSMEV3RG1nLURQSDFiT09fNm9KaHVaREZsU0R0TnJmVk5PdmR4SEY3UmtJQWs2bkhQLWdSOWdlcUE?oc=5",
       "published_at": "Thu, 09 Feb 2023 08:00:00 GMT",
       "category": "artist-watch",
@@ -6556,6 +6634,20 @@
       "published_at": "Thu, 03 Dec 2026 08:17:03 GMT",
       "category": "rights-signal",
       "source_name": "Korea JoongAng Daily",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "c26c83518911036b2ff7",
+      "title": "Bruno Mars - MCD.ie",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93VFJQWm5KTTRJWGhyOG9XaVpSNFplaGpyY05MSkU1dU13bnBVUTBCakxJazJjOUlXQW9GVFl3RkdPOE5nZWxlX3ZtRWlnQQ?oc=5",
+      "published_at": "Thu, 03 Dec 2026 08:01:34 GMT",
+      "category": "promoter",
+      "source_name": "MCD.ie",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12276,6 +12368,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "50c4a8df6007aba44304",
+      "title": "What time do tickets go on presale today for KPop Demon Hunters Golden Word Tour 2027 - Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iaWVxZjFsNThtTWo4SUdzMTloWVBPb1dTN2FxekNVMDdRVURXaHRqajlScGFEWU5aUVdicE4wODBSalc2UmRjNGpPSlRFQTdkdTZXaWF3eUFnWGlNUTduUXFmRThwQ19aaVpWdU5HcENNYmItalU0ZVoyWWw?oc=5",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "Yahoo News UK",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "b3717284a30f777035da",
       "title": "KPop Demon Hunters Tour: 2027 Dates and Ticket Details - IMDb",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtcWhNaGs3ZXBVaWxUSG44QlQ5N000aHdjLWRTR1A3TXFuRzI5VDJRZTBtT2xhUmpGOWJhdzFJOXU5eEhLcldZT0FoMXVodw?oc=5",
@@ -12554,179 +12660,67 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "4eb8a8046f1ee448831f",
-      "title": "The new BTS album title and what to know about the K-pop band's comeback - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFk1SE1VbVpvYWFFeVpLZ3QzNktzUVF1RmpFbC1BaUlldW1EbTZhWmdNQ1pNLWlQVk1sWlZwbWotRGZRVUpaMWpZR1pBNWlXV0xFeGlBY1JnVDRaOEJyY2MyMS1YRHlicm4xYlFhcHZGanA3aDdLWUducHFjOERId0Y0QmhRaE00TUpEUVRLTkFSMHJEbWlaclkycEdrLWdRSXBpRnZwS3VtS0NTTFJfTGdOakxva1k3Z0lLb1ZJdG41WThNejN5ZFlSWdIB0wFBVV95cUxOSmJsRW5uSmtlYW40bTEyUjNia2ZOb1N3RzZzR1YyTVlyeXg3dE9XRWhQS0F0Wjlib1pLTlp6UEVNblNGNk1mMmRoN2VaYkVFTE9WSkdZQlpTam9jMFNsS1U1RVlQQmZSTC1hLWp5NWhNQnhuaDRCeGdpZUxGc1dHOU4zbzM2M3VfWUV0cjFxZ1JYclFNcXNVZlJmU3hJT0xoRE1oTDdMdElWVlJlSWhjRVQwVGwzWFQ5VFpnZDRtTTZteE4zOWFOUmhUREhzVHpSZnBV?oc=5",
-      "published_at": "Fri, 16 Jan 2026 08:00:00 GMT",
-      "category": "rights-signal",
-      "source_name": "NBC Los Angeles",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "e68efcb54a3565790cfb",
-      "title": "TAEMIN Announces North American LiMiNaL Tour Dates With AEG - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGdNcDRJbTNYaTRHN05HS1FXbnNUaUlFQUFsWFhfQmV5TDBEcnVqSmY0c3hRTFBpelpMUVdHZGJYbi1sZFJNOWxpRWV6SllHU29SV3J0eHQ1X2g5MllJQWVSNUhTX0VrUHBEaUlHOHNOaTRYaDlIcy1oS3VHT0dGeHdJZkJNR1YyaTJuamYxYlhCSjdJZWd2SnlFYWswSTZOZG8xTjRfQk50TEpzTkdCX1BVZXNfYVV6WmtJeWNR?oc=5",
-      "published_at": "Fri, 14 Aug 2026 07:00:00 GMT",
-      "category": "promoter",
-      "source_name": "Forbes",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "9b8b01f5829ae8f23a4f",
-      "title": "All the live concerts and shows in Malaysia confirmed for 2026 - Lifestyle Asia",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazRsdW9ka0ozNkMyM2VYZzdvemp5NXJKc2dBcFRjNGctcnlKb2tLZl9GT1U3TEN5cU0tOVl1ZXd6TjYxU0hwQWRxaF9KS09uejVJSG15NWRaUVQyU2tnRm1oX05hTHJPQ2s5WmJ2dXpBRVlUeVRRVUdrT0NoQ2FZSHNFTWJLVUF3RlZLZndZQXlyaWJZZFhFOFpXYTJDbjlhVHpDSjhTSElGVFh5ME84NHlvVdIBuAFBVV95cUxNVmN0QjJ0ZmxHWFVtUlhRYXlNVG95LVhyWXpPX3ZSOU9hNmRDNnNyTHg5QmxrQ2xPSkRFVWxKMGZvc2RLamVnVjFrZy1GdGp5VFJ5ZHZWLTdXekdQbE5rZlVYYzVrTmRyOERPNlY1ZTB0eVRsSS1NNXFUcHVoWXNsZUhQUEw2UWxrSmtNaTVQU2F6RkRVVUxDbDg1RVBCcGtnOE1KRk9Uak5naXU1M1ZqS3VtNjFXQWpN?oc=5",
-      "published_at": "Fri, 14 Aug 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Lifestyle Asia",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "cc0a38bfd5fe1b21ac53",
-      "title": "All the live concerts and shows in Malaysia confirmed for 2026 - Lifestyle Asia Hong Kong",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazRsdW9ka0ozNkMyM2VYZzdvemp5NXJKc2dBcFRjNGctcnlKb2tLZl9GT1U3TEN5cU0tOVl1ZXd6TjYxU0hwQWRxaF9KS09uejVJSG15NWRaUVQyU2tnRm1oX05hTHJPQ2s5WmJ2dXpBRVlUeVRRVUdrT0NoQ2FZSHNFTWJLVUF3RlZLZndZQXlyaWJZZFhFOFpXYTJDbjlhVHpDSjhTSElGVFh5ME84NHlvVdIBuAFBVV95cUxNVmN0QjJ0ZmxHWFVtUlhRYXlNVG95LVhyWXpPX3ZSOU9hNmRDNnNyTHg5QmxrQ2xPSkRFVWxKMGZvc2RLamVnVjFrZy1GdGp5VFJ5ZHZWLTdXekdQbE5rZlVYYzVrTmRyOERPNlY1ZTB0eVRsSS1NNXFUcHVoWXNsZUhQUEw2UWxrSmtNaTVQU2F6RkRVVUxDbDg1RVBCcGtnOE1KRk9Uak5naXU1M1ZqS3VtNjFXQWpN?oc=5",
-      "published_at": "Fri, 14 Aug 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Lifestyle Asia Hong Kong",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "c7913d74dd73e835318e",
-      "title": "'KPop Demon Hunters' goes global as Netflix and AEG announce 2027 world tour - wtsp.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdi1uemNhQlV2d1lKbzRZaGxPX0J4bThoU0otbnc1NURLbzJHZGVlS3lMQTdHVURHS01BYWxQd3gzVW96X3Fmb3dVRmZORG1MNGhHQnlRamJyMkJQTHg2dDA1RlM5bHRqOVBmaVRGQXFrTm9tMTR1UjJ5MHdRNGpRaXFJbm9zSmktVjg1VlE4WTdMdDRyUGFXOXNmSDZNd3ZhU0tzekl0bzZ2SU1kUUFVelEzOUtjSGdRcWd5b0NpVlBqd0V2clk5Yg?oc=5",
-      "published_at": "Fri, 13 Nov 2026 18:15:00 GMT",
-      "category": "tickets",
-      "source_name": "wtsp.com",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "116962a524c245de7ca8",
-      "title": "KPop Demon Hunters - www.plenitudearena.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rcTdDdFJpODJ0QmtBZTh5VUlxM1VrRUhqZ3ItcEdUcjdWUm80NG9QT3c0YjNfM0E1Q1lJOExSSDAxNUxzN24takJfS0xqaTlQRU10OElReEYzUE9SQVZBcHlWMFBLXzR5dEJF?oc=5",
-      "published_at": "Fri, 13 Nov 2026 17:06:20 GMT",
-      "category": "tickets",
-      "source_name": "www.plenitudearena.com",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "8e0c9e01e51920f95ff1",
-      "title": "KPop Demon Hunters Golden World Tour 2027: Dates, Tickets Available Now - IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16aGJsV0F2MEtuOUtXNlM1MFZyYm9RSzdJMzFvWDlPLXNrelBtUDNZN2NGUWZrRERiWnZjcHhoV0JyZ2F4Ml9acVVmMUxCWVZEbC1WSGw1UnltVldtZl8tTERuYWhLTnMwRnc?oc=5",
-      "published_at": "Fri, 13 Nov 2026 13:51:21 GMT",
-      "category": "world-tour",
-      "source_name": "IMDb",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "330792f88df3c046b539",
-      "title": "KPop Demon Hunters Golden World Tour 2027: Dates, Tickets Available Now - IMDb",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HdWxVYUlzRDJ5bmdKNDBfLUg3eXh3bm5ScTBlS05hYzhoM1NEXzU5ZW00WXdUMGdja001ellVTXdVOFhROEdLSUY0dFZGOUNCVkRZZVc3bFNVZDhuTXc5dTlwUlJpX0JXX2c5VlNn?oc=5",
-      "published_at": "Fri, 13 Nov 2026 13:50:08 GMT",
-      "category": "tickets",
-      "source_name": "IMDb",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1319.67,
-      "date": "2026-12-09",
+      "rate": 1321.25,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "JPY": {
-      "rate": 8.2009,
-      "date": "2026-12-09",
+      "rate": 8.1945,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "TWD": {
-      "rate": 39.998,
-      "date": "2026-12-09",
+      "rate": 39.997,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "THB": {
-      "rate": 38.943,
-      "date": "2026-12-09",
+      "rate": 39.001,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "HKD": {
-      "rate": 168.4,
-      "date": "2026-12-09",
+      "rate": 168.6,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "EUR": {
-      "rate": 1433.69,
-      "date": "2026-12-09",
+      "rate": 1435.46,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "PHP": {
-      "rate": 20.565,
-      "date": "2026-12-09",
+      "rate": 20.625,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "SGD": {
-      "rate": 1020.53,
-      "date": "2026-12-09",
+      "rate": 1022.11,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     },
     "CNY": {
-      "rate": 197.99,
-      "date": "2026-12-09",
+      "rate": 198.08,
+      "date": "2026-12-11",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-09T23:26:10.323857+00:00"
+      "retrieved_at": "2026-12-11T01:31:18.115952+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 20,
-    "rss_feeds_total": 21,
+    "rss_feeds_succeeded": 14,
+    "rss_feeds_total": 15,
     "fx_pairs_succeeded": 9
   },
   "errors": [
