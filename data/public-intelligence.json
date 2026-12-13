@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T00:02:22.945678+00:00",
+  "updated_at": "2026-12-13T23:45:14.862588+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -970,6 +970,20 @@
       "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
       "category": "tickets",
       "source_name": "Ticketmaster",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "bf8ba4052cfaa8182407",
+      "title": "Netflix’s ‘KPop Demon Hunters’ to launch global tour in 2027 - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRFNDT1JHZkp1eUQ1cEUwc3BJMGJvNXhreTNzYV9DZ2J4SUo1TWxja3RTaXRBb0Y2aTF4SGo4RmNmTXhRVkhOWFVTYS05bUZySk9IaTFyaURkcEJwYWVoTEtqX2RaN0xlenRMa3FrS1hwYTRWLXBlWVBTTUE3R1JQcU92LWttczZjRG9z?oc=5",
+      "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "Asia News Network",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -5850,6 +5864,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "e517f5a64c6bf6455c10",
+      "title": "HUNTR/X announces 2027 ‘KPop Demon Hunters’ Golden World Tour - Dailyfly News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2NSSUNySWdwM3Z6UjhKc2hacnB0NXdPa1BYQXdUby01LVE4VG1aVlNScjBBay1QM0VNR0F4QUdGbGNtT2dzQUhoamxTNktZTnByMEtKQjRFalBGQlJ3d2pCdlFPb1hPd19jSG5LU3RKNnZ2RlpfWFZ4LUxoVE81dFBrQTZxU3pXYlFpYkx4RmdkUEJnRFQwVG5jYzUtN0E?oc=5",
+      "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "category": "tickets",
+      "source_name": "Dailyfly News",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "5a408ec6df1dbcfbba4d",
       "title": "Netflix in discussions over ‘KPop Demon Hunters’ world tour for 2027 - NME",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVRrY2hrRDhPVUk3R1pzYmRxRkM1MWsxQW1qVzFSelhTOXlpOVNCWnk5MzVhMndsendyNE5OVE5ObFVST29sNDJVTlV0WGNMbGVhb1l4ZXdQMGt4Vk9ZLW9PVUlyNnIxOUU2NEstWUFFdHNfaGlRTVpvYUZXV3JyaUxETGptRFlid2U2b1pvOWdkdFd3aDFLcXJGMUR1SWFOU0hkaGlNSQ?oc=5",
@@ -6402,6 +6430,20 @@
       "published_at": "Thu, 10 Dec 2026 19:26:33 GMT",
       "category": "world-tour",
       "source_name": "njfamily.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "ea5b290bebe397ddcfd0",
+      "title": "KPop Demon Hunters: Golden World Tour - www.njfamily.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3RSUE96d2xiNTVuNjZJVjBQenNTajhnNldpM3pxSERCRTdUZ3h5bUdwNjlqVEZsRWVCUHd2YVFxYjRQWHBPOVg2SFR4Um9ZTVdxNXhSaS14ZzZma21HbmJuVWVrMjA5N1BibW5rd0pGc2JmWE9OYTBjNGo2djZwNWNHeVE5VGNiWEE?oc=5",
+      "published_at": "Thu, 10 Dec 2026 19:26:33 GMT",
+      "category": "world-tour",
+      "source_name": "www.njfamily.com",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7516,6 +7558,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "8404b583121063efacbc",
+      "title": "ITO NA PO, MAGIIPON NA PARA MAKITA SI CHOI SEUNG-HYO! 🥹\n\nFNC Entertainment on Sunday announced the ticket prices, seat plan, and fan benefits for the ‘Our Time’ fan meeting of South Korean actor Jung Hae-in on December 21, 2024, at the New Frontier Theater.\n\nTicket prices range from P3,200 to P11,000, with general sale set on October 7, 2024, 12 PM onwards. \n\nHae-in is known for hit K-drama shows, \"Love Next Door,\" \"Something in the Rain,\" \"D.P.\" and \"Snowdrop.\" - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZi1fTHFIVEtjZ2gxd1VjZjZob3IxTEVlQWRqMG1kNXZfaVdoSk9JM2xmR1lvNmZ3TDVYeEszUlp2MXpocHNrc1IxcVlNUUlsMWdDMXZNcTc0eEMxc29JWTJvcWcwU1lJbXdMU1Njb1RFWFdtQ1ljdzhhZ1NpNnVYQ0NyeHF4VEtkWTRJOURxV1VPYTRFNDVhUFdEOXZLWUczMjN4Qm4tLUxOUnVmVzFndFVrSU9jRjhQOGl6MG96akp0LTRvOUloWUVQSXlLdHlaUjFsRm9zTVhuUQ?oc=5",
+      "published_at": "Sun, 22 Sep 2024 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "864c096cf7eb9fb95409",
       "title": "CYE’s First Fan-Con Sells Out All Seats for Three-Day Run: “Born Idols” - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFBwXzkxa0xiRGVvMkV5d0Q1dDhkZHZ5ajhreEp5X2ZtaVpmNTRocHZpMmd2VnExVXZReE00aFdwWHhDTnZLeHViVmxfckEwMkg3Yy0xNkItSUFXYlRMMmptUUNlTF9hOFNYWUNFX002bWlUUWVGaFlLUF9MWEF4NGNBdw?oc=5",
@@ -7942,6 +7998,20 @@
       "published_at": "Sun, 13 Sep 2026 07:00:00 GMT",
       "category": "promoter",
       "source_name": "Tempo.co English",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "3448b446eb24bc0802d2",
+      "title": "THIS IS IT, UAENA! 🫶🏻\n\nPULP Live World revealed on Sunday the seat plan and ticket prices for IU’s “IU World Tour Concert” at the Philippine Sports Stadium on January 30–31, 2027.\n\nTicket prices range from P5,500 for upper box C to P20,000 for VIP. General onsale will be on December 20, 2026,\n\nIU is known for her roles in “Perfect Crown,” “When Life Gives You Tangerines,” and “Moon Lovers: Scarlet Heart Ryeo,” among others.\n\nAside from acting, she is also popular in the music scene for her songs “Love Wins All,” “Blueming,” and “Celebrity.” (Facebook/PULP Live World) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNajNFZG1XTF9PTm5mUTRkUk5wb0xnSDB2MDdNcmdzenJ2cktQLVYzU3RDRDFhZm5QRlFZWjN2NG5BRXRlbEl5Q3BCenFEcWgyQ2dJRnBuSUxYTjd1Z2o0ZnhMVzZXSmozZXN4NExyaG9yYzhTaUZ5Qy1kbTFlaWRlYllBTHVmUDlsbzJzN0FLQmtkOWNMZUtGczVvNHNITTc2S0dDMFZfUW81cWV6TGs4MHVjUDhjM2lZY0l4RWFDUmR0SWFDdzhnNG5UMDRDMll3eXFhNG9CNHFFSGk3?oc=5",
+      "published_at": "Sun, 13 Dec 2026 04:07:02 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -10252,6 +10322,20 @@
       "published_at": "Mon, 26 Feb 2024 02:08:31 GMT",
       "category": "artist-watch",
       "source_name": "Weverse",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "d249bf036c385f7435d7",
+      "title": "ATTENTION, LEE JUNHO FANS! 🫰🏼\n\nLive Nation Philippines on Monday revealed the seat plan, ticket prices, and fan benefits for the fan meeting of South Korean idol-actor Lee Junho in Manila. \n\nThe \"King The Land\" star and 2PM member will meet his Filipino fans at the MOA Arena on November 11, 2023. \n\nTickets to Junho's fan meet will be on sale on October 3, 10 AM to 11:59 PM, for the LNPH presale while the general sale will be on October 4, 12PM. (Facebook/Live Nation Philippines) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX0Z6ak1NTnp6bGUzMkk0akwtNUl4b3ItSEtHSFV0Q3hVTkV6SGhfWjBYX1ZFRHhaQ2p0LUwwUEE5OXBtbWh2T2pFLTZXcXdHTHlockdvRWxJRWRjaWVINlB0T3FwY0Z1ZktfN1BoU0YwNHc5eHR3dV9VMk54LVZlbnRRbFdJanpqVHotc3lEVjNlR2hnSDFFN2kyOVJTQVFidE9oUjhBWlQtUHZoQzR1SHRwc2tab2NtNUVwZW54REZJWTlzSjdHUmNLTGhPSkhXcFdnOUZ5cmxDMDQ?oc=5",
+      "published_at": "Mon, 25 Sep 2023 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12582,146 +12666,62 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "207b0be7cf8e3f426176",
-      "title": "P1Harmony To Host Their First Overseas Tour - hellokpop",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFIxdnFiVllBMUlscl9kLVA0d2x0Unc2RVhzS3NhbGN6VG5WM0J6NGkzUzROWGx1ZS1kSTlVM1FhTGJjVk9Ydmh4VlVkQXN3ajIxOUhNeGhESGRIMmFUZDZrVjRWRTE2VGhXRVBVSmhwMTRTU1ZkUmktVDM0MldnaGVn?oc=5",
-      "published_at": "Fri, 28 Jan 2022 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "hellokpop",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "14acea78548eb8e37c08",
-      "title": "Eyes here, Filo Blinks! The ticketing details for Jisoo’s “LIGHTS, LOVE, ACTION!” Tour in Manila is finally here. https://tinyurl.com/9yuf67zj | via LatestChika.com - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS1VHWTF1b25WYXVTWEEzS2N6aFBvWm5VUnhPdWVXSnFhRVhHWWs3SzFOY2lpR3BIQlNPQnBtRFBYd29mQ1Iyc2JpUjdGUXZ6UndkWGNqLTliQ3MySHJqb1E3ZHV1VzlVcnZXeWY3cVB0cHJGRld2Mm1jY0NlOTB5TTBFd2dtY0pOTFc0ZHBZaHQ2c3owenVEUmZKXzdya2tsR01CZksweDhUcjFxM0IzMEY5VWdWY1B3dmU3M1dkME9DTVVmY2dOemxKMEZYRGJEUmU0UmFlY0FTV2lj?oc=5",
-      "published_at": "Fri, 28 Feb 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "022ca51534ae10c45e36",
-      "title": "Jisoo's 'LIGHTS, LOVE, ACTION!' in Manila: ticket prices, seat plan announced - GMA Network",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN00yLVdfMmZTV0VxUW1NOVM5RHdCeFYzaUFiUHpuOUZnMGNXamVHZHJfel8zUFdKOU1scTlQdGQ2UjdKWnB0V1dwbm8xV3Ezc0FtTDk3UERsazdsc2JNc1RWNUJMaWJtd2FYNzNOSkZDOEI3MkxPY2hMM3JmZ2NHdDUxWk4zOXM5em90eHlGTnBjUE5hdGJ5a2FfX3pWN1RyWldlSzdDR2NFNVpvZExLSlhEc2ZLcjBGajNydzBRNzBOSy1aa0JjdENn?oc=5",
-      "published_at": "Fri, 28 Feb 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "GMA Network",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "a986eecf9e48d76521e1",
-      "title": "Eyes here, Filo Blinks!\n\nThe ticketing details for Jisoo’s “LIGHTS, LOVE, ACTION!” Tour in Manila is finally here. https://tinyurl.com/9yuf67zj | via LatestChika.com - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS1VHWTF1b25WYXVTWEEzS2N6aFBvWm5VUnhPdWVXSnFhRVhHWWs3SzFOY2lpR3BIQlNPQnBtRFBYd29mQ1Iyc2JpUjdGUXZ6UndkWGNqLTliQ3MySHJqb1E3ZHV1VzlVcnZXeWY3cVB0cHJGRld2Mm1jY0NlOTB5TTBFd2dtY0pOTFc0ZHBZaHQ2c3owenVEUmZKXzdya2tsR01CZksweDhUcjFxM0IzMEY5VWdWY1B3dmU3M1dkME9DTVVmY2dOemxKMEZYRGJEUmU0UmFlY0FTV2lj?oc=5",
-      "published_at": "Fri, 28 Feb 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "549710fdfd8872e16386",
-      "title": "BTS fans descend on Soldier Field for first Chicago concerts in 7 years on 'Arirang' World Tour - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGIxRzlObmxPLUFoRXVxRlJSWTdfSlo1TG9uMHhGbXhzc293RldmT21nbDJTcU1GRm5qR2R2aFFyNXg2bHVCLXR2TWE2QTRnUnNtSjV2b3JwaWN0WDd0Ti1iTC1ZdWhJTmltT25ldTk2aEtiVHl2RUZXS0M3YnpNTzFtcTNBR0lTaXZjTTFJdzZ4RUE4b3c?oc=5",
-      "published_at": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "CBS News",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "6a077d250e9e93043489",
-      "title": "BOYNEXTDOOR Announces First World Tour With A Stop In Bangkok In 2025 - Travel and Leisure Asia",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZTFfVGlBYmFzdlBMTHQ3X1o1T3E2eU5HS0wwcnlGbEMtd0VLaHBUajFIdnlHelg0YlNRTVZzN2dtZlRaRFJ3a0V4MXdXTnNEemY4LW43ZkEwZDFOTG5kZ2k5RWV6dzFwN3huYVR4RGJrQmFNaDN5R2dYYUNYUERLMFZSSWZVbXFnUDdOanZNNVI5SUhPVnZzZ3E2YUxJOFZpQ3BkLTR5NmlrV2RjMnFFczI4WkxHVkY1Z0VPcW9SM2JEa1Nj0gHKAUFVX3lxTE1NS3lVUlRQbTlWVkE4QW9UMS1kRDVjNWlqaUhUNkRMUWxNRHRWcTl3bzJrRlpDTzdWVVRJWEVzRVdZOXpOZHQtQ19pX3VUelJQZUN4QnEtSHM1YVcwMHBpeENLaVVORzFGRXkySGxNWWpYMkU5SkRBeXVlWG5fWHNONWk3bmFKQUFoZFQtSHlXcjJfM3RsX2kwSlBEQWtiZy1KMEJSdnZmekpWZEtva1FpbkR6YUwxZEFqLThkelkzWVJpa1AwdUdRM2c?oc=5",
-      "published_at": "Fri, 27 Sep 2024 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Travel and Leisure Asia",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1324.29,
-      "date": "2026-12-12",
+      "rate": 1324.73,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "JPY": {
-      "rate": 8.2078,
-      "date": "2026-12-12",
+      "rate": 8.2106,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "TWD": {
-      "rate": 40.043,
-      "date": "2026-12-12",
+      "rate": 40.056,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "THB": {
-      "rate": 39.032,
-      "date": "2026-12-12",
+      "rate": 39.028,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "HKD": {
-      "rate": 168.97,
-      "date": "2026-12-12",
+      "rate": 169.03,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "EUR": {
-      "rate": 1433.16,
-      "date": "2026-12-12",
+      "rate": 1432.61,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "PHP": {
-      "rate": 20.668,
-      "date": "2026-12-12",
+      "rate": 20.675,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "SGD": {
-      "rate": 1022.7,
-      "date": "2026-12-12",
+      "rate": 1022.59,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     },
     "CNY": {
-      "rate": 198.43,
-      "date": "2026-12-12",
+      "rate": 198.56,
+      "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
     }
   },
   "checks": {
