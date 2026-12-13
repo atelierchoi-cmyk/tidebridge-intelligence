@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T01:29:20.193212+00:00",
+  "updated_at": "2026-12-13T00:02:22.945678+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "김재영",
+    "고경표",
+    "임시완",
+    "양세종",
+    "배인혁",
+    "공명",
+    "주지훈",
+    "채종협",
+    "차우민",
+    "윤계상",
+    "위하준",
+    "주종혁",
+    "지창욱",
+    "조인성",
+    "강하늘",
+    "박보영"
   ],
-  "watch_batch": 0,
+  "watch_batch": 1,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -5458,6 +5458,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "8ee1ac533d8f3e06de48",
+      "title": "Kim Bun to visit Hanoi in June, set for fan meeting at Beauty Summit 2026 - VOV.VN",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDhvUnpGSmNpRnVKUWdTVmFSd2x5Vzl4ZnM4Mm03Y1ZZbTR4NGFSWlk0aXU3eUhFaUhMLV9ZWFl0azV5bWh2M1VVV0Z1Zlp6VFBfSmJmTnFQME5tbjU4TE0xY3dYaWFUNDNWOG5SY1RRSUVsN1psUm9UY1FGUWlMU2ZEN2RfU09WcTZWSVQ2anhKVWFDai02ck51ekdLd3hxdS1jbXV2b3BoMGF2cUxVWTdpXzJlSVhFQk5Za3F6WQ?oc=5",
+      "published_at": "Thu, 26 Mar 2026 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "VOV.VN",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "19ab253a37d660b0fa35",
       "title": "Get ready, PH K-pop fans! 🇵🇭✨ March 2026 is looking like a total dream for boy group stans. The \"K-pop fever\" is officially taking over with a stacked lineup of concerts and fan meets. Link to full story in the comment section. - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTGNZcGREaVY5TnVXWVJ4QzdkQ3dOYjk1LW12SzgtMmQ0TTlZeGNMclpZWFh4UDNldGJvbi1sOXJtdmlZRTNUYS1oOXp1QnhnWU1CUHg5XzZpZ2NMcVdEWDNGTUZXeUtCZ1pQaWc1d3NVYU9JSVE1WVNsMDBLcWlkcF9VNDBlQ3VXQ1pFX0lxZVQwa3RGWXdGZ0NreDZWUzJEUUpsQ2tnUC03QjcwRVlrM0FKeUxfc3g0M3d6OXRjaldOUV9DQlNGMkRQRHlYX3FvX0d4MWQzZw?oc=5",
@@ -9434,6 +9448,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "eeb9d4043685e1d43a38",
+      "title": "SCOUTING HEARTS IN MANILA! 💘\n\n\"Love Scout\" star Lee Jun Hyuk is set to meet his Pinoy fans for the first time at his fan meeting \"Let Me In\" on June 29, at the Newport Performing Arts Theater.\n\nTickets will go on sale starting Friday, May 16 via SM Tickets' official website and all SM Tickets outlets.\n\n📸Wilbros Live/X - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc3ZMVHZxMnpLMEFXbHRVcm5GVkJZS0YzYzU1VEJKLV8zRnVIS3JKM2FDdXZ6LXNzYjhTS3FuQzllTEc1WXJ0anNwYkRGUHNlN1V6bjl2OVhDOEJBbHFQWDAtZnBOVmdjY3Y1YjRjbHEyOEpwQlZWcTJKbE1tQjlIUjUzS1dZbmFTRkJIaHJkSUNXWGVvN2tZSnpyNE5SY3B5MWl0Zzg5V0J5SUlyNXBTdXlpX2s3WE0yd0ZiM3VDdU9mbHZlZnhkN09oSVpRVTk2aG1ocWxTcG5JRVk?oc=5",
+      "published_at": "Sat, 10 May 2025 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "36ef50947570f7ade2e8",
       "title": "5 South Korean Idols, K-Pop Groups Announce 2025 Indonesia Concert - Tempo.co English",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkVKSDNQOU5zOHFVMkhPWUFKU3kxMWxEelJQUFNIOHNRa1dOWGg3WHZCOHJIY0d3MTNQSjMyXy1BYnhaTGdLOTNfazlSOWc5SVk3bmc1WVVhWFhyTnNiT2VMbjVMQkU4Mm5PSkdqdHE5emlyMUVqRGFxVTdBamVPamJPdmRmOWNiWldrMHJ4RVNFdzFhMW4ySmE3SV9LZFU?oc=5",
@@ -10238,6 +10266,20 @@
       "published_at": "Mon, 25 May 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "조선일보",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "149f39ad3c5f9c05ce87",
+      "title": "BTS Confirm Long-Awaited Return To Australia With Four Stadium Shows - Music Feeds",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVlBmRFliRWJLcnN1ZVhzTU52dm9HMjNCb1I1ZW9pbEJfaGNSLXc1UTJCbkc0SnR4YzIxaTV4NmNpa0RhbVZ5bzFyQXYzYWFZeXd4ODliS2ZfcVpvVmFwTEttYktjVm8yTTBTNTZLRVRQTFpxaHdyamhweWlCanZabUFiMlFXdExPLXBwbE9LbWo4RmZwN0ljUWxsY2wtY2ZjNHfSAacBQVVfeXFMT1llRDRvSkxkVndiOWVLUFAySUp6T3NNNW5qQy1GMmItMlYwZU8wcXB3RWZOMlRURGh6YWRicjk4S0V6ekhkUjFKaG1sNWlhT2lFQjJGa1gyRElVNEVMZVhVbXFvaUMzaUxBZVdhWEJ0TUJndFh3aTg0UFZTcDJtN0FocjRlNTh6MjhobzdWYVRQWk9GeTJLOUN6U2pRNWRUZnQ1MnM5ems?oc=5",
+      "published_at": "Mon, 25 May 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Music Feeds",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12624,104 +12666,62 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "459c318e7c5c09b59f7c",
-      "title": "OH MY GIRL throws a glamorous party in concept photos for 2027 season's greetings - allkpop",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZjItejJrZEtHaXhUR1hGTjltUENPYUVJaUJKM3g4T05RXzYtYzFQXy03ekp1clZud1B6elIzUU91UV91cnVDY0piRjk3STR6Sk9vTjlfNmliNURkWl9wLThwWWxWMnRmc21xUWEzU3ZWVDhqNVI0N0R2dHU2ZUtDTVFXRlJJSDlkN2d4WjBPVzdrem9yXzZQUjB4WkJjWnphaUZtYk5VWE5ZWmtLVVN4SnVsdVRpdWp4TmNwRw?oc=5",
-      "published_at": "Fri, 27 Nov 2026 19:05:42 GMT",
-      "category": "artist-watch",
-      "source_name": "allkpop",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "3211c154f4955b5b9c64",
-      "title": "Haha postpones Daegu concert and promises upgraded tour in 2027 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekdDaU1NbEFGenZ2c3VvcS1YMGRGdUhQQlA2ZUp1VXFhMWFPRHFseThHN2hpTlRpNDhlMUJzRGFzUTN2a0NIZ3RXXzFkX2tMT0NKMTA1MExDWkR3ZW9jdWxUT0llWnM2MHBkSmZMX1RRcVh6SkxQZDlFNTk3dHRvQTFfYzVUOGMweU02VE1WNXBoT19yTkdUUDZoembSAZwBQVVfeXFMTXpHQ2lNTWxBRnp2dnN1b3EtWDBkRnVIUEJQNmVKdVVxYTFhT0RxbHk4RzdoaU5UaTQ4ZTFCc0Rhc1EzdmtDSGd0V18xZF9rTE9DSjEwNTBMQ1pEd2VvY3VsVE9JZVpzNjBwZEpmTF9UUXFYekpMUGQ5RTU5N3R0b0ExX2M1VDhjMHlNNlRNVjVwaE9fck5HVFA2aHpm?oc=5",
-      "published_at": "Fri, 27 Nov 2026 14:20:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Chosunbiz",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "00edd726c4698467727c",
-      "title": "Park Bo-Gum Adds Hong Kong And Macau To Fan Meet Tour - Travel and Leisure Asia",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTnQ5eDNpY1FxQ2wyTlpNVVhEWW9uel9qaHp2OXkyU3NpMmhwQUpqNFFqRnRpN2pLREdkRldKc0E4c2pzUzJ0WnB0WktlQkgzTXV2dUh0NmlKb09oVnFRVEJ4TTU0Y0lzUnNOVXQwRGdPVVp3M2NCS3N4Uk9aMlhDc0Rfc0w4UW9jcEZIc1RWQUhlMEd2eVl4U0t5Y2ZlWE1xdnIyb0dUcU1RdDBmZ3FGVF9n0gG3AUFVX3lxTE1RRFdLTVFXWlJXUXpuaEJsUWh5RzRHWE5GWG5vWm9LdHZ0QU1RS1pibWhmOFFZUzh6eEdaLV9sRUhSWTJoQjI0d0hTNm1pMS1LcTE5ZnlGSGZRWU9PQ0hpQWFxOTVYZ0E4dENxZGI2TWtEekR3b0gyTmJiZUhKbGJ4T2xsdUxRN285cEJJOXhkT3ZkeVd4RnFiRXR6ZE9ialk3enRCSEV3dVY2VVdiOG5VZXBVQWI1WQ?oc=5",
-      "published_at": "Fri, 27 Jun 2025 07:00:00 GMT",
-      "category": "fan-meeting",
-      "source_name": "Travel and Leisure Asia",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1323.95,
-      "date": "2026-12-11",
+      "rate": 1324.29,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "JPY": {
-      "rate": 8.206,
-      "date": "2026-12-11",
+      "rate": 8.2078,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "TWD": {
-      "rate": 40.037,
-      "date": "2026-12-11",
+      "rate": 40.043,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "THB": {
-      "rate": 39.023,
-      "date": "2026-12-11",
+      "rate": 39.032,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "HKD": {
-      "rate": 168.92,
-      "date": "2026-12-11",
+      "rate": 168.97,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "EUR": {
-      "rate": 1432.95,
-      "date": "2026-12-11",
+      "rate": 1433.16,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "PHP": {
-      "rate": 20.662,
-      "date": "2026-12-11",
+      "rate": 20.668,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "SGD": {
-      "rate": 1022.54,
-      "date": "2026-12-11",
+      "rate": 1022.7,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     },
     "CNY": {
-      "rate": 198.39,
-      "date": "2026-12-11",
+      "rate": 198.43,
+      "date": "2026-12-12",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-12T01:29:20.193212+00:00"
+      "retrieved_at": "2026-12-13T00:02:22.945678+00:00"
     }
   },
   "checks": {
