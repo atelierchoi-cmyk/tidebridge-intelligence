@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T23:45:14.862588+00:00",
+  "updated_at": "2026-12-15T05:01:08.907843+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "김재영",
-    "고경표",
-    "임시완",
-    "양세종",
-    "배인혁",
-    "공명",
-    "주지훈",
-    "채종협",
-    "차우민",
-    "윤계상",
-    "위하준",
-    "주종혁",
-    "지창욱",
-    "조인성",
-    "강하늘",
-    "박보영"
+    "P1Harmony",
+    "IVE",
+    "JISOO",
+    "LEE DONG WOOK",
+    "BYEON WOO SEOK",
+    "PARK SEO JOON",
+    "서인국",
+    "이준혁",
+    "황인엽",
+    "소지섭",
+    "이제훈",
+    "현빈",
+    "박성훈",
+    "우도환",
+    "안보현",
+    "최진혁"
   ],
-  "watch_batch": 1,
+  "watch_batch": 0,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -1222,6 +1222,20 @@
       "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "스포츠조선",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "a7315f09e4480f24016a",
+      "title": "WE LOVE YOU BYEON WOO SEOK! 💙\n\nSouth Korean actor Byeon Woo Seok delighted Filipino fans with singing performances, interactive games, and a live cooking demonstration during his much-anticipated return to Manila on Saturday, October 10, 2026. \n\nThe “Perfect Crown” star gave fans a memorable experience, making his latest fan meet a dream come true for his Filipino supporters.\n\n📷 Byeon Woo Seok\n#AllYouNeedToKnow - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVzN3ZUVYM2lqOUs0Z1MxclNjdWEtZ2NwMUF2TDRfZklUbWtDMWlUSVI5cjBTaXNnekVuYW5ENTRRZGVtb1NpNHdSaE1yNHJxdTYwNjFlcTRGNXNVMW9GQ2IxYXc2VWMyeVZpMlg5LVNpUl9rTXdQUHo2cDRQUS1nNFFTYk5XS1ZGOVVVYmpPSDhFQkd1c3FfUUlZNFFCeTgtajg2MHp4ckVZZlZBR3kzTUc4ZkRkb05XcHJSUDVDSDR1T1o3WHlBM0RscUFXTFhobWZMWmI4QUU1OXRYbUcw?oc=5",
+      "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -5024,6 +5038,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "0ebe0e4283f1cd99dacf",
+      "title": "Korean actor So Ji-sub to hold Manila fan meet in November - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2ppM0lWbjc4QUluV2hQWWQ4c0k0c0FfWmNwNXFtdVV0QmtYenkyakEwM1BBS0Q2NmowUlR3M2pFR0lESXBJY0FnU3FuclA0TXI0NlljSmtrZnBrX0w2MzlTWFlvLW5GNHJGTl9hY2lvamNqbTR0MDM4cHZwN3lla1JidHBKb3dGYnRCcHpjWWx0MnJRWXhldDI4TUUzYmVxbmdhdW10N0FDS2JzTV91SHBGWUVZYnBlaE1hdFp4ZVpqMXc?oc=5",
+      "published_at": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "ABS-CBN",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "be8b6686147d0afbcebe",
       "title": "Kang Sung Hoon Announces Decision To Leave SECHSKIES And YG Entertainment - Soompi",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUxkNmpDeGxXdVR3Z0NudlNIUnVLYUpaTkYwWURSQ0xtZ2R4eWRjU2lSeWlWVmdEUVFGQ2ZvNTRrMGJ1cE03ZldURzYwNlFqd3QtSXhGRThhaWJQZUMxTThpZnRWMFJRM0tlV2E2UEtacklNMEJScC1YTzRjakhVQ0I5T2trWldzekN5RmNpVjJZTEZSZXhiS2dUWFF3N0xYR0Jkank0RGlBa0d6?oc=5",
@@ -5562,6 +5590,20 @@
       "published_at": "Thu, 24 Apr 2025 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "DimashNews.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "87c2be16bae0cd3118cd",
+      "title": "Seo In-guk Concludes Asia Fan Tour as 'Asia Prince' - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2xtSXJ0N2Z1Nk1MMWlZSElERm11UnNfbDFQQTkzZ0Fpelh5dDFMeFM2N3pJT0RPR2hzWHFGTVBZSXYtSFVxZFNhbVdaVXlsenpxOTd2TmRpTWQ4bGczaDVsN3BWelJzNG1fN29UcHFIaVFCMkpRTWNINEoyTVVjcHpTTC13d3lrd0xRUl9n?oc=5",
+      "published_at": "Thu, 23 Oct 2025 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "조선일보",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -6844,6 +6886,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "5d01d9d8d5bd61f022f3",
+      "title": "SERVE WELL, LEE KNOW 🫡🫶🏻\n\nLee Know of Stray Kids is set to enlist in the South Korean military soon, his agency JYP Entertainment announced.\n\nHe is the first member of Stray Kids to enlist in the military.\n\nRead more:\nhttps://www.gmanetwork.com/news/showbiz/showbizabroad/1008434/stray-kids-lee-know-to-enlist-in-south-korean-military-in-2027/story/ - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTQzX0Ewdkt4cGxYRWZVc2k4Y2RQWm0xbW1Ta0k1b3RyNnJ1UDh0elg1WlRLazhtNUxzX28xRmRnWHRteURUNXVtUE1BeXBBcGdnd2pfVDRWUGFyOW05TWZBcnNTYjB5cVJDVmo0NnUtRTZ4WERzNG1QTGM1VG1HZHBWRDBUTmtnOW5SZW10LTIycjFVZ1IyemluOF9hZ0hlQU52WUVaVVhmT0ZkWlFpZmQ0MUxxai1Fa3N6Z24yNVdyRFRsbXJTdzMtLXJNWXZfalE?oc=5",
+      "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "24af14953621e08a15bf",
       "title": "K-Pop Legends BIGBANG To Launch World Tour For 20th Anniversary - Forbes",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWxzcnFWc0labXhHb3M5cm8tSmdNczhvUkJrWkVBcExfWXVCU1p6U0t1YnZBaVJkNG1WSlRJeHZ6MDBhU0tqZWhhZ2s5YXFLZmxsNEVESVotY0REWHhycHFFWHkxTU5mUDZxb0FKQjlESWxESlpjX0xobHA5MGR5OUxDWGF4c3hlZm9lWlo5dXJDemxsV0RtdTFZSDlXZFVQS0s2YmtISTJyVDVLRlU0Vlg3bzd6MHVJWWZVb3d3?oc=5",
@@ -7628,12 +7684,40 @@
       "gross_boxoffice": null
     },
     {
+      "id": "d51395a8c51a4d473346",
+      "title": "Park Seo Joon on new K-drama, fitness journey, reunion with Pinoy fans - Philstar.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUl9hU3hmSENGTjZtdnVSU0lQQUpuNWpUVVB6WXo1X0kxdlB6aEM4ZExMNEtfWHYzYk5PM3VHQldBZ0NfX1otazZVQlNxUVhZTzR3a2VpZEg3emZrY0ZNVlpacnpxaXdJQldTa0lZNHBaa3Vpc3pNOTVXX3pKRFpOUktQTWxWTGk3NVI2NmQzLXY1amtGa1N4QkM0Q3NBeFlwUGtKRXFLMF9UTEtlY0RWUHVscUpzVGRYZXfSAcABQVVfeXFMTmFHODFtMHBSZ0FXalVwOUV1TjF1WmdQdGFYZDA4cklJMEhUMmFVR0tJNV9XZldIbDFDYUhoU0ZEVUdzM1lNZ0VYRnA3TWtWWExFbGw0dkR3bGc0VVQ5SmRnRW9LZHpzWWNSSnotVEZzS09sMkYxTmZpTGxPdkoxTGJyUjlmRFJsd1JYRGJfUnNXRmZHdm9UN3RST0N3ekxxaFZDTHdOa3RSLXAySm9UQjlSUFgxRHlub3lkOE1kTG9p?oc=5",
+      "published_at": "Sun, 20 Jul 2025 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Philstar.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "c6b064db41a2a0b408c1",
       "title": "Ji Chang Wook has returned to the Philippines for the third time! - Facebook",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnhGODBRWjlkTVM3MVlTMDU4eU1vUTZhMzJjNjg0TkFfclZwbVB6Q2dBTHQyOGtzQWdCeUFiVlJrcjgtZG5CLVV4Z2pwUjRYOE9OUkwwRGlHTE9Sdlk2dlowRm9xcWI3dTJkRGlHSWdjbGtmU0VaOHJIam92Y28zYmktMVd0YlNtdGhVSF9Od0lmUXJtYzg3M1BZRFp5QkFtWTNlMmxZa2NtckxyaHp5ZTVrVXkxN3RhLVNWYlJ3?oc=5",
       "published_at": "Sun, 19 Oct 2025 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "0fdfdd504df9e341043f",
+      "title": "P1Harmony - Atlas Arena",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFT3R6Q0ZfczAwRHpiQ3VsLUIyVVQ4RmxjaXlBai1naWktcU0xRzFOTS1LZk9Pbk9UdE1yOTEtTG4yR2J6cmxsbnlWTC15ZmJZZFhNV3ZNN3N6dw?oc=5",
+      "published_at": "Sun, 19 Jan 2025 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Atlas Arena",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7998,6 +8082,20 @@
       "published_at": "Sun, 13 Sep 2026 07:00:00 GMT",
       "category": "promoter",
       "source_name": "Tempo.co English",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "ee22e0c84ba57e9388f3",
+      "title": "CUTIE STREET covers FRUITS ZIPPER song at Ariake Arena - www.famtimes.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFUmhIbTRtSFlpM1prSWNZOVhWRkxoOUVPaVBvbFlmODMzVnIzNkF4VEZSUTZ1UXI1SmdiUE5KRHpMVFhuQ1pCNnlKZmFxcEkxbVhRclZaU094MEJvNEQ4UmRRVEcyX3RJN2ItODYyblZ2Zw?oc=5",
+      "published_at": "Sun, 13 Dec 2026 22:09:00 GMT",
+      "category": "artist-watch",
+      "source_name": "www.famtimes.co.kr",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -8678,6 +8776,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "92cf2c79aaadbd74f52b",
+      "title": "Korean stars coming to PH in May, June 2026 - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQXVKelpFb1FKdS1XUnBfVzN6VjVUVEZxLUZWVWdYYVNVeGxMNU4zdEVBVnJrcDQ5M1hvYjFZYTdFZVMwY2FjYVhHSF9UcUF4UXpDeVB4Ylg4MzRNbXhjaHlaYUhsZ2hCUVFWLS0tQzVFVEJQTVZQNzN5blRNSl94Nm5Cb1NNbTgxekFSWnFwTFFMQ25yWTBzWXhPSUd2Mkc0d3lOcXFleV80SnhXMk5Z?oc=5",
+      "published_at": "Sat, 27 Jun 2026 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "ABS-CBN",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "6dfbaac86a6bfe987de9",
       "title": "Taeyang's kindness is something else... A touching message of support for a fan who works as a painter: \"Adding color to a colorless world\" - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVlhcDV2b25UUE9rU3hqTy0yYXJqNEREcTh4YXJ0Y2NiRDRodEhRY0RKcWJKZnF1dG9nelE2YVpIbWE3am5TMjBzRmVtUzYtclptTXBVUzY0YVMwb1AzMnh6TGJIVmRmb3hTUXVYNGdadGtIdTBqeWdnNlF5ZFVlTF8zSQ?oc=5",
@@ -8768,6 +8880,20 @@
       "published_at": "Sat, 24 Oct 2026 07:00:00 GMT",
       "category": "fan-meeting",
       "source_name": "Tempo.co English",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "a6b4eb0b255f29ad1b5c",
+      "title": "Park Seo Joon To Embark On First Solo Fan Meeting This December - hellokpop",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR21DbHdwZXNtMUlaQ3FmSF8tR21TMTQySExMTUxBTFpmLVNHcGdNOEhQbkJGMFlmU2s4cjNZR0Q5eC1SNzlQbUtJakZjWUxkSUk2Z1gyemQzRDUtOFRNXy15VEJEQ1owUk45VzhkSVhvbTFMZk9Kd1g0eldvX3RaU05QdThUWVh2Q3pWa3NkQTVCbjFlYmlJUHZ3Zw?oc=5",
+      "published_at": "Sat, 24 Oct 2015 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "hellokpop",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -10750,6 +10876,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "31db3370c5feb27d52c5",
+      "title": "Byeon Woo-seok returns with more intimate Singapore fan-meet, goes to stalls to meet fans , Entertainment News - AsiaOne",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXBaY2JFTHduUmU0OVFEWUR2VDJmWXRoRnNDeHZBTzNtY25seFhZQWlWLW5KTExfUUJmaXg3UkVLMEdCcmtYbjZqS2RVR2k4SU9mNkkyT1JLTlRBYktFV2RsTXFmazcwcmJVd2FmU3lEQy1CN1BnNzZzR2JxTkc0RVR2d1NTV3hRZE5Hb0RSRTg0MGtjeWdzY3ZINVZQSlBnRkZyME9ZN2dfaVlGaFVSY21USQ?oc=5",
+      "published_at": "Mon, 21 Sep 2026 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "AsiaOne",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "94762c998de007870771",
       "title": "LE SSERAFIM wows fans at sold-out Taipei concert with star-studded audience - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmtIY3FhVGlRR3M3TElzMnBGeG1PUC1WdWp6d0tQZlQ5VXhDc3NrSkFGS21jMzR6dXJZUEtBQVJlOXZaSmEwNkJPQ29GbDUyR3RmTHMxZlYtOWp0S3ZFTXpLTGhJeVVmdkVtRVFuT1RDY21RVDdsNnhWZ3VCWnJHTHdjeGp6b0dn0gGcAUFVX3lxTE5mTi15M3VtcTR0amp0a1RxZ0FoN1p3aTJlZ1BFQlVFTXFxYklrTEp5OFBZN2ZPbGdISFRpMzdUeWlpZUlaRnM3aFpSNmNKbkZrMmlTVVNLaDA1LVVWYXlTVXBNTkk1UGtTdWltcHh0YTJXRmFLRVZTbXlHNzBNTUU0SEwyLXdLN3h1SFhpRkV5T095Vnd5TTh5UVZ1Zw?oc=5",
@@ -11296,12 +11436,40 @@
       "gross_boxoffice": null
     },
     {
+      "id": "eb6bcb5cc80affa028f0",
+      "title": "BTS adds nine Japan dates to ‘Arirang’ world tour in 2027 - Inquirer.net",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmlVWllyekRtZ0dPdDl5bWdpb3I3WEh1NTB1T1dyalVqQ3hScUFGYmdIMERoTTRTYWVNZmg3RzJFYktsTXJiMlRQUjIxa0VueHJXM3Q3VWtuZjNiSTlIY3ZXTDBscXc5c05VckdfYklYWjRSTTN4eFNuNWlXc216MlZDZ05uSkhqWkJVZGhYU3JWdW02b2pPbndMWjBLd9IBowFBVV95cUxQdEJJdF9sRzFoeV9RYTJNMHpiTDRRZUphTmtDX3hBWlBUWHFJd3B1Y09rcnZEemtqZk0weFBlb1hNT0RCdU1xSGIyTjdNbUFmc2tuLTlGNGNnVzdNWENENzZqRGN6SVBDa1dtLVpJMjVQWm03WE1TczVuQ2puYTFJV2xHaGx4U0NKelo0dU1lYm01R1BlUTh6dUhwRHd6UjhZSU5V?oc=5",
+      "published_at": "Mon, 14 Dec 2026 05:07:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Inquirer.net",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "ca0e3067f75e64464a4f",
       "title": "TOMORROW X TOGETHER to bring first-ever concert to Malaysia in February 2026 - Lifestyle Asia Hong Kong",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdUtCYTNEa1I0UWZTUEswdzdfcGNkYWs5NEROYlh5cFFGaGVhRjMyUXQ0OTcxRXM2T2VfcE1keWs1MjRRWGN5dmxuNGlKWG9mckVQUUFqVF84TUEwUDZ3d1FsV252bHF0cmFMWUpaTFNrUkh5VHg4cFFQekY5MWxrRlViMjhGN211VjhWMkx0V2QwV2FndFdqd3paVGN6RHhpQkRUSGRCLTdVOFBrTV90eWRGd3VDTmgyUnNUX0hoZVl5eUJl?oc=5",
       "published_at": "Mon, 13 Oct 2025 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Lifestyle Asia Hong Kong",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "5105cf810b3da0a0561b",
+      "title": "SEE YOU IN MANILA, SUNJAEYAAAA! 🥹💛\n\nSouth Korean actor-model Byeon Woo-seok of the popular K-drama \"Lovely Runner\" is coming to Manila for his fanmeeting at the New Frontier Theater on June 22, 2024. \n\nTickets will be available starting June 2, 2024, at 12 PM, PULP Live World announced on Tuesday. Further details, such as ticket prices and seat plan, have yet to be revealed. (Facebook/PULP Live World) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQzhmNGNsWFVuZDhXcE9IWlhreUNsVDgyX0ZjX2VqQWRja2FuVXlVc01JX0lYTFlGOWRlMURpelJSSGVJU1ZaQ3JJR3J5QmZPLTlSR3M0QndEMC03VUdmQ0tRazliY3VvUUJBS3p6TkJlcFplc21PYUlWLThLRUMzcHQyZElRcnRMVUtFZ3B6ZEJRUkJ2aV9hdVV4d0Jta2piQ0RGWjZ5OE5wM2FidjNlRC1OQXFNVW5ReEtLT1pOR2owS0F2QmsyeUw5SDJ2cEF1bDlrZ1k2Y2ZJcEk?oc=5",
+      "published_at": "Mon, 13 May 2024 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12498,236 +12666,106 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "61a13075a2317fec4dbd",
-      "title": "Hearts2Hearts to release second EP 'Lemon Tang' on June 22 - Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFVZdHJlb25kT200VF9XVjh2dUtSMF81OTVvVEE0QlVpOFpJOEE4MUI3a2F0NGpDZUVkODhyYzRfUGlzYWpPdnptaG8tM2U5Q2tDNlAtdUZ6V01icXJqbnJKT3FPaFdFX3Y1LXRWZ0ljOXRaVzh1di1xcmFCenJvODhqVnJkaUlBejFvTEUyNWZTV3N4T19Dd0QwT0JHcnFYaVNHYldaYzZlM0NuTkZreXpjSWc?oc=5",
-      "published_at": "Mon, 01 Jun 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Korea JoongAng Daily",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "f943c13e956c47da91a0",
-      "title": "Lee Dong Wook Announces Stops For 2025-2026 Fan Meeting Tour \"MY SWEET HOME\" - Soompi",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45bUxodm1wNGxCSDlReDBzRHZZdWxxQlZzSkFrRkpONWRSdkdXNG5kYnFpN1lUS0hXUGM1VXJRRHVRNlcxbFNGUld5TFB0cnlQNE5ISXpGSzdPQQ?oc=5",
-      "published_at": "Mon, 01 Dec 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Soompi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "baf8fb0832ed1027a85b",
-      "title": "Lee Dong Wook Announces Stops For 2025-2026 Fan Meeting Tour \"MY SWEET HOME\" - Soompi",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOODZPT3hBZ0c3dHk0Qm1VNnpQcHNmTS1zUUhEOGs5QmhZWXJpM05DX19fSVNmWFpFWDBLaFNVRGxiODQ1MG9nODNfbjEyV3R2YWc3eGpmSUsyU1JtS1VhTHk3Umh1cHNYY2xzZjV2aVJjendwLUc2LVRTNThPcEl1ZkdTbExybV9GX0ZUWmVjZEJJM3hvTk5idE41Y3VaQ1JyVl80RUFuTExoRVpqNUlHZnVKYU9QTzg?oc=5",
-      "published_at": "Mon, 01 Dec 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Soompi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "c0cff73859f7d25f3f86",
-      "title": "NCT WISH Opens First Solo Concert Today - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2dJUVpCOTliNUFZRldwVFVXdDZ4bjRnUnJJUmFxYWZmWjdXa2lXdUtSeF9WNDlLSUtNUlJUVVRWWGdCc0pUU25MWWlnbEpLZmtSc0wwNjhfRVhMRGdfenkxdlkzbWdlajVXVmgzTTByWDZUMzFkV2lBSHlPNmlhOXNvUzRWNXZKTzZYMlVR?oc=5",
-      "published_at": "Fri, 31 Oct 2025 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "조선일보",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "7c64de0f4c2939cb3a9d",
-      "title": "BOYNEXTDOOR Kicks Off Three-Day Busan Concert Tour - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQk9fSUVKRGpDclZHQlAtYzJSZjJWdG9sc0FCUms1U3FTT0d5OWlUVzB2Vm96T2xQZkdTdUxSMFl1Zm1mS3ltZl9qLUptVDhnUVNJQmJVSTgwQzFUZm5xeGdfb3dmT3F1WFZLVURQTzl5M3AzdVpyaFVIdFhUODh4MXJMZWI0Zml6R3RZN3RB?oc=5",
-      "published_at": "Fri, 31 Jul 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "조선일보",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "657d13df7b8dbe20ab55",
-      "title": "QWER Singapore 2027: 4 Members, Tickets & Dates [2026] - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSURETG9TRVBLbHB4bnRQM1N6SzJoVDA3QVBoZUR2NGl0LWN6VFB2Q3dLMEJEMFROckk4WWxPY1piTEpSalZJWFBVdHA3VVpGSHl2UzdzYjlWXzRXUVNkZXhNSE9DQnBwZUJ2MW1vX0NWVHo1T1hWbDNmaGNtMzZKS0VIMVFUTTBiSWc?oc=5",
-      "published_at": "Fri, 30 Oct 2026 07:01:17 GMT",
-      "category": "promoter",
-      "source_name": "shattered.io",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "a0a766c131ff0e7034e7",
-      "title": "South Korean actor Hwang In Youp arrived in Manila Friday night, Oct. 30, for his “To You” Fan Meet produced by L-Squared Productions The Fan meet will be held at the New Frontier Theater in Quezon City on Saturday, Oct. 31. | via Anna Cerezo, ABS-CBN - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS1NjbWc1eV9udnMzWmNaZ2dhSDFZTVJBVE9BY1BZZ0JTMjlDRkJudmZpOUJWSE1Mc1NEWS15LTI1YkhTOFVNNllZbXBKN1N2dkt2N0NfUGVnZ1dzQm5YZ3J0QkpTZU1wV1duN0hmeURuV01sUVc4YTRSQkxSWWRjdUhwYkJvY2pHS1RSLVZVUC1PcVh6M1hSRlRtOFJiNG9RY01reDBmU1hnT2ladkxiWWxHaVIyUkV4WmRhMjhTUGRvSmxxUEQteWpGaEYydUg3cHY0VExKWQ?oc=5",
-      "published_at": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "9357ec1ae62d708c5277",
-      "title": "South Korean actor Hwang In Youp arrived in Manila Friday night, Oct. 30, for his “To You” Fan Meet produced by L-Squared Productions\n\nThe Fan meet will be held at the New Frontier Theater in Quezon City on Saturday, Oct. 31. | via Anna Cerezo, ABS-CBN News \n\n📹: contributed vid - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS1NjbWc1eV9udnMzWmNaZ2dhSDFZTVJBVE9BY1BZZ0JTMjlDRkJudmZpOUJWSE1Mc1NEWS15LTI1YkhTOFVNNllZbXBKN1N2dkt2N0NfUGVnZ1dzQm5YZ3J0QkpTZU1wV1duN0hmeURuV01sUVc4YTRSQkxSWWRjdUhwYkJvY2pHS1RSLVZVUC1PcVh6M1hSRlRtOFJiNG9RY01reDBmU1hnT2ladkxiWWxHaVIyUkV4WmRhMjhTUGRvSmxxUEQteWpGaEYydUg3cHY0VExKWQ?oc=5",
-      "published_at": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "6e9c1d2f4345925cea79",
-      "title": "Actor Park Seo-joon successfully completed a fan meeting with a total of 20,000 seats in Korea and J.. - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RS0h2U0x1djZrZzRGSmM3ZnNWX3JUeTBEaDF1b0gtNGc1TzRKa0IySmFGaHhfc1gxNU9TOTdfQ0pOOWpOM19uZXdiUHppUlNwSkt0Wjdn?oc=5",
-      "published_at": "Fri, 30 Aug 2024 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "매일경제",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "cb8e87ea5a666aefebae",
-      "title": "Tomorrow x Together Talk Surprising Fans and 'Milestone' Lollapalooza Debut: 'We Really Can't Wait' - People.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsTlU0ZmFxMFRPWWVRWU5EeVoxZlpFcUpubGNTVWpCLVYwcjhHX3c1S3Npd1EwM3FqTDgxY0RpZTUzZHFaRTJ4eHUyUW14LVhzd3lZdjAtUWRCZ080TlNpNGNTUkQ0aFEyMmgzMGoza0hIVE5YbmZwU3JR?oc=5",
-      "published_at": "Fri, 29 Jul 2022 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "People.com",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "9b6c689bcaab0b0daf06",
-      "title": "K-pop, K-drama stars coming to PH in December 2025 - ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUZyc1hjWlZ4Q3JzbWctYUl5MXpBbEMyNXJHY0l3TUJ2SXduY3JHTl9jdnNNNWNGUTRwVlo5VGY5bmNaanlEUVJCTTJrS3VHOTF5S056QzhQNHk4RWlTZnJWQTVCVnY2V3FWUElpSXN4dFBuUkdJaFl4cVJSc0pIUnIxOFFBRU9GNzJKVVVXelczemFrMWxPTXFPaDRXU1RFX1Y2OENXUkowNVRMOUp6c0VESEpyS1BEd1E?oc=5",
-      "published_at": "Fri, 28 Nov 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "ABS-CBN",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "a525ef757462d775b698",
-      "title": "'Goblin' actor Lee Dong Wook opens up about his private life - Her World Singapore",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEFiOW5uQ2lvRXFxSzFwZm1UNDNUcWRSanR2Vm5oNHRZdk9LeUFWNWdwNVg0YW5mdlpyME5XeWlZcnZoSXl2VG5wekN2V3lZa0dUd2VnYXZkRE4zUTNybjFIX0ZVQ2Zsdmc5VDhpUUZRaFdBdTJiRjJZUXhEcUo3NTRteXl2NXp3SVRLUUpQOXJwOGhmVTUxanBjWUtqOWRB?oc=5",
-      "published_at": "Fri, 28 Jun 2024 04:17:28 GMT",
-      "category": "artist-watch",
-      "source_name": "Her World Singapore",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1324.73,
-      "date": "2026-12-13",
+      "rate": 1324.76,
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     },
     "JPY": {
       "rate": 8.2106,
       "date": "2026-12-13",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-13T23:45:14.862588+00:00",
+      "stale": true
     },
     "TWD": {
-      "rate": 40.056,
-      "date": "2026-12-13",
+      "rate": 40.057,
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     },
     "THB": {
-      "rate": 39.028,
-      "date": "2026-12-13",
+      "rate": 38.937,
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     },
     "HKD": {
       "rate": 169.03,
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     },
     "EUR": {
-      "rate": 1432.61,
-      "date": "2026-12-13",
+      "rate": 1428.34,
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     },
     "PHP": {
-      "rate": 20.675,
-      "date": "2026-12-13",
+      "rate": 20.666,
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     },
     "SGD": {
-      "rate": 1022.59,
-      "date": "2026-12-13",
+      "rate": 1021.2,
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     },
     "CNY": {
-      "rate": 198.56,
-      "date": "2026-12-13",
+      "rate": 198.37,
+      "date": "2026-12-15",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-13T23:45:14.862588+00:00"
+      "retrieved_at": "2026-12-15T05:01:08.907843+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
+    "rss_feeds_succeeded": 13,
     "rss_feeds_total": 21,
-    "fx_pairs_succeeded": 9
+    "fx_pairs_succeeded": 8
   },
-  "errors": []
+  "errors": [
+    {
+      "feed": "world-tour",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "tickets",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "promoter",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "fx-JPY",
+      "error": "The read operation timed out"
+    }
+  ]
 }
