@@ -1,7 +1,519 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T05:02:21.213372+00:00",
+  "updated_at": "2026-12-16T03:43:09.440131+00:00",
   "changes": [
+    {
+      "artist": "JISOO",
+      "topic": "MUSIC_ACTIVITY_SIGNAL",
+      "title": "지수 'CLICK' 선공개 싱글 발표, 정규 1집 앞두고 차가운 무드 전환 - PAP Magazine",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNjFUM1lRRHE2SlUzeTFvWXZDZ21tb3Z5ci1YZkNFNmM5dEIzc2dwVGk5VkNqQ2NMeGhXZGswWFViaGszUDlXX0ZxUzkzVDJObTJzcEpOQ2JLRkFDRDVTYmFfOWZKVnpPLTZMZDJuX2xWYl9qSllXZWxaSENLbFZFck8wTXZFZw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이제훈, 방콕 팬미팅 행복한 추억 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMmtvZFZPZklKb1BXS0tsZGNqNWdjbl9UTlZhTU1jVVk5ZHVaa1Ffdzl4M2hqODZxMU54M3lnOXRHSXpRZ1FScURIaXpzcGNoMzVnMTlrTmU1VEpMWG9USElENzZVcGQzTTRzVVB2WU90dw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이제훈, 충칭 팬미팅 후니스트 향한 진심 감사 인사 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85QUhQaGhYRlItaVJlbFhlTTBzdFZmSWtHaUJBdDdLVTkyNkJNelNUWURZXzhzQ3RLRGtYRTBkUmQzMnlLTTZXUEFJTE9qSGNuS0VmZ0VpZnN6U2g3QWY1bEVlM2JwNkNlVlB2enJFNU5ydw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이제훈",
+      "topic": "ACTOR_ACTIVITY_SIGNAL",
+      "title": "이제훈, 영화 ‘흉몽’으로 첫 호러물 도전?…“제안 받고 검토 중” (공식) - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zYk92dUZ0QXluVnp3UmFlbTduMEtqNUVGMWlrcDIwWkI3R3BZQWlUSng3MWFxLXNRLWo0bngzVWNKd0YwTmdlZllkREplZjM5LTJrQ1NkWmp3UjY3NWNVT1VXcVdBRm1GZGEyMzVORWlHZw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "소지섭",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "유승호-박신혜, 래퍼 소지섭 뮤비 출연 - 조이뉴스24",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82MTd3MTNfQTBhSS1pM0Y5ZUQyYzRTd2hDdGJLbDd4TEN4SE9hNkl5ZVgwdm1WZ3pjSl85ZE1GZm9BMjVZM3N6TndKTTZwWDFr?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "소지섭",
+      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
+      "title": "삼양식품, 배우 소지섭 출연 '스핀들' 광고 공개… 브랜드 캠페인 본격화 - 핀테크경제신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84UTZveE51X2R6SlVpd29JM3NYaUpXM1I4SmZyNmFVUmtFdnhHcUFGMnMwS0tFMnlsQWFMaERnVjZDZXpvWTl6dXp4Q05jak5ncl92V2g5blVIN2pNbkVOZ1czMzM1QUNa?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "소지섭",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "배우 소지섭, 드라마 ‘김부장’ 흥행 후 팬들 만남…아시아 팬미팅 투어 개최 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Jdk1ONXoxRlRuQnRBaWNOQ2FSYzlyOTNLZDc2WDJjVU1JTDA4ckh4THpxWEZhM2lOTjgyWWVpcE9aeDFRS3lRTndGcEFLRHJhQWdmckpLX1JxdWF3RTVXeGNxWGk4R252YjhBMGl2WFZsQQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "소지섭",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "소지섭, “올 때마다 따뜻한 기운 받아”…도쿄 팬미팅서 20년 인연 재확인 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hWDNtU09sczZCYUx1cmsyTEo0TjRGaWJqRk1DQUMzTFlsYWN2anFOdXpxSzlaLXQySUdhUzA4NENHMmtId0d0QTcxU3ZSLWRqUnlWbzhfU2ZqR1lydk94WUlaRTJ3cTZZb182OFVPZVFEQQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이준혁",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[공식] 이준혁♥공승연→황민현♥김혜윤 ‘태연한 거짓말X이섭의 연애’ 출연확정 - 스포츠동아",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MX2RGdjZwSF80VmVzcmlpZWtmWXV0bjdtSlY4VG9XN291UGRiNm9wYXRnN0k4SHp2czd5RzJzb1hRVURqcmRZbzAxZzlhSjF1VHcyamxzSmRoLWNsbEJsZWxROF95X1dlMjRXNXRn?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이준혁",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "이준혁·공승연 X 황민현·김혜윤, tvN '태연한 거짓말 X 이섭의 연애' 캐스팅 확정 - 케이트렌디뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zQXJab0M0X3ZDb1E2cDhfZkc1RzRlZndlc1k4azhCOUJCbDVUSUw0UHNVWE4xdjJjM0NfUFZOWjZWS2IwLUYwUHVxWkk3eHA5dDNsVzFUdFNTOFlVQ2JKY2IyRnRMa0VYWWQxaWs4ODk?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이준혁",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "이준혁, ‘오싹한 연애’ 출연…박은빈 오른팔 된다 - JTBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNWU0RDcxV2pSUTQzWHpkU2pPRU95NHpOQkVaeGIzbXRIanF5LVk1STZBYUZxUU1CR3dVTkJDVVVQbTd5azRndUxmTk9qZUxObnhuMw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이준혁",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "황후 엄지원부터 국왕 이준혁·왕비 강한나까지… '재혼황후', 주연급 특별출연 위엄 - SBS 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zbzc3MkdZRU54T3VySmpHMmNLQ0dERGJrdmhrcVpUeGFEc0QxVVlFT1otRUNIeEhVLXA3S29YaG1IUXlKSVQ3RUFENWI2aDRwY01oUWlzaGJ5ZTJGMXctMHlUdkRnVEVkYnc?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이준혁",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "'재혼 황후' 주지훈 母 엄지원·이종석 형 이준혁..초호화 특별출연 - 스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UYm1SUzlPeTRhNHpFb1BKODdGNEtadW9OV3ZFbzU0dzFWLVdJWXYwbWhTakxVR0pmSzk0dldPaE1GdmtjOFFOM2hZTmt0Z1VRV2hDcEFLdWVBRFBYYVBrT1B0cUNLZU8yYnVETHhlbUdyblhT?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "IVE",
+      "topic": "ALBUM_COMEBACK_SIGNAL",
+      "title": "[단독] 아이브, 2월말 컴백…'IVE SECRET' 이후 6개월만 - iMBC 연예",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqQ3VfaWRKVm5vSDVnYThIU3gtc1lPOEZjcjk0TkIyTWlvRHBhVWpsa0JJNGRYRm9OdF9oelpSdkhWODJRVUtaNUREMEJJN2dIVUhKZGJfNUZZVUxHWUFhYQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "IVE",
+      "topic": "ALBUM_COMEBACK_SIGNAL",
+      "title": "'뮤직뱅크' 정한X조슈아·A2O 핫 데뷔… IVE·엔믹스·최강창민 컴백 라인업 - 국제뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkQmp6amhMS3ZCdnMwSklIYVU0QkxyYkFqS2dtUGRLVTRkNExaaHo5TVZrWTZ3WV9JeVF3ZDloUzRENWZNZGRFNmYxX1lmbU9HVjNKQmxEVFo2UmFwbDNQV0xvSTFoSDRiWjNTcGZ3?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "IVE",
+      "topic": "CONCERT_TOUR",
+      "title": "\"IVE Opens Australia-New Zealand Leg of World Tour With Sydney Arena Show\" - 뉴스컬처",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbjhXWUhxNVR1OEZZU2tlYjNLVENwWC14YncwSjhCZ25memxqMWRRNXNvQTctejJWVkpzcTUxelk1a2dsN09NSHNiRkZoVlpQLVhrMndDclRpRWtEaVJIbWdsUlN5QQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "IVE",
+      "topic": "ALBUM_COMEBACK_SIGNAL",
+      "title": "아이브 “신곡 ‘룩스 캔 킬’ 선공개..밝고 당찬 에너지 지켜봐주길”［일문일답］ - 브레이크뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIbWp0UTdWNFFndlhUU0hzOFdmMlFVNmQ4cUpWZnkyd1owOERNNlRsUHRzaTNsQUppSG1oQ2JORVlMY0U3X0o5dg?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "IVE",
+      "topic": "CONCERT_TOUR",
+      "title": "아이브, 월드 투어 끝내자마자 쉴 틈 없이 컴백..'룩스 캔 킬' 깜짝 스포 - 스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzbUZ3d0dhSkZsMXl0TGc1Si1FYUFYUEIteGZ3dGdwTk95dkthR0x6VFphMXpxUWNZZUtDTEkwcDFyUV9RTDUwSTlhUkY1dTVUOVNaTFRUbTNOc3JBdnNTX29MY1lRUzRFRjVfTnhKM2J6MFR4?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "현빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "현빈, 23년 만에 예능 출연 이유-손 떤 배경? - 미디어파인",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44RUNuUlIwRElkODVzc0Rqc2lxb1h1bk1veWV6N1pOZFliWmttam9MYVNjSm5vY0hmdmVTdmp2UjdNYWE1ZXBibU9iaV9pc002MjFvbjJ0R0Rxd1h0Z2otMEMtNURIMDBSak1PMUJ3?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "안보현",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "‘신의 구슬’ 안보현, 이성민 출연에 마음 움직였다…첫 사극 주연 결심 뒷이야기 - 위키트리",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GVk1venF4ZVBaNEs2VjFfNFlFQzVTRmpxR2tPbEdCQUlJUXZ3dmFWWTBkVXdSOFM4OENfN19ibUtyVDBNM04xQk5yZHNfSXljUDRWYU1B?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "안보현",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "김지훈, '재벌X형사2' 최종화에 특별출연... 안보현·정은채 공조 수사극에 신스틸러 등판 - 씨네플레이",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWVE84NFozZ3JvYzI1a1VQcVNpWW5VS2RSLV9scVp4dHYwVTZjdW1ZYUFXUndQREgydjM0UlVxZVF0cFhYLXVWRV83czFiUHoyajJKS01aeVV5YUE?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "안보현",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[공식] 곽시양, 안보현 다음은 서강준…'너 말고 다른 연애' 출연 - 네이트",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RTTF0MlNjVEN5RUVjUm5hLWVhMTVUWmpBd2pEZENBeHhkc1h5SW44M2NZLVFrTGN1VXNhcjJTd0phT0lfSTEyZ1VGS1gwQWxLUkhV?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "우도환",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "신재하, 우도환·채수빈 만난다..'꽃은 미끼야' 출연 확정 - 스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNjlWLWFadml5Qm1XNHhPLXB0LUJTVFB4YnFrQ1hRaTFrMVRUNWdMcWRycmxfZVJXTDVFazVFYlRScTNwdHM4d084aVpGdHp0YWU4TDFYekgxU3dLUkNhSXY4dDFNY0FBTFdYdU5MZ285X1h1ajlLaGNoUDdzQV9INFFn?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "공명",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "공명 \"'틈만나면' 활약 없었다…두 번째 출연 마음 편해\" - 뉴스1",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TZkNmbjIxS2JPTTdjTzhYV0tDNU8xNllqVlJXTWhyU0R1cjJXNzJEOXRvbkJJdjF3WHh0eldtMnlHS1pPS2VZM0twemhZV1JUTWZoM2pkd1VKNDNkUjRqWA?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "공명",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "한효주, ‘틈만나면,’ 첫 출연…공명과 북촌 미션 - 재경일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lemw0M1AxYVpGSnJHMWRVX19QMk91dmUxS0JaT193cTZua2VtejFzTWhtcGloWWpfYmI5QWQ2czgyT0s3T0NPTGtxOA?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "박성훈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "美쳤다고 난리난, 박성훈의 여장변신 “‘눈물의 여왕’+오겜2 동시 촬영” - 조선일보",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGVnT2FLNXVDWEZ5SzZhdlh1Uzh6cDl5ZTlBSzd0TmZjbWNQX2lhekluY2FLQVBBN2gwcGw0VjdWbnY4NmVDZE1oR2tIX3FZdEVrRUY2M29RMGdvWjhMSTZYQjVkWTlPOFN3RGZaUjJCa3dTNTBnSnhiX1lwYmNVbzN4TExFMzRJakgzQU5hdw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "채종협",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "채종협, 5월 서울 팬미팅 전석 매진 - bntnews.co.kr",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXTnFzOHJuenNuS0JaTGRVRXZrbkhOcThmalZPWjEtdEgyUHBzMm43SDJFaC1TZ282TEY5QldwRFhoQzhrMGdPSmd5VjFNQmM1Q0dCaE95el9TTWQyVTVBdi1xcDg?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "차우민",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "차우민, 세 번째 공식 팬미팅 개최… \"활자의 의미가 닿지 못하는 그곳에서 피어있기를\" - mhnse.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Q0dDUnVUR1M2Y3FTRDBTVFFQR01pX18wOG9ISU5KRzdrZDNTYS1lcURVT284M0NJbHA1b2hjdlVBSFRKTFUyRF9ncXFrdU5FN19UTVhlZTZWS2VKNUtKbk9RYw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "조인성",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "황정민, '호프' 대본 보기 전 출연 결심…\"나홍진 신뢰, 조인성은 낚였다\" ('십오야') - 텐아시아",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xVE9lRFd4Tkd5eTdvTmhOcDdVMzl1MWQ1djlvSTVfN2VSZlFpNk53YjJQLWtqSHZEbnRPV1AzcGxMeGpKX0lMNElfQnhVZkQ2T1ItTWVPWTNzM2c?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "위하준",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "임지연·위하준, tvN 새 드라마 ‘얼라이크’ 출연 확정, 내년 첫 방송 - https://www.frame-less.co.kr/",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VTjBUS1B5UFZtYWd4YWdUSW9sbHRNSEM2ZnRkWjQyZFVKR0IwNWhjNGkzTEJrN3k0NmhQOVpNNmJSelN1bTUwRDdrZTVFYy1TOFlJOUpydUl0VmdRVXBKYTVpandIU3ZCVUZoNjl3?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "지창욱",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지·지창욱·덱스 출연 - 이데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1paWm1XQjFZcDU3Wm5uN29QRWRaalViRkNKcHRtTDRKbWNJYnNLVTM3dUxKN296R2IwdU1ORldUNkFvWWV4aVFhQk82WEdNeVg1NG9XdnJRaDdGMjFjWjhYUkRGVGhfbU5PbUxkTWVkZU5QdnV2SjhqQURqcXpxWg?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "지창욱",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "수지, '하렘의 남자들' 출연 확정⋯지창욱→이종원·덱스와 치명적 로맨스 - 조이뉴스24",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nTnc2U2swZnhkNjk2WVRnQnB0UF9ySGhqanlUXzdXeklPVGhWa0dQM18xU3ZBd2hYdjA4c3pNR2Zkb2dUckVvbEtQT1RfVlE?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "지창욱",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "수지·지창욱, 넷플릭스 '하렘의 남자들' 출연 - 대구신문",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lTWpjSDhEalc2al80c3YxdzFZSlJKNVZfWTZkZzhXVDdQRm14cHJvaHo3VTZXalVvWjh1NFVkdmpLVFBaQnVSYnlUVWhaNWd2T0ZMMDJiMktEWTN6ZkFOX2JBNTdQQ1FRbWI4?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "지창욱",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "넷플릭스 ‘하렘의 남자들’, 수지·지창욱·이종원·신승호·유정후·덱스·김단 출연 확정 - 스포츠동아",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HT1Q3VzRLS0h4NkJLb3UyRVloMmNDRks2cW5EQXVEcDRpeTEzMUl3WExKanY5MWFBT2l1eldyVXB3dUdaOTVSSHl4RnlFWjdydzkzQ0Q4WWJxS3FiSnREOVNqNHRWT0padXRva2t3?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "지창욱",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "'하렘의 남자들' 수지·지창욱→이종원·신승호 출연 확정...이응복 감독 연출 - 싱글리스트",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qRVkzeS1ja0Exa3RPSnRQbDlRanNBVjE3UFRiNkdlMGt6d2lDWHdkN2NsVFFJVzF3YURqcGtsRl9MMWdfVUFKaXgzQmlGTDlOVzkwcTdMcUVkY3lCd3dfZkpYRl9Ddw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "강하늘",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "윤병희, ‘당신의 맛’ 출연 확정…강하늘·고민시와 호흡 - 브릿지경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WjNwbGdJaUg3R25YOTI3a0x1QUctVGRCbmllSnkzTWpYMHpoQk5teDhxcGxnNXlEdERkS1ZzRDhqbFIxdzNNWXlnTjVBc0g4d2w4eHdkUkw1UQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "박신혜",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "유승호-박신혜, 래퍼 소지섭 뮤비 출연 - 조이뉴스24",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82MTd3MTNfQTBhSS1pM0Y5ZUQyYzRTd2hDdGJLbDd4TEN4SE9hNkl5ZVgwdm1WZ3pjSl85ZE1GZm9BMjVZM3N6TndKTTZwWDFr?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "박신혜",
+      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
+      "title": "‘둘째 임신’ 박신혜, 올해 출산 후 차기작 ‘지옥에서 온 판사2’ 출연 확정…“최초 공개” - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaU21udloxTHA1TUFsWVc0NnRnLTFoRzhrbHg3QnZlTUY4TWJMQzhwS1lFVlZYbUZpY0VLWFEwMW13czg5YUx1U0FzeVluYnZmSmRZZ25RYllRY2FhUXktUkhfVld3b05qS3l4Y1FhczFOQQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김혜윤",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[ET포토] 김혜윤, '살목지 대 성공후 고딩형사 출연' - 전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jM3kwQUROM0xnZ3plZFBRNXc0Vy1VRmlMUzM0M3VtcHFYRmR2ajVsc2xYTC1IWl9hX1N2RUZaRkdsNEpGMGpELUNQR0s3Zw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김혜윤",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "‘고딩형사’ 김혜윤 \"윤경호 캐스팅에 출연 결심, 심리적으로 의지\" - JTBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sLUJGYU9OczBQMjk0ekhUT0w0blNmNk43V3c4eW1Qb3JtZU5jc3QtNWNIN3ZuYTV6X3BwTEJ5RF9oeVlUZDBZbmhfNThLWG1oVUh1RA?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김혜윤",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[공식] 이준혁♥공승연→황민현♥김혜윤 ‘태연한 거짓말X이섭의 연애’ 출연확정 - 스포츠동아",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MX2RGdjZwSF80VmVzcmlpZWtmWXV0bjdtSlY4VG9XN291UGRiNm9wYXRnN0k4SHp2czd5RzJzb1hRVURqcmRZbzAxZzlhSjF1VHcyamxzSmRoLWNsbEJsZWxROF95X1dlMjRXNXRn?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김혜윤",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "'고딩형사' 김혜윤 \"윤경호 선배가 출연한다고 해서 대본도 안 보고 결정\" - SBS연예뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qUXBEVHNubGRxVEtKVjd5ZUZVYkdpNDE5ckczd2xHQ1RxR2ROdDAwdEZwNFFoWVRtaUE4TmJ4Qk9vd0dfYjlXTHQ3TG1BVXk5MXJyS2dyZHZIX0YzUUhWZllkRktlSjJWYXhNZC1B0gFsQVVfeXFMTUNYVkoxTkozbVdyS2FqNmF3aW05SWh3ZXFQOFdqMF9pbzMtcDhoS196SDFfdTdIUy1jTERXQ1JCaVlzbFB2bkFpVE5PYWxxekZxRGNWYzlNTFVzRXJTUWlJTGdaS05RVXJzcVpS?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "신예은",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "박보검·신예은, ‘밤 여행자’ 출연 불발?…제작 난항 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tMmJpVTBfSlJvaVhPT05RWkVSWG1pVEJMd2dEa21YTG14Y01zdHYwY3hBZkZOaVRkd0ZIQ0t0bXZTMF9FT2tiTWFIRktUNjRuLUlwYVJUZGpZbGlIdW9WZ1JCbmZJMlpqQ3lHbWNlR3BwUQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김윤식",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "'도련님' 박시우는 팬미팅을 위해 베트남에 돌아오지만, '검사' 김윤식은 어떻게 될까? - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVc4MWlrTXVrYjROZmJsbGhYRDBSUkpIaVVIMk13YjNUY0FTVjRNbFpacVh1SkluazNUN0diUnBwdUhXUUhFSm5FSE1hTWx4RngwcC1DekYyUmpLYVFzQVpZa3BCejFlXzU3WUl1LTFNNlRMWEVzel9xRkNzdnNkRkVuQnJhNVVKSngzNEtFSWxMMGVIMnlfRE5GMG1KR2I5dnVzYmg3UQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "박은빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "박은빈·김재원, MBC 새 금토 '궁에는 개꽃이 산다' 주연 확정 - 라온신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrTmFEZUo3Z3ZWWjdpN1VtU0VON0FkQzNTaEttWVRfQjJWOWY3ZjhzMVRYSE9KV3FRSTJqZTRGcVVIbzNBSU40amY5OFJaY0d2cm04OGRfT1JERy1yNFRuWQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "박은빈",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "이준혁, ‘오싹한 연애’ 출연…박은빈 오른팔 된다 - JTBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNWU0RDcxV2pSUTQzWHpkU2pPRU95NHpOQkVaeGIzbXRIanF5LVk1STZBYUZxUU1CR3dVTkJDVVVQbTd5azRndUxmTk9qZUxObnhuMw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김태리",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "김태리, 첫 단독 팬미팅 뜨거웠던 현장…정년이 깜짝 게스트 - MBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5meXBJUG9NR3BhZDJoTzBBYlJwMW1QUHl6R3FlRHNlWi1wRlFxY3FUNGExWVRmemFjM2tHeHp1c21BTUdaSmxzNktISzJ4MWRERXJ0blNaR3hlYjJBRkRSb18wNA?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "김태리",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "김태리·오정세·홍경, 김은희 작가 신작 ‘악귀’ 출연 확정 - JTBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xclVVV19tV0hLVXhMN0oxVDY3QV9ZNkFoS1VmTVE4amRjS2xEMUtkREVpUGllSVNYS2lDWURQRFVLM0JoY25mQU9xS29vQjMzZ1ZjNg?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "수지, '하렘의 남자들' 출연 확정⋯지창욱→이종원·덱스와 치명적 로맨스 - 조이뉴스24",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nTnc2U2swZnhkNjk2WVRnQnB0UF9ySGhqanlUXzdXeklPVGhWa0dQM18xU3ZBd2hYdjA4c3pNR2Zkb2dUckVvbEtQT1RfVlE?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지·지창욱·덱스 출연 - 이데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1paWm1XQjFZcDU3Wm5uN29QRWRaalViRkNKcHRtTDRKbWNJYnNLVTM3dUxKN296R2IwdU1ORldUNkFvWWV4aVFhQk82WEdNeVg1NG9XdnJRaDdGMjFjWjhYUkRGVGhfbU5PbUxkTWVkZU5QdnV2SjhqQURqcXpxWg?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "수지·지창욱, 넷플릭스 '하렘의 남자들' 출연 - 대구신문",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lTWpjSDhEalc2al80c3YxdzFZSlJKNVZfWTZkZzhXVDdQRm14cHJvaHo3VTZXalVvWjh1NFVkdmpLVFBaQnVSYnlUVWhaNWd2T0ZMMDJiMktEWTN6ZkFOX2JBNTdQQ1FRbWI4?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "넷플릭스 ‘하렘의 남자들’, 수지·지창욱·이종원·신승호·유정후·덱스·김단 출연 확정 - 스포츠동아",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HT1Q3VzRLS0h4NkJLb3UyRVloMmNDRks2cW5EQXVEcDRpeTEzMUl3WExKanY5MWFBT2l1eldyVXB3dUdaOTVSSHl4RnlFWjdydzkzQ0Q4WWJxS3FiSnREOVNqNHRWT0padXRva2t3?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "신승호, 수지의 '후궁' 된다…넷플릭스 '하렘의 남자들' 출연 확정 [공식] - OSEN",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wRzRXYmswZmJqVEp1elpWblNXdXlpcjByUm9JTk9MQk5EQjdmSV8yaHk5dVo3MTFSRmtQSXdlQk5lV3owNFJMU0h6QndpNVE3aC1v?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "수지·지창욱, 넷플릭스 '하렘의 남자들' 출연 - bnt뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NelFUUVlxU1I0bENCakpSZk1KcVNBaFh5b3FxdV9VZVJkSEtjSEVVN1Z5bk03NzE1d09Vc0FYR3BMRWR5NlpmOWo0TEJPZ0ZoSU9kejNhbGVoWV9pLUpnVmp6aXM?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "'하렘의 남자들' 수지·지창욱→이종원·신승호 출연 확정...이응복 감독 연출 - 싱글리스트",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qRVkzeS1ja0Exa3RPSnRQbDlRanNBVjE3UFRiNkdlMGt6d2lDWHdkN2NsVFFJVzF3YURqcGtsRl9MMWdfVUFKaXgzQmlGTDlOVzkwcTdMcUVkY3lCd3dfZkpYRl9Ddw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "트랑안은 한국 미녀 수지 주연의 영화 예고편에 출연합니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRnpZUXIwTUx6eWpyajM4VF92Q2FTT0o5T2NFQWZXYk5nZ09iVWRIQ3lQeHNEU0tuc3ZVMnhWc3JBZGZySlNnRmI2VmY0Y0EyU3lpa0hkTjhMaG9WMDlVRVUyemVGaXJ3SkNsNFM1NXc2dWswNURZUm9mZ1RWUG5iaDNrNnFCU04teE1pS1p2MXRLUXc?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "수지는 \"유 퀴즈 온 더 블록\"이라는 프로그램에 처음으로 출연했습니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS3BXdjNoQ3I2VWRhTElWMzV1QWs4V19nRHRQNzg5WDBnY09UUzhaTGgyWC1fUktrbU02aDNpR0g4ZU9DVlVtY2M1emU5S0p2eWw2NE91M0hSVlhhWlFtVGE4VmUzR2phOTlLVWtmLVRsRkRWUXJGRkl5cDFlcUhobjZNNElNalhXSHc?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "수지",
+      "topic": "CASTING_PROJECT_SIGNAL",
+      "title": "[★해시태그] 수지, 얼마만 예능이야…11년만 토크쇼 '유퀴즈' 출연 미모 깜짝 - xportsnews.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02NkNqbUNpM3M4cmN5dE1uT3V5dk1tcTNFMkZuWlBwdmhwclBNS1Rsbnh5ZTR0MHBCNzNXNEloekV3am1zWVJqLVR1d1poUnExbVllbg?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경 “서울 반짝이들 기다렸다”…아시아 팬미팅 투어 서울서 피날레 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12MUxDQmp4c3VrbTI1VnVzbjlRQjV0SjUzYnROdFU3YmFfWlV6SXNXZ0I5WEZUaE9sNnQ3VmtqVEt3R2tCRUx5dTVHV2ctOUh2VklNbE15b21VMDJqNWJXUXExUVU4U3p3a3RtWlkta0JXdw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, 팬 성원에 서울 팬미팅 전격 추가…‘똑똑★반짝이들’로 아시아 투어 화려한 피날레 - 뉴스버즈",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xaGI3Ny1uQlR6X3psbkp2TGd3blczWGlZcWFoOEM1cWVmTEZrUWdxeTV5TzhDXzUtT084cEZaSkF2azR5Vng2TURQalFrSG9lejlCVWdwdTdzYUxLZXVIQllTbnpfTjhfeGdDLQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, 소녀시대·미쓰에이·있지까지 소화했다…\"특별하고 행복\" 서울서 팬미팅 피날레 - 텐아시아",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdnpuX1hBdmlzc21aTXhxM01PV2FSb2kwVHR2NkpPWXBGc1lKa2s1UTVrdVJjaTgwQ2p4ejE3VzNRRHFrU2I2SW5rX2d6QW0zRVAzeHNjZHAxWTQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, “따뜻하게 맞아주셔서 잊지 못할 추억”…첫 중국 팬미팅 투어 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JRnVwYTc5a19NcmpOUkx0MjE5dXBfa19vdVQ4RWZ0aWRqWDlqSXVIdDhlUlVtX2dnYjZVWHdjZ2J0MkF0MTFJRW8xZWwyUTV0SmdMVXJrcGZmV2VyVk5PUFJ0ZzZNeXNXMVpONVBxRHRqZw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, “다시 만나는 날까지”…도쿄 팬미팅서 팬 사랑 전했다 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iMUtaZTczS3NUYl9OMjNyMmJGVUxqbENIRzY2bTFJXzRoV05vbmZyaTZDNlNxTGNUdDE1NURQSnNXeG1YYmV5bUxwRVFDNVY3NV9hRFhVWVItVURFNkswbW05MEVtdFdjWm4wODM5MWxmdw?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
+    {
+      "artist": "이성경",
+      "topic": "FAN_MEETING_TOUR",
+      "title": "이성경, 서울 단독 팬미팅 ‘똑똑★반짝이들’로 아시아 투어 마무리한다 - 톱스타뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KaVpWWTc2TjRxZ2t5aVJ2RmZrVGZlbzJ2bVVpTHo5UHpJS1FoWEY2UlIzRmVxbVdPa1VHQnF3QTJadmhmcGVSZWEyTFlVWG1HTzBKZGVFUnBpaDBrclRHT09VeURpMl9yb0JLRVdaNWl2QQ?oc=5",
+      "discovered_at": "2026-12-16T03:43:09.440131+00:00",
+      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
+    },
     {
       "artist": "BYEON WOO SEOK",
       "topic": "FAN_MEETING_TOUR",
@@ -7488,518 +8000,6 @@
       "title": "채종협, 서울 팬미팅 성료…1분 만에 전석 매진 - 스포츠월드",
       "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MdmJuMGNGNlIwTGRrOENQV2xZZ3dGbUxwLUtzVk1QUVNSaWwyRVVJWmtZSnl2cFlqTGtVUlVtSGxKcFNjTkQ0cXlzMlhIejY3RlFIRk1ybERjVy1yN3pCMldB?oc=5",
       "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "차우민",
-      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
-      "title": "차우민·강미나·고준희 출연…오컬트 판타지 ‘SIX ROOTS’ 7일 공개 - 일간스포츠",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0dTJoRXdEUnFWT1lTRTV0MUl3LWFfcjc5V3dXMXBrcThMSDd4dlRWRFYybF9SRmhCSXVmcGVvR3ZCLWFpWTVQdG1Sajd5a0xaMnRjQzdDRzRES0E?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "차우민",
-      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
-      "title": "차우민·강미나·고준희 출연..오컬트 판타지 'SIX ROOTS' 7일 공개 - 스타뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ1BWVmhWLXZhUEVNMnlBWWJuXzBVVXFoTllHbDRQYVJtSzNrOEpCV21UbFZQLW9uajZ6bEdfMkdSZjY0Y3ZsenFpWmVsMFhlNjY3QTl1cTBLSVNlV0V6M2p4dmJnVk1QQjZXQ2JFUWlJQklfZFlUQW5uU0N3WFBDSXd3?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "차우민",
-      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
-      "title": "차우민·강미나 주연 'SIX ROOTS', 7일 첫 공개…우원재·레이나 등 OST 참여 - 싱글리스트",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1adk1Ockw0SXR6d0xJZl91M21jYTFfQ1NSVHhORlltZjlFV2lEUnJCeXdta3VMN1lLVXROQWJpSDdQZy1nYXZlQU9mMVI0cWhsRTE2bGZDakgyWDJHN0hPTXNkbFNxZw?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "차우민",
-      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
-      "title": "차우민, 뱀 도마뱀 소라게 고양이 키우는 집 공개‥25살에 자취 7년째(나혼산) - 뉴스엔",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oLWN6MXlmbE42WkpNQ2hfZ0E2N19tdXV2RVhGenVpRF9sSlV4RTNRdUVpX2UzTXVIbHQxTGY1dUtvcnozS28tZEhwWEthZ1RScERualItRjBUSlNwMUJNQi1DUTVKYllK?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "차우민",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "트와이스 다현♥차우민 첫사랑 하이틴 로맨스…‘구름이 구르미’ 주연 - 스포츠동아",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JWk9JTTVsQnVvOVc0QzdUbnZvSjJNM3NDdmNTTnhFYkZ6VDAxR05qeVVhY1RxRnM5Tk5WRzlkUU5aTjdlSXExQ1FQeUN3cnBURnRTRkJ3ZEJpcG5aTHZjOHZaUzU4NU1xSWxxdDZ3?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "차우민",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "김혜준 ‘덕업일치’ 이뤘다‥최애 차우민과 1대 1 팬미팅 성사 - 뉴스엔",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jTFJYcTdwcml0MXBmWVJtU2lzNGJJd1l1d2x2cEtudmFCQnQxUVQ0ZEo5QnFXZHBMYlF4Nmlmb0ZiM2lGX2R2aGRUZGJzYVhfZ215RXVqVjBhVTdKdkJUNFNqcnFLUkpB?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "박보영",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "한달 앞두고…박보영, 해외 팬미팅 연기 왜? - 뉴시스",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUXc0Vk5ZVlZrOEo4WmpRSy1iYlduMVA4Q0VlUzhfeGtmLWlGOUhEVGIzMDNPcEV5cC04VG90cHZpNlRoc0V6a2xLQUhLa2JTOHJ0MWNOTE5ZVFJjcHJKadIBeEFVX3lxTFBEYkNGSUttc080NHZ6OHRxeWxKeW1FSTJZRzRSWVBHVG0zb2xCZ09jZUtac0haNjZPSGRld2xkWVVXWWRkUmRQT3pEbkxmSndwVy1PLUJ2OGRNVHZHbWpqaFNMZTNVYzhOamZ0Ty1RSDF1VUF4TDJkWg?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "박보영",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "박보영, 첫 1인 2역 도전…tvN '미지의 서울' 출연 확정 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ed0c4WFFtQXVzN2t0bnpmRE5mVXktN3h6Z19FMmFfbVJsclZWT3lIUEc2UEFEOTRYX0FKZFo2Tk00VjFaN09XMFF2M0ZlcTZtTU1fYmVDNzV2NjBGNVE?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "위하준",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "임지연·위하준, tvN ‘얼라이크’ 출연 확정..임지연 1인 2역 복수극 - 브레이크뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hcWNtVXdUb2tOUXlnT2RzMi00N1BLNmlZdlZaN3VjcE5KYmJmMDlLRUVoMFZnY3RZN05BbmUxV0gzQQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "위하준",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "위하준, 아시아 투어 팬미팅 개최…8월17일 서울서 시작 - SPOTV NEWS",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rc29xdGgtdUlFT1daSE9kbUE3MU13TmFaRjhRb1BUN1BEOTFwRnNQWXNzWDJOVW5GTlh4RVJEWmZZLTJWMlFuM3psM2VDSzhFRFc3aGdGcUIxZXpmSklLLTMtNE1DcVBXOHRYU0VNbw?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "위하준",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "정려원·위하준 안판석 PD 신작 ‘졸업’ 출연 확정 - JTBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UUhGSVNtekhPYTRsS0tDb0FubzRsa2VIM19fbDF3ZFp0ZFBuQi1CM0piVWZBcm1oLUxYaTlabGZZLXVqLVVGUUNSNXA2TDBMS3NJaQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "주종혁",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "정성일·김혜수·주종혁 출연 드라마 '트리거', 포항시 로고 무단 사용 '논란' - kyongbuk.co.kr",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wM1BSTHJKTmtkWC1RNWpjSFlsbUtFQ2hSSUJSU2VlcVU1V2J6bFA4OHdfRF9KMW9WTkJLcWhXRnd3cTRhWlVZazBpSkVFb3BSWEMzcjhNaDVyN1hpd3FGUENuMXhyUFkwZGpLck1wNA?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "조인성",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "조인성, 군입대 전 마지막 팬미팅 - 씨네21",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92WHBFZDEtT2k2NUpWcmZsNFI1UDdjLTBnckx6dU5TcmFJMGZodjJEdHVwa012Uzg5M1Y3cXhneFAzX3ZSOTBCVm1tM0ZoMEViWmZudw?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "천재 의사로 변신… '강하늘' 출연 확정 지어 난리 난 한국 드라마 - 위키트리",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xOTdpM05GWTk0SEZmMHoyTDFRckVhclA5TGNBVkFkcXAtNVlDaWNXelRmanJ2MUV2RTJROHFmc05GcElzazRDSnBUWEw5X1E1TkhPMVp3?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "무대에서 본 ’신흥무관학교’…지창욱ㆍ강하늘 출연 - 연합뉴스TV",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZkd2UGdiMmlzQkRlUmFuajhOX0lCMHFCS0lHWWZ3UmJ3dkc3aGdGUWlIMUxoRjEyTmZKZmNXaTl3TzhBTXVJMDFQOE1tNWlOc0g2N2JQVUdYSTJHVjl4eUFackdJTDQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "강하늘, '나무는 서서 죽는다' 출연 확정…무명배우 役 연기 [공식] - 한국경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OQ2VFR29OQ3dKQVV6RFhURmtrUnBtLVAxYUJQQ05uTEN0b2hvNGR3eGtiNGMtZFRkLXpXTDVWTXJrLTdrZUhVdUU5ODJQcElQeFoyOG5fTHlxQQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "'오징어 게임3'에 출연하는 강하늘 - 연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRldSaVE5Y3o0bHFHbEhJNGVhaENqU0t6TXlKbDZ2WFp3UUY4b2xXaXYwQ0hQbjNiNmFkOVhSUktvZDVqVlpub1dvaDhMbE5mMnFCeXRsSlZLTWvSAWBBVV95cUxPR21PMk5XbG5LUnlTdnFRSnlfYXczdDRTSEhNdTV4QUpqazIyRHd0QUJNa0RoTjNEVWNWcXFST2JZRUJDQlMxdDRNaWdMczBpMmY0ck5ZbFN6Z0Vac0xaeHY?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "'30일' 강하늘, 브라운관 출격…'유괴의 날' 최종회 특별출연 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13dnYyemluQlB0aDZJcjI5UWxoRHV3dTBlajdQVFpiSUhJOHhZMjNxbzh6MmRyT2x6WnR6bXBaNmY3R1NHaU9nTnB4ZGpMRTcwUnE4VHBVNG9fbmlYQ2c?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "[방송소식] 강하늘, '달이 뜨는 강' 출연 - 연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZkFlUk1GTkFITDhTS2JvLTBnM1U1Nm1IZ3FaMndMVzlEc2NPRkRsd25PcHR2WmJrZWotYUMyMkdoMUV4VHo0YlhDSkNpSUhjSUk0YWwzdHJQbzTSAWBBVV95cUxQaHNiSHcwdTQyS1JOdUxZZG1ZRzd0YTdjX0EzNEZ2cFVXUjQ4YVJ2N0lZTHBTLXJaUzhaMVJnYmxPU0Z4eV9zQlpGZ09XVFFkcS12NHRXcGlRSkU4bDUwY18?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "‘충무로 대세’ 강하늘, ‘SNL 코리아 시즌 2’ 4회 호스트 출연 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGdpbV9IT3dVZ3JtMW9RaW1HZXowYjRPQURkNkppV2xnaUhjZUlQUDB5LXZpV1hrLTJMdnNWa2FNeWhfdEJzT0VkdkF2d1o3VXFRYkhNOXp3NlZxUXc?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "세 광대의 환상적인 사랑이야기…강하늘 출연 연극 '환상동화' - 연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWcGJ1Sno2NkYzZW5wc3lkaGhKU2tOQnJ0cGdzS0phUlE4dlpSS1U3NDJ0aXhHV2VQMTVTcUhZUXFnZ1RvTDFmNk1odE1XZWZLenhqd2xTejB5WDDSAWBBVV95cUxPQkJhTkRRek5BeHIwTmdVTnFuX2J2Xy1fUFV3MGt4dGxnbmYzdFF2ZUNjc0tpajNleVVOSF9oUzBqajZFRmJ5YXV2UUM5OWFwQk1qSy1PM3BjTVhyeVBEcUs?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "김소현·강하늘, '달이 뜨는 강' 출연 확정 (공식) - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dnV6ZDhMcDJRZXhjMDVGckx0QVBSVlFYeVNoUUZISHhCS3YwSWRhWG44eWp4bl9KUWhSZmNYazg4aU5Udzl2dkdHd1c0c0pnNXB4SUNRdlBBbUt6a3c?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "공효진X강하늘, '동백꽃 필 무렵' 출연... 9월 첫 방송(공식) - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSTXROQXVIN0VDYUZOTm1Edm94VTE2ZkluSmg1OFVpQ0MyRVRMblpLT1g2VXZpdUpaUGJmb3lPckppNGRSOHUyRGNjQ2JQRFRIT0F1cTcyekhLcDRKOXc?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "‘충무로 대세’ 강하늘, ‘SNL 코리아 시즌 2’ 4회 호스트 출연 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZOVVUVzBOMG1xclQ1MnpNYWNLSTJWUXUwSUF6Y0VrTl9RT2s3dzZiaDF6UHl3dkxHWm9mSlV4NlY2eWl1ZS0xZHpYY0k3SE5tT2ZtdVRrT083bTFoZnc?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "강소라, '비와 당신의 이야기' 특별출연...\"강하늘·천우희, 반가웠다\" - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55ZUowcC1nTFl1RjlFM3R4UFlYRVl2djczZk4zVUUwdGs5MURhQ0luY3Q0LUhSdmVfYVRQS3lkeTY1S0lNd2tyNERHTkM1cFZiNTY5VENCQTFnWDJXd3c?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "[씨네스코프] 박서준, 강하늘이 출연하는 촬영현장을 가다 - 씨네21",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtT0x2Z0ZNZm5vYTF0TXBLLWUtSkwzN2R1bTlJajBWVlJMN09JZTZUR0pZRWMwdGJuNXZOcHdYazhuYmN2bjRaZFVrWVRNd3p2QVV4Wg?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "[인사이드] 박서준, 강하늘 영화 출연 확정 外 - 씨네21",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXLW1JV3JUenRXaEFFLWZsUVI1eVhrSkQ4VUJDZ21KcktxN01BNVJuVUhCejJHUlJxdUlaV3drbDhuQVBwbGRGOFFmOTBYZW9JbTVLWQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "강하늘, 충성! '오겜3' 출연을 명 받았습니다 - 뉴스1",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTUtiUklvcGt1NFNSbUl4WUZVVUJ0Sk5Ta3lqMDVOUG5SeXc5SXZaaERrajcyNnJuYlh0OU4zWm0yRjBoS2NDZUVJSQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "강하늘",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "강하늘부터 조우종까지, 특별출연도 ‘드림’ 팀 - JTBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91SW5ERGM3eHZqMkkyb0Q0MkhSR0JGZEU1UFFtSFkwQ2RfZVVXdGVwNTY4b3NTV3dDSjZKV013akdiZTFrdlU1YUllNjRZZ3IyYV91Zg?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "최수영",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "최수영, ♥정경호와 헤어져도 ‘환승연애’ 출연 NO…“굳이” (‘살롱드립’) - 매일경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvSjZ2QXJ5TW1Memxqbzk3VlNGcVpKaklMRm5EdTBBQ3AxTE9mYzZTakR2SEVva2IySEZsQjlkLXVMdkxneUNjNkV2YUNqbUNPUnZNMlBCb3I?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "최수영",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "최수영 출연 '와이프', 공연 중 불법 촬영 논란에 \"인력 충원할 것\" - 더팩트",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KMTgzRVlKLTVtb2Fwbm0xNzUzSVo2NUFScU1ic3oxMzV5V25kTkVRdHYxYVZCM0w1Ui00cnluLTVjb2FvVW1IektFTXpabFFjOEplaFBfNk96NFNs0gFXQVVfeXFMTXI2VS13Mk5QZHZ0TTVtSEZMdVJ6X1YzVnAwSjhWZHNubHRSWGhpNnZnU0FRUk0yNTRKMlcwU1hXSFFETzJYNV9NemVpNkhwZEZKUDN0LXNF?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "지창욱",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "지창욱, 한일 합작 드라마 첫 출연…이마다 미오와 로맨스 - RadioKorea",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BWWU5cndiXzY1LWJtRlA3SEdZNjdBeXc1eFE0TWw3WndLVzR1bHFRXzI4OGJ1cHpuMnFUaGR0aFFWeTVOeFEwMm52X3pPSWNxUTZiWnhkVjlEUFotZklj?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "박신혜",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "'둘째 임신' 박신혜, '지옥에서 온 판사' 시즌2 출연 확정…내년 복귀 예고 - SBS연예뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTmRsOG1yUGNPb2k3d1NJWmJDb0dDSm5DWmp2NGlkcmthdWlGRVl2NFV1eENjemJWOTVsa3k4cTBwVk1RM2xoWFdjbkF2T01JTTJGOV8tWXFJNHBxNWJCVF9fQUIyaWZLNFF4YU530gFsQVVfeXFMTUR3aUNUb0VOQ0FBRWVXMGh4bFZfamFVM1hpRloyaXNjNVBXWGJWYWpnLUdfakVIY2VDclJHS19ZNEpzakRXa3N2alNBcHVGa29PT2kzRDhlOGVFc1FMWlFtdnd3U1ZOMGQ1MHpr?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "신예은",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "김다미·신예은·허남준, '백번의 추억' 출연 확정…대세 청춘 배우 총집합 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IVGhMcXNVSW80YW50ejY3UGdLTXJpd2xrUk5ET1E3RWFyWFBSUEJDYWo0SmxDbGk3ZEEyOHl3N215Y19YZDBpaFdJOERna1M4WGxNRW1YWlQ0YVM4S2c?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "신예은",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "더 글로리 연진 아역 배우 신예은, 예능 프로그램 출연 금지설의 실상은? - allure Korea",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFBsSXZyWjJObmZlTFZ0ZUlHejBSQmxxZWlZakRPbS12QW9YdG9EdFp6XzNsWExOWWIwNmJjRXpsU2x2S05lZkxlOTVWZ0VZUVBKZXpFaFk1dWR5UXFHNUpzNmZ4a3dLOUtlTHRTbS1Lekg4UEpjR0cwYU1xbFc4VkVqZWZWYWJ3YnRseXNCNDd2cDh3NzF3Ti0wSGN6cXRjR2ZMdEhkd09yazdpV2g3eVNVMVI3SGZ3bVRtaEZkYUNGQQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "신예은",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "신예은, 얼굴 박제 티셔츠 입고 첫 팬미팅…뭘 해도 청순 여신 - 네이트",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DOGVJQXlxQmk0Q01KWm5VUEZsYWQyUnI3aXg4a1pEZGhoLXRNcE8wSjRpejQ3TV95NFkxZks4elRTMjZZd1RHTm5vWVFvYjJITDhqQUREd2FTTjZxcHlTNQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "손예진",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "현빈과 뭐 해먹고 사나? 손예진 ‘냉부해’ 출연 긍정 검토 중[공식] - 뉴스엔",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4blpxVlJVOHYtenZUejZ2bmc5QS1iT3lFNkFablBTdmd5NTd2VHlRMEYyNFlFWkhCTFgtdTJocjFNa01VejZid0QzdGMyVHRIdlREMnQzMDQ3V3k4eHdseUg1eE50NHBZ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "이성경",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "'8살 연상연하' 이성경·김도훈, '사내연애' 커플될까..'상사불상사' 출연 \"긍정 검토\"[공식] - 조선일보",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1Zpc1VQeGZRMnFncERTWnVjUm84SGJ1X1FyNk9xcXdHblVkZ3R1cW9pQlN5TGtUTW1pdDRDYk10Nmo3TUJDOGVVblBuY0NSSDRRX040NGh5SlZ5QnNKbzltSjVacE5nUFdQWHdzYkpOT1VHV3Z2Qko4R0xoTkpHdXBEdm5tdGdIdERmYzdsOA?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "이성경",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "이성경, 첫 중국 단독 팬미팅 투어 성황리 종료 - JTBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QYVJRVHhXTmhDem9WUVJ0bUFRbnNRYWloakVLUnp4aTNxLVhpR0xOZHViSndMaVNKSENLYkFPbEJMcTBPMFd4MHc2aENIWHhMSEllYg?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "이성경",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "‘청춘기록’ 이성경 특별출연, 박보검 동료로 깜짝 활약 예고 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82M0tMUVFDS0lpZ2tsNDFfQlhTWHFTcHF6WnZLOFh3WERrM2JYRExyeUthSFoxVl9DVHpIVDhUTDlZc3pfSGlDRW5EVC1aMG9UT19UUzhNNmxMZW9XLWc?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "이성경",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "변우민 ‘낭만닥터 김사부’ 시즌 3 출연 확정…한석규·안효섭·이성경 출연 - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkam96Ml9IaHJTWlNSSC1FTUtPeEF0WEtxdkQtTVJlOFBISUlDR3pPWEcyRzhKWVE1ZW1KdHZwaE5Ra2ZxUFdMM3JVcXctOHdCbU8tVUVpR1JSS19Sb3fSAWNBVV95cUxQdXlyN1B3UG5WY1lQWWxNd3FKemlKanJKY1hfYmRiNWpoNmg1c0FVazQzekJ6dnBSZXgtWGw1NGJHRVluUUZnN2Rla0VHRjBFaTRvdlg0Ty1mRmtwLXljUmQyYVk?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "김태리",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "“기대 크다” 송중기와 김태리가 ‘승리호’ 출연 결심한 이유 - 민중의소리",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ROUlNQ2k3VXFVb1dkMXNrSVZaNG5OandpNUNCVEJoSTFRY1hjcHM3aEZ0ZHBOVFNlcHZVcTM5dzlhY29wTkZDZlJHbVJRZURY?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "수지",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "'실조찬' 수지 \"출연 망설여…원작 좋아해서\" - 파이낸셜포스트",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uYmhZWjBrYXV0T0l4dVo4LUtiaVA1Y3dLaVJxYWw1eDhPZ0M4S2ZMQ19rQmdQVnhjTXVieDFwbUo3NVVDQV9rY2gyQWxCMGgzNzNzMi1hQS1JRGFjQlJtREo4LW5VMEp1Ti1KaTdEcVpvSGFt?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "수지",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "다이아 출신 배우 조승희, 숏드라마 ‘수지, 수지’ 출연 - JTBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJUkdvVmY4aERSYUVzZ3hlWXpJNVZwTXdMMDdpTHhCazhTZ2MydF8wcFo4THZPMGR4ek9LNHlKdjFKb3ZIU0tFSFppMVJYZDdnclNQdw?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "수지",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "\"이런 얘기 없었잖아\"…김수현 '리얼' 카메오 출연한 수지 발언 재조명 - 뉴스1",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0WmwxR1J5NVJRR1dPWE5mcGMxaXlzT3JTUUtUX2RycnE3OVY3Tzl6ZFBDQkJoeW9jU0hQM2hwUjI0R0VzRVZKZlJsZUhzaUNBNVcwYUFnSklib1BRenduNWh3?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "수지",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "'너목보' 중국 수지 출연…\"깜짝 놀랄 만큼 닮았어\" - 중앙일보",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qd2pNd3lKYTBDRkZObTdBVHNEYzVXNFpLUVg4bm5kN3lnRHlsdkFUd3VMZnBBU0k2b0cxS1lReVdTdWFLaGlyVDRNMS10VXV5NVhFZ1Rn?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "수지",
-      "topic": "DRAMA_FILM_RELEASE_SIGNAL",
-      "title": "싸이, 오늘 ‘셀럽(Celeb)’ 뮤비 공개…수지 출연 - 동아일보",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GbFRXSl9wUVpMZWFfNVJtODFCcV9xeTJJMkUyNnJ2UjdVOWZzWWxEUENEOW8wZFBTdVVQR0pHRGd5Z3VwRFczTkp5QktwQm9vSzFxLXdmTFpqSFl4aF9kbHB2VXQ3TUhMUXNpRkZDenNXU2VBSUZBdlluaFQ4Z9IBZkFVX3lxTE1kcTRUaWoyZS02WDYtQWZUc21TRTlrUFdYQjk1ZVlnOU9ZX2o5aGFuclVDWHhyUU1ZNFFUekFXMXZFcjViSEx0Z0ZJS0dDQXJieThxSEE5V1NfM09BMlhPVDRVNXJFQQ?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "박은빈",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "배우 이준혁, tvN ‘오싹한 연애’ 박은빈 최측근으로 출연! - 케이에스피뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RM2x1cURxcjIydEtzcVBUTmNoMWJ2OGY2WWp6bnhuVG9WUnJRS1pyMHZwb01TanZVVzR5V29sbXV2VFJLc3c?oc=5",
-      "discovered_at": "2026-12-04T16:57:50.996151+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "JISOO",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "Weverse BLACKPINK Image - JISOO - FIRST SINGLE ALBUM [ME] TRACKLIST POSTER - Weverse",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFTlZoRjF5dmxjQlN6V1Q5NkdvRlh0bTc2NDNFQWt0a1pkWXdwYldlTVVmNFFUY0paR3BoazdsSDVOREtmd0twbHNUZ2h0aGVuQTJJZlc5YkZ5QQ?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "서인국",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "서인국, 2026 팬미팅 투어 ‘TWO SIDES’ 개최…남미서 첫 출격 - 스포츠서울",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95RVJEQmR4WG9RanhzcXl0LVliZ1J6ZE9fS0U2QmNRZ0hjdm5rc3hmaE5yUE1EQkloTnJhOGJzcU9IT1h1b3J6QVBUX0NHVE1iOE02MlhhNjQ?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "서인국",
-      "topic": "CASTING_PROJECT_SIGNAL",
-      "title": "'모솔연애' 서인국 \"출연하길 잘했다…내 과거도 떠오르더라\" - MBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ieVhka2JQVEs4Y3JGWFBmVjVPbXNENWNOYV96WDk4Si1xUHlnNzZIN2twb1dYQzFyWmZmaTZpYTh2aVJfWDFqaXlScF84dHplWGJPamhLRXdVWE5xY295SGJybw?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "서인국",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "서인국, 글로벌 팬들과 만난다…2025 아시아 팬미팅 개최[공식] - 매일경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWHlTZTJTbHFhb283b2ZmZTBfM1FDQ0UyZ01oOUViVmRvYUlCT0xRUnZ6V3lUanFhRm5GbUdZY1VSMy16OWpCZHFuRDV4VkhzeVdNdVQzOA?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "서인국",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "서인국, 亞팬미팅 투어 4개국 성료..장르불문 활약 예고 - 스포츠조선",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjE5a25uazhYZm50ekZfeU95Q0pZamltRDdPTlFkbUpDT21qVERKNDRrU05MTndNOHBqbkR5c2wzaHRabkdTUURWbzdHT3dsYjFidmJnaS1FQndxaFplc1RLRWhkYUw3WlBlMnVlbmhWeVdqang3QUExRHJraDRza3JEUWE?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "IVE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "[단독] 아이브, 2월말 컴백…'IVE SECRET' 이후 6개월만 - MBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zS290T0ZhSDEwZThqWmtxZEJjQVkxZDNuWWdobFdKcTlmLVdLZk9MWGx6ZmZMcm9TUEdlX2NhNU8ycEFrZW9pZ01BdmN5UGc1N0FieEpCZ0d0eXVQSWEzcndvSQ?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "IVE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "아이브 컴백 전, 복습하고 갈게요 - 마리끌레르 코리아",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YWTlMem5HXy1ueWU0d3VzSFlIZk5STGlZRm9BREpiZ0JKTzRXc2VRZVEwd0UzVnNjTU5YUXhqWThXRGVQZGlSTmNrY0N3MmY2cDZTYmFTVHZRR1N0Mms1dlhEaVFpRmZaOHBOUEt6SQ?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "IVE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "장원영, ‘킬 빌’ 여전사 변신?…아이브(IVE) 역대급 컨셉 ‘컴백 예고’ - 서울Pn",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RclJBMUNIZjR3aWJSS1hUa1JyZUs1eEg4NnoyNXdqVXhaY0hMQ3VtdVlyVF9hMXdtZlpISk1BUHFheGN1RHlfOVBtN3puRnRIODZQdkdoaXZHaUJGLXlJU29Wd1R5LVVSd1NQVERB?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "IVE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "아이브(IVE), 첫 정규앨범으로 북미 진출... 카카오엔터, 소니뮤직과 파트너십 체결하고 글로벌 공략 본격화 - 카카오",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2TW9pTUdqSkpyUTJwMkw5Zk9fb1o4T0stbEg3anZxMXlIMFpjZUlJcHBZS0FFLU1td1QzUHVjZmxET2ZCdFg1VjEwSmpMRWdtZEJnSw?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "IVE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "아이브, 첫 정규 앨범 \"I've IVE\"으로 컴백 - 연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CWjUxUkFPT0FqbV82NXMwdXBwRW92azFweks5UF9QMHVhWG1yME1MWlJ3d1h5dUozNk9HQlpUbVVNSUh0cHNCTkxyMnpwdFhvbVJsRHMyWTc5WVnSAWBBVV95cUxOQVZRalpoMVM2TzZKcmppaWJqNVVvdGxTdDQ0ZVloVVFla1hBVklxZWppMlFhaEt6b3ljdDdHTkhNZjBCRW13b1pfSTZ1am5EemJLTE1sUnd4NEc4ckE2c0s?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "IVE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "‘컴백 D-24’ 아이브, 첫 정규 앨범 ‘I’ve IVE’ - 스포츠경향",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xWnZnVGd4QmFRMzZZaHFLMnJjVnZEQzRVa2lNTElHMGRlZ2lGY0J0aFlUVnNoWGFkOEx1UzFKQXcySFlyb2lYamtnNHNwb3lVbnBFQkU0cEJpS3BPaEHSAWNBVV95cUxOSWY5cjBrcVN1V25wQW44X0hLOHhXUXlBcDF5Ynh6WTFwTkhXTXVFUXZrR0p3YUQ2RUo1TkVIX0t5T0hYVmx4SjhJdmxtY1ZkbVF6WjlkODJXY0hXa1JMZ05ZY2c?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "IVE",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "아이브(IVE), 첫 정규앨범 들고 북미 진출 행보 본격화 - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RdExrSHU4MlZ0cWxIN1VHbWR0bXJBaTF4Y0RYczZGNm8zRHEwZ0NFQjBuYWdlc2RPNWtYUVNTNlBVZEZRNDhNLUJWUllOcmFPUlNXYWY4TEtkaEsxSEE?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "P1Harmony",
-      "topic": "ALBUM_COMEBACK_SIGNAL",
-      "title": "위버스 P1Harmony 이미지 - P1Harmony 10th Mini Album [BLOW UP] JK V3 - Weverse",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2Y1FDZTY0dVRjb2loWl9XYng1VkhlUDhWWGpodEx4Vy1LZUxzYnJiLV95RFN5aVZTcDV2dTVnV0tLYnQtSVRUcVE5WW1TSW9KbnVQY0t6ckFxN2lNcUtteGxR?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "이제훈",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "'대상 배우' 이제훈, 새해부터 좋은 소식 전했다..\"20주년 팬미팅\" [공식] - 조선일보",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc3AwQlprU0lOcWo4RkxwZ3N5dXVzQXZJYnVCcExCcnA5cHAwQ29UT292ZUZOYWltVDBiU1BVUlN0RllrTlVXbGFaRzZHSXFQV05hZ3lQRWpQNGQ1MnRmMTBpQ0J3NEh1bHJJVXhaMnF1TDhRb0ZVMVlidGZoS2xta1J5R2JMdTlYQlc1STl0bw?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "이제훈",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "이제훈, 데뷔 20주년 기념 팬미팅 개최…뜻깊은 시간 예고 - 더팩트",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWRGpoQ2drRV8zeG5NN1l4R0lIN3VyY3BYVFVONUIyUUpfNjFyN2dkODE3N1VHZUtySzV6RE9iNzRITWdsUXNDX0E2MmgwZ09nTXp1a2lOX3hCOHRY0gFXQVVfeXFMTlQtR19scE5FQVhPLWZPbFVXc1pFS3VLb1FfS25CRmh6cm9uRm9SalU3ZzVzTHE4NmhRRkRDQkZ5SV9sNDlBaFRxeHRUcmlCMndCeVZtOG1R?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
-      "verification_status": "UNVERIFIED_NEWS_SIGNAL"
-    },
-    {
-      "artist": "이제훈",
-      "topic": "FAN_MEETING_TOUR",
-      "title": "이제훈, 해외 팬미팅 투어 성료…'모범택시' 인기 실감 - 뉴시스",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6Z2xQNnplazNRa21EaDFFMTBDQW5UN3JrWFp1c3RxUWxZbHZBRF9ZUVVHMFU5VzZDeVFfRlREcVFXanR2X3M1XzFrSEt2R0UzaU5MSjNMalJaNTd2LVYtNS1lbGlidEx1Ukl1dHVVdFk1RjBYVHRGM9IBeEFVX3lxTFB6Z2xQNnplazNRa21EaDFFMTBDQW5UN3JrWFp1c3RxUWxZbHZBRF9ZUVVHMFU5VzZDeVFfRlREcVFXanR2X3M1XzFrSEt2R0UzaU5MSjNMalJaNTd2LVYtNS1lbGlidEx1Ukl1dHVVdFk1RjBYVHRGMw?oc=5",
-      "discovered_at": "2026-12-03T10:13:26.504534+00:00",
       "verification_status": "UNVERIFIED_NEWS_SIGNAL"
     }
   ]
