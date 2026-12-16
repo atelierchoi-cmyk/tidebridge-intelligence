@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T03:43:00.164737+00:00",
+  "updated_at": "2026-12-16T18:54:51.707321+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -1110,6 +1110,20 @@
       "published_at": "Wed, 16 Sep 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Yahoo Finance",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "72ed1ef15993d7a7ec1b",
+      "title": "Free gigs, a kids’ rave, K-pop dance parties & more await at The Kallang Countdown 2027 - Bandwagon",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbTdidm4yaGV3SGxqODJQeWdtNktwUDhkQ0lrUzQ5enhyWnp0WERfVzhHQXE1SG9hUzJISmZlMFZaLUYtYmxWV1Bod3FYSF8zZW1sRUVIM2t4anF1aExVNUptbV9XaVBBMkgzc2dyd3VpbTNvYVVxay1rTXptWldacmVqMFdQZlN2MDFCRnc5NzhMN3h5WXhoelZ5bXlMOUNROGJld3hzM0p6bUpndnBEY041cWF0MTMwbkE?oc=5",
+      "published_at": "Wed, 16 Dec 2026 08:12:00 GMT",
+      "category": "tickets",
+      "source_name": "Bandwagon",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -3008,6 +3022,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "6353bfe92c873ff4800d",
+      "title": "Kim Soo-hyun cancels Taiwan fan meeting amid controversy - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkhiR3lSYnJTXzJpczA3a1I2QzhiMWloN200MkV6anIwTFJlbG1IYjM2TzkyMXl2emc5TEpxQmgzTUlnMkZiV0h4aUNfS1d4aXVGNGcxZjMzZFhFcUZNTzZsZUVGMTlSbUIwNjdDQk1GaVdPZUt5aEZCeFhIR0hUS2p5UlNOd2JSVnlDRzlEY28yNTNrVGpiRkVIV1I1NnBiRWRmN2JBd2FNSlVOQU1NY3hpRmxJaEhhclJvMzFB0gHDAUFVX3lxTFBfbGp6ME5RcEdOM05oczdGWGJHUm15SUNnT2Jnb3psazkxd2ZSUVVZV0toNC1OLUg4WlJjVUVMLU1QMzFROWJrWjBPcVBkSkF5MnM2WEluUEYzLUFMamxQSzRtcHFUeHJiWlBwYmduUVI2elA3WWVYZ3NsTHNJZ2E4SmFWOXRhenZ0bEJGdDYxQ0laRlFIQUkxM0FJSWo2UE10WEFaTFgtcjAydGJuQUhUMENqY29YaTMxYUh6V3dxR1hSOA?oc=5",
+      "published_at": "Tue, 25 Mar 2025 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "The Korea Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "cbc7becffd20f77aed76",
       "title": "[NOTICE] 2025 ILLIT GLITTER DAY IN JAPAN Announcement - Weverse",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtbjRKMFhoTU9yb2ppYVFfREI3ZThRY0hiWVJaaXpTc1FCa0hZcVJ0QjlaWHY5MVgzZ1VaQ2EzM1RBaVNFSHJqMnBfUlZsdw?oc=5",
@@ -4162,6 +4190,20 @@
       "published_at": "Tue, 13 Jan 2026 08:00:00 GMT",
       "category": "rights-signal",
       "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "b9ddf21e8cf04395695a",
+      "title": "BTS announce cities and dates for huge 2026-2027 world tour - NME",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQnl1cFdQcGplYl9NZXZWQ1VfOTlHZnplY19MVFZWd0tBX3BpbmpJX04waTVZLWF2YUJsSFlMMDJZdTJyMVUyVUE3aHV6UVhZSlF6a0dIT1FnZV9sVEhPUVV4Q1Ezd1M5a3p6Sm5WbWxyY0kwZEJYLXFLVXRNaTNvN0dsZEY?oc=5",
+      "published_at": "Tue, 13 Jan 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "NME",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7830,6 +7872,20 @@
       "published_at": "Sun, 22 Nov 2026 08:00:00 GMT",
       "category": "rights-signal",
       "source_name": "K-VIBE",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "6443954393e5c1554bd5",
+      "title": "IU IS COMING BACK TO PH! 🥹💗\n\nSouth Korean singer-actress IU announced that she’s coming to the Philippines for her “2027 IU World Tour Concert” at the Philippine Sports Stadium on January 30 and 31, 2027. \n\nShe was in the country in 2024 for the “H.E.R.” world tour at the Philippine Arena.\n\nIU is known for her roles in “Perfect Crown,” “When Life Gives You Tangerines,” and “Moon Lovers: Scarlet Heart Ryeo,” among others.\n\nAside from acting, she is also popular in the music scene for her songs “Love Wins All,” “Blueming,” and “Celebrity.” (Instagram/IU Edam Official) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZHl4dmVJOTZsMFlJMXlaYko4NTVNZGxxbVBHVnJsWDhsZUVtbkxtZ2hpS3lTOEdSeUxpUmJrX2pJZVpxR0xKa1N2ZW9saGhJVElkQ1dYN1BpQ1JwZkowYzR2SjZWUFAtYVBqZDBYOUJTYm5mS3VhVzhTSTItdmVOdkE3czhXWUJRZS1OUEtneDc0VUJ5NFZObUVjdmttcGx5YVcxbFhOeDQ1cFJvcFcxNFhQamVLWjV6bUxLdWZ2WVpEWnR0NVVyYk16NS1HbGx0UWJUWFBacUZsUGF0?oc=5",
+      "published_at": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12610,118 +12666,62 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "a6e93495d2a990859844",
-      "title": "South Korean actor Lee Do-hyun melted hearts as he met his Filipino fans for the first time at the “RE▶ DO HYUN” fan meeting at the EMV Convention Center in Quezon City on August 2.\n \nThe final stop of his post-military Asian fan meeting tour was filled with music, laughter, and touching moments, as the actor showed his playful and endearing side. He gamely embraced Pinoy culture, dancing to BINI’s “Pantropiko,” trying a local tongue twister, playing tumbang preso, and more.\n \n📸 Courtesy: Lee Do-hyun staff/Instagram - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFRwNEVkMDNXa3RjUkUxZXVMdGJOVmNvOWtycFJPa19BNVJnM04tcl8wVDVGUm8yRXZKMmhWNXBvaUl2YVA0cFNoLTMyb3hnQVpoM3h1UXVlWEpuam0zdVdjX2xINWdPQXUwTGIwTWY1YmdMa2dHV3pfaHRCT2JybTZabnluNnVKcl9WejVSQmNVeUhpZWp3aEJ1Q1ZCNUxpcVI2bFVPTXYxazNDcTRibkxoRGEwUWxfT2tPU25uYkxIVGRFVmg5Y2E3ZXZ1R2hLdlNtSDFfaw?oc=5",
-      "published_at": "Mon, 04 Aug 2025 07:00:00 GMT",
-      "category": "fan-meeting",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "79854f1a23a1c3fc4d8b",
-      "title": "BLACKPINK's Jisoo will meet her fans in Manila for her \"LIGHTS, LOVE, ACTION!\" Asia fan meeting tour, her agency BLISSOO announced on Tuesday, February 4. A date and venue for the event have yet to be announced. #LIGHTS_LOVE_ACTION #JISOO 📸 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeHVJVm1BTjExb25ua3FJekp5TEJVc3NaZ0dxWmZRVlFyQUFlN1NyWklzZU9qQVU3LV9mU0x0UVI5b05WSGFEeUJubjhFWnV1TWJvMWRaandnMkVSc3V0dS11OGZrQmNZMy0tY1VfSU9rNThhR1VTWjFmUTJKdlVhY2FhTWVlZEkxQmV2eldwU1ZOS25nN1VLR01LOG5QZ2M5VFlJTnhpU1E3MzQ5NmpWLXJSdVJHLTd1dFdHMTlydXdkTXRUcDBsaUpfdUdlY20tbjAxSHpwVG9aT1U?oc=5",
-      "published_at": "Mon, 03 Feb 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "05e6eb015c9ab60b2904",
-      "title": "JISOO IS COMING TO MANILA! 🖤🩷 BLACKPINK member Jisoo is set to visit the country for her \"LIGHTS, LOVE, ACTION!\" Asia tour this 2025. BLISSOO, her new label, teased BLINKS of the announcement on Tuesday. Venue and ticket prices are yet to be rel - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSzdkLUVjc2NaV21NMkJkTWloZmZmbVdWbUVTZS1DdVl6T0llbGZxZWRiWFpueGlTbkhCTmNGMzJlM3g1alQzTTlJMlhkY3VfZURZVFRtZmhkSmRNQmdLWVRGeEMwNElSTnZid29SbTZESzlJdEJmZ0VSa2tCVkFiNUU2QTVpLW1rZXRLelpYNF84eW1sWDYyUlFFT1YzdzZ1Qml0ZFhkdXVVMTF1bWpuTGowanZiSUZuV2FNSUxwVzhHX0dXbEwxNFJfR3o4Z1piaUNsUktUOWJHaXd1?oc=5",
-      "published_at": "Mon, 03 Feb 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "8b2ad5b8bb2a19d3af38",
-      "title": "BLACKPINK's Jisoo will meet her fans in Manila for her \"LIGHTS, LOVE, ACTION!\" Asia fan meeting tour, her agency BLISSOO announced on Tuesday, February 4. A date and venue for the event have yet to be announced. #LIGHTS_LOVE_ACTION #JISOO 📸: BLISSOO \n\nFor more K-pop news, download the Rappler app and join the pop-culture chat room in the Community tab: rplr.co/PopCultureChat - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeHVJVm1BTjExb25ua3FJekp5TEJVc3NaZ0dxWmZRVlFyQUFlN1NyWklzZU9qQVU3LV9mU0x0UVI5b05WSGFEeUJubjhFWnV1TWJvMWRaandnMkVSc3V0dS11OGZrQmNZMy0tY1VfSU9rNThhR1VTWjFmUTJKdlVhY2FhTWVlZEkxQmV2eldwU1ZOS25nN1VLR01LOG5QZ2M5VFlJTnhpU1E3MzQ5NmpWLXJSdVJHLTd1dFdHMTlydXdkTXRUcDBsaUpfdUdlY20tbjAxSHpwVG9aT1U?oc=5",
-      "published_at": "Mon, 03 Feb 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1333.09,
+      "rate": 1343.67,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "JPY": {
-      "rate": 8.2345,
+      "rate": 8.2957,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "TWD": {
-      "rate": 40.276,
+      "rate": 40.587,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "THB": {
-      "rate": 39.207,
+      "rate": 39.551,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "HKD": {
-      "rate": 170.06,
+      "rate": 171.41,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "EUR": {
-      "rate": 1433.63,
+      "rate": 1443.71,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "PHP": {
-      "rate": 20.795,
+      "rate": 20.988,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "SGD": {
-      "rate": 1026.14,
+      "rate": 1033.15,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     },
     "CNY": {
-      "rate": 199.3,
+      "rate": 200.67,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-16T03:43:00.164737+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
     }
   },
   "checks": {
