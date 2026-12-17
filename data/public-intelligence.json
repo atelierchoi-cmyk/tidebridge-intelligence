@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T18:54:51.707321+00:00",
+  "updated_at": "2026-12-17T15:03:13.545107+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,18 @@
     "김윤식"
   ],
   "watched_today": [
-    "김재영",
-    "고경표",
-    "임시완",
-    "양세종",
-    "배인혁",
-    "공명",
-    "주지훈",
-    "채종협",
-    "차우민",
-    "윤계상",
-    "위하준",
-    "주종혁",
-    "지창욱",
-    "조인성",
-    "강하늘",
-    "박보영"
+    "손예진",
+    "최수영",
+    "박신혜",
+    "김혜윤",
+    "박은빈",
+    "신예은",
+    "이성경",
+    "김태리",
+    "수지",
+    "김윤식"
   ],
-  "watch_batch": 1,
+  "watch_batch": 2,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -144,6 +138,20 @@
       "published_at": "Wed, 30 Apr 2025 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "ABS-CBN",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "babefe0291a8b7e317dd",
+      "title": "N.Flying Announces Dates And Cities For 2025 World Tour \"&CON4 : FULL CIRCLE\" - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXgwUDBVb1pYSXRzdC1jY1lIT0tON0Ywa05KOTNiNHVLejFxekx5dnlKYWRKdWkxbnJCMW5RdF9QZWYxYlQyY0RDUXlobjRyYmZVTlZkQS1QTWtOVVBkY0tSbC0yVG90RWtFdlF1M2JyYkI3ZzM5SkdBZ3lvZkc1OUZhZHZta0g2ZElFLUtMamJ2U0swLWE2UUV6MzNvSGVBbms3cmdZYXIzWTYyMjZJUlJpUWk?oc=5",
+      "published_at": "Wed, 30 Apr 2025 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -1026,6 +1034,20 @@
       "published_at": "Wed, 18 Mar 2026 07:00:00 GMT",
       "category": "promoter",
       "source_name": "Bloomberg.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "a8ed5e45a945fb494e50",
+      "title": "NouerA Announces Dates And Cities For 2026 World Tour \"CATCH THE WAVE\" - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQelJleEVDeEQ4TEpWRWtaYXRtTmJkTkFrQUw5R2hqMXVCZmJnMVJvRktjTENqQ2FBNUQ5ZExkb2d0a1FVY3M1UndsZHFFUnF0eUhhVlc1RGI4azJ4M2kyRzZFajdNdmJ5bFBpRWxiM0UtZVdrLTdWU1RZR3VOLW93Q0F4MTZfLVh0TURIUjZWUURsSEZKcWotb1RsQkk1bW9JWk5XN0poSElsdjdSbDdv?oc=5",
+      "published_at": "Wed, 18 Mar 2026 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -2336,6 +2358,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "75edd1e53bad5e540c9c",
+      "title": "SM Announces Comeback Lineup For 1st Quarter Of 2027 - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUQ1X2ZBTFo0dmpmRmtRdFZSSmc1SDlJa203bTYwenNOQlE0ejVyakhVYWF0YndsRWx4NHQ5TFNBWWFMY25HdzJFV2VRbjB4VjZ1bHRwa0lLcUNUNGdXU24tOElzeEp5bU9oVTRlbEpNQ1FGWVFuajNYUUFYQ21NUzJlZWdFS2lEWXhibE4zall1QkFtdF83OGRB?oc=5",
+      "published_at": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Soompi",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "d95a33335069a0e8554e",
       "title": "TWS Debuts First VR Concert 'Rush Road' in Global Cities - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMExBZlRCSzhaQnloQ1haMVVLR2xfNE4xNW1fTkI4cXM1ZW15bFZGYWVld1VoQ2loc0VzVF9qQVNDa1QwOUJNaWdiY2tIZFhxUE0tTFhYbVdwLVBrbWFUbHNCVkNUZmZuNGc5S2xkTzRMWm9TLWh1RmJRaEl0QjRyRmpVVjNzMzJTZ2dwNEFR?oc=5",
@@ -2944,6 +2980,20 @@
       "published_at": "Tue, 27 Jan 2026 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Chosunbiz",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "0abe2a8495f0bafa05c0",
+      "title": "KISS OF LIFE Announces Stops For 2026 Fan Meeting Tour \"DEJA VU\" In Asia - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWkdia21Nalg4Qk04U2R3LXVRaEpGbzhOX2FjZDJqX0cxRWYwbDdRSWRsbmJsN2VFM3lpVURKNjdJYlR4d29mN085QlVmVUd0V21fMjNSaVpVMEZMOTdkSE9PS3l4a2pYeW5ibzhYZ1VBZENXLWl2NDRnamxMZ0xWYTZSMm9xZ3NnaVFQbzhabUFjZl9Kc1JVaXEtMWktWTFxSmJkMkNrZXloLVJxS2N1WVR3?oc=5",
+      "published_at": "Tue, 27 Jan 2026 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -3624,6 +3674,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "db26af1c4bcc37e4163f",
+      "title": "Meet the fan-favorite Bond girl contenders who could star opposite Robert Pattinson - Page Six",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1VpVkxUaEJxSUpSWkJEVlpRZU1QZ1FibVBHdXZXUUI5UmZRVHQ0cXBnYTVydWpoM0VjbDZsTV9NM0FKTEZkdWNuWnNTcmdTS1JvLXZZY3ZaaVNIRVVqQXBiVDhCUnA4RTVxc05wZW1sZ25JYmRrRVhPMm11WVNqZ3pPRElJNXBZVFJMS3dPcDR0SUZBU0hfbDE3TUpqTW5uY0pJREVvVnhKQWEzNk1kMFBTN1VreVB5bWQ4bzVZenluQl9GR0RBaA?oc=5",
+      "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Page Six",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "1a6f07f3479fa4392e5c",
       "title": "SEVENTEEN Unveils Dates & Stops For 2022 World Tour “BE THE SUN” - hellokpop",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1RuZTd6TWNoRTYtZzJMamNFTmdFUmdUNndVZm9NRVNzZmhSMy1Ec245TVlyRHQ2TWZrX3Jta3pwRkt5alBjTmc1NGViZUxEd3I3Tk51a1F0aVRQNUJqUlZRbTNLeGtCZHNxaHliVE9nd1ZPTGJTYnRSbzJBQ29YZmZSZ2U2UDY2MHhkbjNoS25FLVpzcENNUg?oc=5",
@@ -3756,6 +3820,20 @@
       "published_at": "Tue, 16 Dec 2025 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "ABS-CBN",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "2e36fc81896623349487",
+      "title": "Chen Announces Full Schedule For 2026 Concert Tour \"Arcadia\" - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUJJOTZDM0puOS1uT2pudnZhcXRTSy1vRktIX0VERGdtZDViYk45YUpMVUNrVzhlV3dZYTRGellZMXF3bVFJVEl3YXhNeWxYcUdxQ0Rod3JSNHljajdHbEVYU2hyYURuOG9udmhoSW5UZGJEV2F0R05nVVJXNVJiTXNKU0FJaDd4VFRXY0ZlN0JEU05ERWlLNmJkMUc3RkRWNFE?oc=5",
+      "published_at": "Tue, 16 Dec 2025 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -5290,6 +5368,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "0ef35cc30bb7617dde23",
+      "title": "VICTON’s Sejun Announces Dates For Solo Debut And Fan Concert Tour - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQci0tTG1jcWJXYjI3Z01zZ1VoVmdTXzhtNUpaVFBaODBkSUVrSTJ1bHdfLWtvam0tY2RjS0FncEYzOWg5SG1xWEs4elIxanhmcEFRcW5XcnpCX0xyVHpiem9IaFZnZ3J6U1JWLVVoTW5lXzltQVRBcHhzRUpIbjd6SEY3ZnUxLWg2dnRuOFJiQzB5cFdJc1pLanI5b3hqaXM5Y3FCTTFEWVJUcWM?oc=5",
+      "published_at": "Tue, 01 Apr 2025 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "ed927b130da741d27809",
       "title": "K-pop group P1Harmony talks about touring Hong Kong, self-care routines, and growth - Lifestyle Asia Hong Kong",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPck8tX3FONGhCbGVnZUhkRlZHMkZ2QnBObVdON0VDX01qTElzNzVYejFsbEtrYS1rS1ZydVgwZk9WZXlxQk1kOFJiSjRVdlE5MWtHMThxSDRHVlMtUUEtVW5jbVFJZXRfRFJxb0hEYUhZb3ktRzhWWHV4UnBBWEwzTVpaNk5Uc24xZlpNX3loN3MyNERBZGRIc2NQMHdaamYta3VsWmRzVQ?oc=5",
@@ -6186,6 +6278,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "8e7b9cb921a52c6088d1",
+      "title": "You still have time to save up, Filipino EXO-L!\n \nPULP Live World dropped the ticket prices for K-pop duo EXO-KASE's upcoming fan concert at the Araneta Coliseum on March 21, 2027.\n\nRead more in the comments. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM0I3MGoxN1ZTQUVkRXhTX1I3LWVBdFdmRTB4M25Kd0hNQXNJS2M4RklJVnQ3VEhMWUdCX2pKR2NCU01MQmE0c3Nab003WWtsX0o4V0RWUlZlOVZqTjVpX1lpU1pHTjBQZDVTX3AxelRKWFh4QjN3R1ZESmpHVERpR2hxWWNpcWlaaEp0RTUxTGpvX3ZwTmMwZ25uWklrYnVvV3lzSzh3ZWtBN216ekdjWEo0R1FBUXZwemFWMENtVVllU20xb0c0SWFiSFNCbFFOTUYyV2hUcw?oc=5",
+      "published_at": "Thu, 17 Dec 2026 14:30:01 GMT",
+      "category": "tickets",
+      "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "47e7003fe85586e98b96",
       "title": "BOYNEXTDOOR Debuts World Tour in Seoul with Intense Pledge - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRllQQTY3UDJQd1BhcDBkOUJBQU9qdlZvSGxPejR2bTFqbzVvVVJxS05FVHFhdC0ybWdweUxkY2M5SmhBdDlPLUc4MlppSEhoTlpIaC04MVRRcWlPWHNCd1JLdklnaktWVjg2RjVGZ1d3VE5HODZjdFZwYUU1LWRVX3BiWGh4RF96V3lQczN3?oc=5",
@@ -6430,6 +6536,20 @@
       "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "news.sbs.co.kr",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "ffd07cc7d36c8d6dea09",
+      "title": "K-pop's Stray Kids to take 'RUN IT' tour to North America and Europe in 2027 - AOL.ca",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvdXRxYVRhMUE3MVhyN21lbExBY3NINGRFSElrb1pRMElCTHBqakFMbk5ha0w0azZwMGdYQno5b19jTTQzeEZLeTdBYW1ZbWxlaEVnUWp5eENQdjJXU3gtdjZtTkZObHBvSEEwbmp5ejhtQQ?oc=5",
+      "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "AOL.ca",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7474,6 +7594,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "cc5188700d32cdaf003a",
+      "title": "T.O.P Announces Stops For Asia Fan Meeting Tour \"T.O.P PRE-STUDIO 2026\" - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTTRFUlJDTnNtUjFOVk01MnhtNkJvdk40NTVtbjBYSklWRXlCaU1fZTdMVXFGSE5NNmpJejIxaTFoVGd0dG9Vemd3NnFpejhlU2tXOGNma0p4QVJYci03Z05ORkcyRk9qVnZ6SnRacnpLb3dNRFBzZU1yQldqN0d0aXViTzZfQlRFTnVielRmYXNCWW5JeVRsYzZXbWJidC1ES3ZyWU1jaDBhWjlSaDROZQ?oc=5",
+      "published_at": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "ee97552dfc65f386be3c",
       "title": "These K-pop concerts will take place in Europe in 2025! - Nolae",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnFzOE1HWjlLVnI4R2tpMi1sUloxWHUwZHFja2dxeEpSUW1JbmVjX0xnZlpmRWRyc0tVWlYwXzJuZEVhckdkQUhac1ctLXU3c0tOc2lRbVBPYzViV0FaMnZKTFVyUkN0NldwSG1Sd1pXNzhoX3Q2TUcxYl9vTFQybzRUUVVQNS1RaGc?oc=5",
@@ -8446,6 +8580,20 @@
       "published_at": "Sun, 10 May 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Facebook",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "6e94c5961832d3d8ccdd",
+      "title": "Soojin’s Fan Meeting “Meet You” In Shanghai Canceled - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeklYalltSG1EdUZ6MFF6NmdIT05pWnpxV3hYeUFJRFk2ZkRHY25Xek9mZkZGck1Qd2tTcHJOR1FENDJSMFR3SWdPaVgtUGQtS1poSENyX1F4TUg1OERNOF9YTTBhZkxSemZzTmFJR3VHd1RKZzg2dUdmelYwcUx6MVBvXzBIb3pIREk0VC0tUlZBT2FBbUE?oc=5",
+      "published_at": "Sun, 09 Nov 2025 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -10778,6 +10926,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "54cec15818c850fe79dc",
+      "title": "Kim Se Jeong Announces Stops For 2026 Fan Concert Tour \"Tenth Letter\" - Soompi",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQTY4ZXdFNndyelc0OUVhMkQ0azBFb29lU1lnZUlHX0ZXbmQxbzl0Wmwtb3k5VmhqWXFpUndUNXp4NnZPLVBtc1FfU05xVXhmTVJPLUhqcFp6dklhM2lJYXdZOTlXMVh5ZkJtLV9XekZieG1xS3RWSXZ4bi1hemwyRUVQa0FaRlV2aEtHMmRWWk9jMTE4ZlZMczQ2M0huMlVOV2dLSGt4WUlUeTUyd2c?oc=5",
+      "published_at": "Mon, 24 Nov 2025 08:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "Soompi",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "f2b1c3c6fb01d636128b",
       "title": "Boynextdoor announces encore concert in South Korea and Japan over summer - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb3VLdFVVY3VEZTJhalBPVXM3NFdlUmZBMUxDbnZ3M1JsN1IwaXRCdVZLZzlkY1JCMVZIcWZMNE93STBORVlMZ29PQ0JxZDJDMGFNVFp0MFJmOUViZnUxMnhET0EtZDhFZmdLYld0a0NTdmJtOXY5ZTNGRTZXaWlKbDBib1FQLVBJ0gGcAUFVX3lxTE9QVDY4U2NyQ21KdnZtYXRyM3hlNW9XcUFQNGVoeEx5am9GWDE1X1ZOTUpwMDJwNmV5V2hXc0dWU09wQ0xSUE14UURTQU9pRzhMUzVfc2FYYW54Rm9kNkJadWpwdHpxeVNCSnFSNmVJOTJxcnFmbTBWNzFvWk9HMjBvRDN6aTIyaW9RMzM5ckZIbnBGR1gwRXUwWm8tcQ?oc=5",
@@ -10924,6 +11086,20 @@
       "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "BroadwayWorld",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "b1d9754e23fba3630fb6",
+      "title": "PTV. . #PTVNewsTonight | IU set to return to PH for two-night concert in January 2027 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUY0V3dQMUhaTFdnQ1BPRE5PS0FJT1NnRXNTYmdzYkphUFRlMkZIcW80Q2RYZmxydGlvRTlXMGRKMGlBWUNMcWFVcEhCZjNxc08yYnpmTkoyNDJtRzZuTXNiUGhVQXlTN3V6cE03b3hDN2IxUkppeVNkbjUtQ29IeFQ2Qjk4NTN6VmVIbU10bXBvOXVkQmFTN1phRmNDSHZvQ1NwUThyYk1HaFYxWjVEWjhpRjUtamRzZHl4N0MzdzJxb0ctajBHVkpKdw?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12484,250 +12660,78 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "fb1473215b13027115be",
-      "title": "INFINITE announce fan meeting tour 'Infinite Rally V' for 16th anniversary - allkpop",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEI1Snh2TlZRdXlmTmhWN2V4UHN6ZXBTQlZJQTZoQWdRbHRYaWZOTlM5U3Roa3ZzQlFjUVlCc1FMbjZiSmNKQ2VMVFEwQ2U5ZlBoZjkxU004c293dGRIeXdNOG5nUDlwQ3pJdF9SNFhXazd4YU1Mdi1xTDUxcWVlcGVOX0R2OEFTWndoaWF0cTZJbTdpNUs0UFg3LTdzZ1dzM2NpRUs4RGxiTDVjOWdqVkpB?oc=5",
-      "published_at": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "allkpop",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "7fac8455bca37f95eef9",
-      "title": "'Goblin' cast reunites for nostalgic 10th anniversary trip - The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWtYeFBlWFZaYTBDdjBJTVpRcnlqY01pYmd1TzQ2OE45RVRpR1lvYjk5Ql81N2dHSUVPYUZpZ2t6RVJEQjQ5TFpfc2MwSU9IMEhpQTNPcDVHbjMtZnVfR2liTnZZZ0EtV0h6Y0haTzdyVXlmclhBT1FzNHl5UWdrMDlKcjlZamFTTnJDZFI0TVJyVE1fVHNrMGowdjBwd1VMUnM0NkFwRVdscHlqMDhVd1ZONVd0MnRzeFl4Zkh30gHDAUFVX3lxTE5FYmZWQ182dllLc2JhWlpTdUd0UU1xTGtUaUk0eTNvQjZ4U1A5R0lnZXBqdW5BVEhOZmFJbEI1cnhEZDd1V082Vnd5TUZFOXQ1OFBZdG1Ia2p2elJmNEk3UVRDbk5wUEY4UHZHcmlVcVUxVXE5TWZMQWRsMW1zay1mU1doRGE2ejQzNDF1elBKelgwS2kzdlE5c0RnZ2RRbE1LYnhjb0ZHeEw5Q2tWZ3hMSUp1b1NtZ3o0NXpSNlhreDJGYw?oc=5",
-      "published_at": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "The Korea Times",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "457aaa12de8c36652fbc",
-      "title": "K-Pop Star Keeho of P1Harmony Asked Fans to Take Photos of Him in Milan - PopCrush",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ELWtNZ0JiNDVvSl9CbmZQelNSZEZ1ZFFIMjlHdmF3VmRHdFJJQ1p1ZDBJUDhuS0gxVVRXZTY3em9OMmlxMXMzQTdzbDZiSUhFb1ZLekN0dGlicFFJS0daUEc5OHg?oc=5",
-      "published_at": "Mon, 06 Jan 2025 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "PopCrush",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "7716eef403c34eb1fc9d",
-      "title": "Global Superstars MONSTA X Announce North American Dates on WORLD TOUR [THE X : NEXUS] - Live Nation Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHZPQ1dxWVRiZWhhRHhZWVE5TzlzTFBlM01RbVFBZVdSSWZrTVlJdWdYWHRlV01OT1NzUXdKcGpydk1yUmRMeFlSeUpMWUY0SzUwalRnS3BJcjdGcmdHU2ZsOS1tYWhPejBtaUstdHcwZG9LSXVfdkdCWFAyZHE0c0FUX0tNWHk1U3l2eS1LT19ZSks4aTYwRHFpQXlMdVFWSk1SN1p5aHRCbTBVbXl0OWU3NXp5akxVWlQxTzZ6bE5yN0NzbVRz?oc=5",
-      "published_at": "Mon, 06 Apr 2026 07:00:00 GMT",
-      "category": "promoter",
-      "source_name": "Live Nation Newsroom",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "d73c97a9302de9a08f58",
-      "title": "SEVENTEEN Announces Full-Group Contract Renewal at World Tour Finale - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHRqVVRQZUVjandnRmh5Mno3U0VCenY5S2hsNnU3aEhzMEl6OXVmR1FMdFFvY2xuNjlTQ3RKYnZaVFUzQi1GdGs2S3hYdG9USUt6UDdwU01lRnUtdjV2cVZ4MnV6eDd2ZlptdG1qV0hhVTJQTUlsdWhzRE5fQktOSzVVam5jX2t3LUxfVUdR?oc=5",
-      "published_at": "Mon, 06 Apr 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "조선일보",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "45103a33a36528476ffa",
-      "title": "Watch your favorite K-pop boy group VR-style on a budget - GMA Network",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFE4aDN3VVFtb0tvQXppM054a2NFcURFcHU2bGhaRFkxSXh1S2d1NFBtVnpqU3NsQk8xQy1yWWl4cFNPWDh1QTIyRERINk15d1dsM0Fqd0VsbFZUeUNHS0czbC16MHl0VU5hNVoyeFlxS3hveFRxRXIxdmwyUjROMTMzOG1TUWcxem1KSy1TbzVSd05HX1d4STdtWERXR2o0cVl3RTJlZm9kZU0zSVJ4Zg?oc=5",
-      "published_at": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "GMA Network",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "4c6c11460081b5503fd6",
-      "title": "These K-Pop concerts will take place in Europe in 2026! - Nolae",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXlnb1JEdlRhTmFqLWd0Zk80X0MyUnlFZy1GM2lfWlozMi1UNHlsT3lKbmZuLUZoZE51V19OSUhtNnJJLWNlUlc5Ym14dTZ2ZUFrcmRZbFp6ZDlkaEExTzh0U3lsUUdPSDZYWVhCQWZMX1h0MU9YTmZibEhoYXllY01nTmJKOHdUVlE?oc=5",
-      "published_at": "Mon, 05 Jan 2026 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Nolae",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "0a2a76aec167eca5218d",
-      "title": "BTS to release a new album, go on a world tour this 2026 - GMA Network",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWpSS2U3VTJlMFQ0alZIcHY5bG1LT2ZvZ2lMZUx4dlk2aTZYODRtTEQyN3FVWVdXWktiZUlhRUprbGJCclJmSzBfOFlLZUxsdkhGYTlUcHNERWlfa1NaLUtHV2N3QWlXNkhKdUN3UlBENU56akRDRjVkbndPYXRDajQxcHE3YUtvdkpMS1BVVDdKSGxRQjF0ZGNneHN5RDBrekFsQnhublNaOTJmako0?oc=5",
-      "published_at": "Mon, 05 Jan 2026 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "GMA Network",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "92d73219b620662e656b",
-      "title": "South Korean Actor Lee Je-hoon Is Headed To Bangkok This September For A Fan Meet - Travel and Leisure Asia",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZkFxWUwtbGRPMFZaTDQwM0xhZlZYWWdEeGk0eXZickY0X1lpNVU5NW1xN1RIcmwxcUl1bjZuUGpBbEZxdEo2TjhjNFduQnZiUG9tNmFhaUc5LTJsVmMwZHJXdW91LU1CSUExYk9Pb1Nfa0FDYXVzUFlYSUF2WjVQWWRMMmZBbkox0gGOAUFVX3lxTE54dU9HTmpjNV9uR29jdFQ0V18wS05XUHpaaVRPSHY5b3VST1pIRFh1eHpxQ1gtZVo4eDU3ekw2YmI5c2VFLWdnV21JMmRRVmVILTd1WWIybWtLUVI5NGJqSnhqVGFQUExoUlFhNjNpQnlOeVRJcjNJMkMxQ3YwRy1rbzhvSU03MVQ0Z3paakE?oc=5",
-      "published_at": "Mon, 05 Aug 2024 07:00:00 GMT",
-      "category": "fan-meeting",
-      "source_name": "Travel and Leisure Asia",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "3cefb46e21e7a8193bbf",
-      "title": "TICKET SECURED CUTIE🤞 Dunkin' revealed on Tuesday the ticket prices for the upcoming K-pop boy group Enhypen's \"DES7INED ENHYPEN | DUNKIN' Fun Meet\" at the Araneta Coliseum on December 6, 2024. Prices start at P1,500 for general admission - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0h0RllMVno3a0RJTGFVb3dZWndabFVhWFdCdE1QVTlPd3RjSF9TRk40VlkxTG9EUml4YndoWC1WeTRvNUcyV05aa3JlUnF1OExHTmNjWE81Zzdydm9sZ2hMQU5raklzcHcxbFRncmFONFZOM29wTm9mX0U5MHgzN09iZWh3OU01ZFo2T1dWQTRWLUJENVd4WURONnp0TGdIXzBBUGd4bEUzWDJ0SUNBQ2I3UllVQlNzeW00ZGtvQ1dyOFdaZFRMZFk5UGhqRHZuaXRCTDdmeDlyYUk?oc=5",
-      "published_at": "Mon, 04 Nov 2024 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "129bf6c8a969265cd862",
-      "title": "[NOTICE] JAEHYUN FAN-CON TOUR - T - Weverse",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxdGgzaWZuWkxGX3VHbVRQWk5fSkp0TVdFU2Q5VWdxRzlOVXFJOHlPSno3XzhabWNZR1dMYkw5bF9OQzBnUnlyR0VnME5HY3M?oc=5",
-      "published_at": "Mon, 04 May 2026 08:21:29 GMT",
-      "category": "artist-watch",
-      "source_name": "Weverse",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "237bf9c5f7db59cc08e7",
-      "title": "IPON TIME ULIT, ENGENES! K-pop boy group ENHYPEN will hold a fan meeting on May 28 at the Mall of Asia Arena. Ticket details have yet to be announced. The group recently visited the Philippines for their \"FATE\" tour on February 3, becoming the first act t - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcVpBOWxSQUZBLVROenhZSExFZy1fOGp6RnhnVUE4YmdpNEFnb2N2MHI5Nk1ndFZIdjN2Q0JVcDh2UDFiekZrNGhWbFhDQXBpNzJOaDN4V0lrT09zWTA0WDc1ZDd1OGVLd3ZIb0ZjQkZCMFdOWm50bTZBMHNZZU4zTWtSMHdiR3c1YVJsV2F5MF9tdW9fTXVBZjkzU05JbHhuRkI4UzFYazlVaE1pSXFSWnlSQ09fMmhTc1owaFBPSzZZa2E0SW1YZ0Q5c1ljRzVKWU00TjN3Z2RJUQ?oc=5",
-      "published_at": "Mon, 04 Mar 2024 08:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "a60cb809487885c9a5d0",
-      "title": "South Korean actor Lee Do-hyun melted hearts as he met his Filipino fans for the first time at the “RE▶ DO HYUN” fan meeting at the EMV Convention Center in Quezon City on August 2. The final stop of his post-military Asian fan meeting tour was filled with m - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFRwNEVkMDNXa3RjUkUxZXVMdGJOVmNvOWtycFJPa19BNVJnM04tcl8wVDVGUm8yRXZKMmhWNXBvaUl2YVA0cFNoLTMyb3hnQVpoM3h1UXVlWEpuam0zdVdjX2xINWdPQXUwTGIwTWY1YmdMa2dHV3pfaHRCT2JybTZabnluNnVKcl9WejVSQmNVeUhpZWp3aEJ1Q1ZCNUxpcVI2bFVPTXYxazNDcTRibkxoRGEwUWxfT2tPU25uYkxIVGRFVmg5Y2E3ZXZ1R2hLdlNtSDFfaw?oc=5",
-      "published_at": "Mon, 04 Aug 2025 07:00:00 GMT",
-      "category": "fan-meeting",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1343.67,
-      "date": "2026-12-16",
+      "rate": 1348.98,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     },
     "JPY": {
       "rate": 8.2957,
       "date": "2026-12-16",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-16T18:54:51.707321+00:00",
+      "stale": true
     },
     "TWD": {
-      "rate": 40.587,
-      "date": "2026-12-16",
+      "rate": 40.763,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     },
     "THB": {
-      "rate": 39.551,
-      "date": "2026-12-16",
+      "rate": 39.668,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     },
     "HKD": {
-      "rate": 171.41,
-      "date": "2026-12-16",
+      "rate": 172.08,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     },
     "EUR": {
-      "rate": 1443.71,
-      "date": "2026-12-16",
+      "rate": 1445.18,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     },
     "PHP": {
-      "rate": 20.988,
-      "date": "2026-12-16",
+      "rate": 21.05,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     },
     "SGD": {
-      "rate": 1033.15,
-      "date": "2026-12-16",
+      "rate": 1035.77,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     },
     "CNY": {
-      "rate": 200.67,
-      "date": "2026-12-16",
+      "rate": 201.24,
+      "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
-    "rss_feeds_total": 21,
-    "fx_pairs_succeeded": 9
+    "rss_feeds_succeeded": 14,
+    "rss_feeds_total": 15,
+    "fx_pairs_succeeded": 8
   },
-  "errors": []
+  "errors": [
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "fx-JPY",
+      "error": "The read operation timed out"
+    }
+  ]
 }
