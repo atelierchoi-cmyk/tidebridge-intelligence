@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:04:37.399647+00:00",
+  "updated_at": "2026-12-18T15:02:20.333105+00:00",
   "source": "Google News RSS public discovery only",
   "scope": "S/A/B daily; C Monday UTC; D roster monitoring separately. Headlines are discovery only.",
   "verification_policy": "Headlines are unverified. No release dates, capacities, ticket prices, or rights are invented.",
@@ -8,15 +8,15 @@
   "catalog_ip_count": 132,
   "excluded_low_evidence_count": 90,
   "selection_policy": "SAB_DAILY_C_WEEKLY_D_ROSTER_ONLY",
-  "success_count": 42,
-  "failed_count": 0,
+  "success_count": 0,
+  "failed_count": 42,
   "artists": {
     "이제훈": {
       "category": "ACTOR",
       "agency": "컴퍼니온",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 2,
       "signals": [
         {
@@ -412,14 +412,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "LEE DONG WOOK": {
       "category": "ACTOR",
       "agency": "KINGKONG by STARSHIP",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -503,14 +504,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "BYEON WOO SEOK": {
       "category": "ACTOR",
       "agency": "VARO Entertainment",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -750,14 +752,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "이준혁": {
       "category": "ACTOR",
       "agency": "에이스팩토리",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 2,
       "signals": [
         {
@@ -1153,14 +1156,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "PARK SEO JOON": {
       "category": "ACTOR",
       "agency": "Awesome ENT",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -1192,14 +1196,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "서인국": {
       "category": "ACTOR",
       "agency": "스토리제이컴퍼니",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -1595,14 +1600,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "IVE": {
       "category": "GIRL_GROUP",
       "agency": "Starship Entertainment",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -1998,14 +2004,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "JISOO": {
       "category": "SOLO_FEMALE",
       "agency": "BLISSOO",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -2401,14 +2408,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "황인엽": {
       "category": "ACTOR",
       "agency": "키이스트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 2,
       "signals": [
         {
@@ -2804,14 +2812,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "소지섭": {
       "category": "ACTOR",
       "agency": "피프티원케이",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -3207,14 +3216,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "현빈": {
       "category": "ACTOR",
       "agency": "VAST엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -3610,14 +3620,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "P1Harmony": {
       "category": "BOY_GROUP",
       "agency": "FNC Entertainment",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 2,
       "signals": [
         {
@@ -4013,14 +4024,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "최진혁": {
       "category": "ACTOR",
       "agency": "애닉이엔티",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -4416,14 +4428,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "안보현": {
       "category": "ACTOR",
       "agency": "에이엠엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -4819,14 +4832,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "박성훈": {
       "category": "ACTOR",
       "agency": "BH엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -5222,14 +5236,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "김재영": {
       "category": "ACTOR",
       "agency": "매니지먼트S",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -5625,14 +5640,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "양세종": {
       "category": "ACTOR",
       "agency": "자이언 엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -6028,14 +6044,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "고경표": {
       "category": "ACTOR",
       "agency": "씨엘엔컴퍼니",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -6431,14 +6448,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "우도환": {
       "category": "ACTOR",
       "agency": "블리츠웨이스튜디오",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 2,
       "signals": [
         {
@@ -6834,14 +6852,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "주지훈": {
       "category": "ACTOR",
       "agency": "블리츠웨이엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -7237,14 +7256,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "공명": {
       "category": "ACTOR",
       "agency": "사람엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -7640,14 +7660,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "배인혁": {
       "category": "ACTOR",
       "agency": "YY엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -8043,14 +8064,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "채종협": {
       "category": "ACTOR",
       "agency": "블리츠웨이엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -8446,14 +8468,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "임시완": {
       "category": "ACTOR",
       "agency": "THEBLACKLABEL",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -8849,14 +8872,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "차우민": {
       "category": "ACTOR",
       "agency": "저스트 엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -9252,14 +9276,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "주종혁": {
       "category": "ACTOR",
       "agency": "BH엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -9642,14 +9667,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "윤계상": {
       "category": "ACTOR",
       "agency": "저스트엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -10045,14 +10071,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "위하준": {
       "category": "ACTOR",
       "agency": "엠에스팀엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -10448,14 +10475,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "조인성": {
       "category": "ACTOR",
       "agency": "베이스캠프 컴퍼니",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -10851,14 +10879,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "강하늘": {
       "category": "ACTOR",
       "agency": "티에이치컴퍼니",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -11254,14 +11283,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "최수영": {
       "category": "ACTOR",
       "agency": "사람엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -11657,14 +11687,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "김혜윤": {
       "category": "ACTOR",
       "agency": "아티스트컴퍼니",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 2,
       "signals": [
         {
@@ -12060,14 +12091,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "박은빈": {
       "category": "ACTOR",
       "agency": "나무엑터스",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -12463,14 +12495,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "박보영": {
       "category": "ACTOR",
       "agency": "BH엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -12866,14 +12899,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "손예진": {
       "category": "ACTOR",
       "agency": "엠에스팀 엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -13269,14 +13303,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "박신혜": {
       "category": "ACTOR",
       "agency": "솔트엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -13672,14 +13707,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "지창욱": {
       "category": "ACTOR",
       "agency": "스프링 컴퍼니",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 1,
       "signals": [
         {
@@ -14075,14 +14111,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "수지": {
       "category": "ACTOR",
       "agency": "매니지먼트 숲",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 8,
       "signals": [
         {
@@ -14478,14 +14515,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "김태리": {
       "category": "ACTOR",
       "agency": "매니지먼트 MMM",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -14881,14 +14919,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "신예은": {
       "category": "ACTOR",
       "agency": "JYP 엔터테인먼트 / 앤피오엔터테인먼트",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -15284,14 +15323,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "이성경": {
       "category": "ACTOR",
       "agency": "판타지오",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 2,
       "signals": [
         {
@@ -15687,14 +15727,15 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "김윤식": {
       "category": "ACTOR",
       "agency": "애닉이엔티",
-      "last_checked_at": "2026-12-17T15:04:37.399647+00:00",
+      "last_checked_at": "2026-12-18T15:02:20.333105+00:00",
       "last_success_at": "2026-12-17T15:04:37.399647+00:00",
-      "fetch_status": "SUCCESS",
+      "fetch_status": "FAILED",
       "new_signals_this_run": 0,
       "signals": [
         {
@@ -16090,7 +16131,8 @@
       ],
       "coverage": "GOOGLE_NEWS_RSS_30_DAY_QUERY",
       "release_status": "UNVERIFIED",
-      "rights_status": "UNKNOWN"
+      "rights_status": "UNKNOWN",
+      "last_error": "HTTP Error 503: Service Unavailable"
     },
     "ENHYPEN": {
       "category": "BOY_GROUP",

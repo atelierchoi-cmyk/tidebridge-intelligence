@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T15:03:13.545107+00:00",
+  "updated_at": "2026-12-18T14:58:53.587513+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,18 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "손예진",
-    "최수영",
-    "박신혜",
-    "김혜윤",
-    "박은빈",
-    "신예은",
-    "이성경",
-    "김태리",
-    "수지",
-    "김윤식"
+    "P1Harmony",
+    "IVE",
+    "JISOO",
+    "LEE DONG WOOK",
+    "BYEON WOO SEOK",
+    "PARK SEO JOON",
+    "서인국",
+    "이준혁",
+    "황인엽",
+    "소지섭",
+    "이제훈",
+    "현빈",
+    "박성훈",
+    "우도환",
+    "안보현",
+    "최진혁"
   ],
-  "watch_batch": 2,
+  "watch_batch": 0,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -12664,73 +12670,163 @@
   ],
   "fx": {
     "USD": {
-      "rate": 1348.98,
-      "date": "2026-12-17",
+      "rate": 1345.55,
+      "date": "2026-12-18",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
     },
     "JPY": {
-      "rate": 8.2957,
-      "date": "2026-12-16",
+      "rate": 8.3217,
+      "date": "2026-12-18",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-16T18:54:51.707321+00:00",
-      "stale": true
+      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
     },
     "TWD": {
       "rate": 40.763,
       "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00",
+      "stale": true
     },
     "THB": {
-      "rate": 39.668,
-      "date": "2026-12-17",
+      "rate": 39.476,
+      "date": "2026-12-18",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
     },
     "HKD": {
-      "rate": 172.08,
-      "date": "2026-12-17",
+      "rate": 171.64,
+      "date": "2026-12-18",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
     },
     "EUR": {
       "rate": 1445.18,
       "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00",
+      "stale": true
     },
     "PHP": {
       "rate": 21.05,
       "date": "2026-12-17",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-17T15:03:13.545107+00:00",
+      "stale": true
     },
     "SGD": {
-      "rate": 1035.77,
-      "date": "2026-12-17",
+      "rate": 1033.51,
+      "date": "2026-12-18",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
     },
     "CNY": {
-      "rate": 201.24,
-      "date": "2026-12-17",
+      "rate": 200.79,
+      "date": "2026-12-18",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00"
+      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 14,
-    "rss_feeds_total": 15,
-    "fx_pairs_succeeded": 8
+    "rss_feeds_succeeded": 0,
+    "rss_feeds_total": 21,
+    "fx_pairs_succeeded": 6
   },
   "errors": [
+    {
+      "feed": "world-tour",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "fan-meeting",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "tickets",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "promoter",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "rights-signal",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
     {
       "feed": "artist-watch",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "feed": "fx-JPY",
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "fx-TWD",
+      "error": "The read operation timed out"
+    },
+    {
+      "feed": "fx-EUR",
+      "error": "The read operation timed out"
+    },
+    {
+      "feed": "fx-PHP",
       "error": "The read operation timed out"
     }
   ]
