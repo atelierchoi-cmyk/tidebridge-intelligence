@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T14:58:53.587513+00:00",
+  "updated_at": "2026-12-19T14:06:44.960456+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "김재영",
+    "고경표",
+    "임시완",
+    "양세종",
+    "배인혁",
+    "공명",
+    "주지훈",
+    "채종협",
+    "차우민",
+    "윤계상",
+    "위하준",
+    "주종혁",
+    "지창욱",
+    "조인성",
+    "강하늘",
+    "박보영"
   ],
-  "watch_batch": 0,
+  "watch_batch": 1,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -228,6 +228,20 @@
       "published_at": "Wed, 29 Jul 2026 07:00:00 GMT",
       "category": "promoter",
       "source_name": "The Straits Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "3305a454224072984b7e",
+      "title": "K-pop powerhouse BTS say they will not submit music for 2027 Grammys - KSL",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOampmbzQzeGhWVFVwMmhBaFdESVQySGhHa0NWUEhheUdhMVFsSENBbVFzTzlkcUM2QWZsdEdlMk9nUGgtaTFNa2RuT01zdzUxem5WeVQ5dTZPdXR4ZTJIUXY0TGhUYkgyOENhQ0hvUGU5bXBmWU02STJiWXZFMzBjR0t4VHE2U1NxUzU3SU1kdXVnR1E5NmJLX3IxdTh4VWJKZjM5LS1ZUlQ?oc=5",
+      "published_at": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "KSL",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -1614,6 +1628,20 @@
       "published_at": "Wed, 12 Aug 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "New York Post",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "49951102a570bf9e87cf",
+      "title": "South Korean actor Kim Min-gue is coming to the Philippines for his first solo fan meeting on Friday, April 14 at the New Frontier Theater! \n\nAside from Business Proposal, he also starred in Snowdrop and The Heavenly Idol. Which of his K-Drama character is your favorite? rappler.com/topic/korean-actors/ - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkxvYkxFd0JscU1BUURfWkpiSVZWcXhOd0JxTlgwSm1GR2J1WGZvVTRMVF80NktWVWxsSlo4ODZfS3VvV3N0YUl3eTdvX3lvYktiSjdJMkxXMThLUmZwdlF0ZjdqLUYzaWVtRmxpbnUxb081TTdGdUxGcXlJcmhWUE9NU3JVX1k0STh1d2dpVmMteXcxS0tLNzIwbnFQSWYxRHFXWk1LMXc0YVRjX0tBSXNCeW9BbldzdVMtd1kxS0NqcWRZV2wyN0JRMXFSSGQzSWxpTlhDTUdOZw?oc=5",
+      "published_at": "Wed, 12 Apr 2023 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -4702,6 +4730,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "074dcfef93728ef33956",
+      "title": "'Taxi Driver' star Lee Je Hoon to visit Manila - Philstar.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemZJOFl5Z1lvanBReTRZa0VaMzZFUDdXVHZTMkF0UU5Gbjhhckp0Z2RMZFMyVEVtbVQyNFMyVWhCNTRQaVVraTl3WmtBdXZXZUlMSDBLLXc2NmpQWUJlXzg4T1l2VGxGckZLUnBHZzNyQzQ5ZEQtNmtlNUxhT0ZjdkNadUJwMmRlM3JreHlwQ1lRTGhWWTRMNmVsakFKTG8wTDdidk1QZ1VRV0UxbWlqZg?oc=5",
+      "published_at": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "category": "fan-meeting",
+      "source_name": "Philstar.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "6a3a3b0ca8161e94204b",
       "title": "Super Junior To Perform In Kuala Lumpur For Their 20th Anniversary Concert; More Details Here - Travel and Leisure Asia",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeHJMYkdGOFFSLVgzZ3E1X2F5WTRDWGdYdllaeWdXRldwNENwakJCNDNzZ2pYNXRXR2xoUk5HeWxGa1Iya1hIVVlhT0hOX2VqTjZpbXFEQ0oyZDVUVDh1cVFTVDRzTWFnbzJHS2JqcWo2YVhFVkFlNWN1SF81RWJwX0VWRjgzeVZqY2NBYWdOd1lSS1ZqTXNfQ3hfMmw4YVFLcjlWM1NvdlQxZ9IBrwFBVV95cUxOUnJfWDB5QVhjVFVfVktWVmpzdmpORGExOGtsTW9YV1VJazR1eUF6ellaT1lSZ0ZRMEx1T0Q2NUNVdkk2SGdLVmxLcmtZZURLZ0tTc21Rb0w2cUI2a0J2VjZjcGJyRmlTVEljaWFRQjM2bVBxa2RLN05mbk9KcFFwdUFwUWFYMG55TlF3YUR5Y21kUTFLTEt1enhKVFF4ZHlObEgxN3RDcHM1N3U5dExJ?oc=5",
@@ -6284,6 +6326,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "10ffa321f74a8d9c8ebf",
+      "title": "BIGBANG Inglewood tickets on sale at SoFi Stadium - TicketNews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWno2Z0FrR1dWbWNYTFBTTUN3NkZUS01WeE9lZDFDQzZKcG9McTU4NkY2bzQ5cnpvTjNnb1oyYVAyY0VNaUltbERZV1dXaUlsZXM5cWRvdVctVkJ1YjdEOVhSTXZ4b3ZDMFo2MjljTGluWWlqVzlYcnZoMUFRZlpoNWNuTGYtQUZXOWJZT1RR?oc=5",
+      "published_at": "Thu, 17 Dec 2026 17:24:06 GMT",
+      "category": "tickets",
+      "source_name": "TicketNews",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "8e7b9cb921a52c6088d1",
       "title": "You still have time to save up, Filipino EXO-L!\n \nPULP Live World dropped the ticket prices for K-pop duo EXO-KASE's upcoming fan concert at the Araneta Coliseum on March 21, 2027.\n\nRead more in the comments. - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM0I3MGoxN1ZTQUVkRXhTX1I3LWVBdFdmRTB4M25Kd0hNQXNJS2M4RklJVnQ3VEhMWUdCX2pKR2NCU01MQmE0c3Nab003WWtsX0o4V0RWUlZlOVZqTjVpX1lpU1pHTjBQZDVTX3AxelRKWFh4QjN3R1ZESmpHVERpR2hxWWNpcWlaaEp0RTUxTGpvX3ZwTmMwZ25uWklrYnVvV3lzSzh3ZWtBN216ekdjWEo0R1FBUXZwemFWMENtVVllU20xb0c0SWFiSFNCbFFOTUYyV2hUcw?oc=5",
@@ -6556,6 +6612,20 @@
       "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
       "category": "promoter",
       "source_name": "AOL.ca",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "b994fe975d2adc4983e3",
+      "title": "EXO Kai, Sehun to hold fancon in Manila on March 2027 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUzJfTU5EX2VGakFGOU0tUkRLN0lQNHVWaXlFQ0cxTDgxSXhQeDBzSnZmZTJDck1ZMXJ0WDFvaWpMWDU0MG5WVEUzOE9MNk5pRFZ0RVdGM1N4b1RPa1NQYW1Ea29GQ1lRNDN1U0xrd3pteDZtUjZUSFNmejVnZjVCVGttT01hWVQ4NXBRdjQwal9zOUNRektHMDZUeGY0ZjRlYkR4VE9mVU1GSFVON3c?oc=5",
+      "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Facebook",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12596,238 +12666,68 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "3a437509613d01aa5738",
-      "title": "K-drama Star Woo Do-Hwan To Meet Fans At Lancôme Singapore Pop-Up - Travel and Leisure Asia",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWxvdEdYRGUtM0NSOVN0N3RKSHhjdEhhYTdqa3FWX045Mk1WdWpsUUFTcGMyNU82VzRFSFpsZElzVWF1NDlLSkNab3ViTW1zbEtKamdSLV8wbE40RDJ1a2VscGJXRjlzd0s4VXZFQmU3RlJOaTVGR1lQckpiU3p6T3hYbU9lME9mdndMcF9DNFlMRTZhNnBweERjeXBlTUVnX0ww0gGoAUFVX3lxTE5Kemt2TXBuUDh1QV9FRUpPNmF2QjNkaGc4Y1hCZEtmQUxYWlFZbDAyaEdpWFpSSG44MGNkUl9NNTlEMkR5YTJoaElLaTh5c2QtOGJtb1Z4WnlGeXRQVXJYNWE0WWlYYUQ0YlN4MmhVYjk1NjBabmZfd3luRllpQl9NX3lyMWNxd2hlU1NJNGRjYl9STXpCbkwwSWhYekQzQk9fNmg2WkNuNQ?oc=5",
-      "published_at": "Mon, 07 Aug 2023 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Travel and Leisure Asia",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "7757f19714247fe60e5b",
-      "title": "FTISLAND’s Lee Hong Ki Explains Why He Would Never Publicly Date Again - Soompi",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTTVZeV9fLWxCX3dob19BY0hGelEzWGtFZzVIcGhqVmVWTVlVV0d1cWh6cGYyZFg3Q0hOdFJELV9pSnV3OU9QdVJmNFVyLVRxM3hoMUExMkZsdTVCbVlhTTNvRFZQZzFWZWFZT0t1Wmw1MnAwcWxPWDVWWlVUYUx1S2NQVTlycVZjU3JkdmNkdDFVRXBNRlhn?oc=5",
-      "published_at": "Mon, 07 Aug 2017 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Soompi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "162392f9d7cfe6412736",
-      "title": "WAY TO GO, SOOYA! 🩷🖤 Jisoo's heart is full after her first solo fan meet tour. The Blackpink member shared an Instagram Reel showing highlights of her Lights, Love, Action tour, which had its first stop at the Araneta Coliseum in Quezon City. Link to the article - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSnRGMUE2YWE5cE05OVZOSFc5a09vNTBYTW5ZdGRVMW5KaWlVd01CX1VSOGJ2R2JUS0ZxcGpLUENZdFlNeXRtZWgwYnE4R2RqN3Y4WUFEWFQ4OVExbFJuaUVDQ1FQRl9LUUZBTktGQmV1MHNDS01Pa281MnBvSjJQVl9qenp5dWZaTWVLRUtUd1lxQ2R6U0R4bjFTekZhcTFDcGxOOU1zdy1kNW5oWFdkV2JtcG5pbkZQRTgxVHBBa0ZhTHNmSV9nbGtXbkZRVjl2OUVn?oc=5",
-      "published_at": "Mon, 07 Apr 2025 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "26457858da0c5f5d89a0",
-      "title": "WAY TO GO, SOOYA! 🩷🖤\n\nJisoo's heart is full after her first solo fan meet tour.\n\nThe Blackpink member shared an Instagram Reel showing highlights of her Lights, Love, Action tour, which had its first stop at the Araneta Coliseum in Quezon City.\n\nLink to the article in the comments section. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSnRGMUE2YWE5cE05OVZOSFc5a09vNTBYTW5ZdGRVMW5KaWlVd01CX1VSOGJ2R2JUS0ZxcGpLUENZdFlNeXRtZWgwYnE4R2RqN3Y4WUFEWFQ4OVExbFJuaUVDQ1FQRl9LUUZBTktGQmV1MHNDS01Pa281MnBvSjJQVl9qenp5dWZaTWVLRUtUd1lxQ2R6U0R4bjFTekZhcTFDcGxOOU1zdy1kNW5oWFdkV2JtcG5pbkZQRTgxVHBBa0ZhTHNmSV9nbGtXbkZRVjl2OUVn?oc=5",
-      "published_at": "Mon, 07 Apr 2025 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "94fee67b9a024cb021d4",
-      "title": "INFINITE Announces Stops For 2026 Fan Meeting Tour \"INFINITE Rally V\" - Soompi",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPenl5SXNYbDVWemlRejZBSHpTU0t5WjRfeFpERXFDQ2lPZkFkMTZjTHROZkNaUTBCSWdZVktsQTgxMzcwS3ZhQUFGVmNpMk9zbnBZZjlvMmNKQ1VJVjNxaW05TDRHZks3R0VhUzZGLW9TN3V2a1didXh4R0lCQXBxRjIwM0FUNmhKRXVtZTlZVWJmYk42cl9LT3RkZkRSQnNZakdpSE84bXJ6c09RLVE?oc=5",
-      "published_at": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Soompi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1345.55,
-      "date": "2026-12-18",
+      "rate": 1344.74,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "JPY": {
-      "rate": 8.3217,
-      "date": "2026-12-18",
+      "rate": 8.3182,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "TWD": {
-      "rate": 40.763,
-      "date": "2026-12-17",
+      "rate": 40.629,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00",
-      "stale": true
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "THB": {
-      "rate": 39.476,
-      "date": "2026-12-18",
+      "rate": 39.393,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "HKD": {
-      "rate": 171.64,
-      "date": "2026-12-18",
+      "rate": 171.53,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "EUR": {
-      "rate": 1445.18,
-      "date": "2026-12-17",
+      "rate": 1440.27,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00",
-      "stale": true
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "PHP": {
-      "rate": 21.05,
-      "date": "2026-12-17",
+      "rate": 20.966,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-17T15:03:13.545107+00:00",
-      "stale": true
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "SGD": {
-      "rate": 1033.51,
-      "date": "2026-12-18",
+      "rate": 1033.09,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     },
     "CNY": {
-      "rate": 200.79,
-      "date": "2026-12-18",
+      "rate": 200.67,
+      "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-18T14:58:53.587513+00:00"
+      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 0,
+    "rss_feeds_succeeded": 21,
     "rss_feeds_total": 21,
-    "fx_pairs_succeeded": 6
+    "fx_pairs_succeeded": 9
   },
-  "errors": [
-    {
-      "feed": "world-tour",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "fan-meeting",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "tickets",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "promoter",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "rights-signal",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "feed": "artist-watch",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "feed": "fx-TWD",
-      "error": "The read operation timed out"
-    },
-    {
-      "feed": "fx-EUR",
-      "error": "The read operation timed out"
-    },
-    {
-      "feed": "fx-PHP",
-      "error": "The read operation timed out"
-    }
-  ]
+  "errors": []
 }
