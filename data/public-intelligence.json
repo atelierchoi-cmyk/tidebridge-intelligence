@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T14:06:44.960456+00:00",
+  "updated_at": "2026-12-20T14:29:32.337712+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,18 @@
     "김윤식"
   ],
   "watched_today": [
-    "김재영",
-    "고경표",
-    "임시완",
-    "양세종",
-    "배인혁",
-    "공명",
-    "주지훈",
-    "채종협",
-    "차우민",
-    "윤계상",
-    "위하준",
-    "주종혁",
-    "지창욱",
-    "조인성",
-    "강하늘",
-    "박보영"
+    "손예진",
+    "최수영",
+    "박신혜",
+    "김혜윤",
+    "박은빈",
+    "신예은",
+    "이성경",
+    "김태리",
+    "수지",
+    "김윤식"
   ],
-  "watch_batch": 1,
+  "watch_batch": 2,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -1174,6 +1168,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "12da58ec0cd3e22323f9",
+      "title": "BABYMONSTER sells out world tour dates across Europe and Brazil - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkRXOHo4NlNOdzh2NU54SEtKa2E5WG5ZQkJfcTdNbFk2cnBTWEtLNlZlRG5sUWY5d2h3Rm5JaGlETkF2MHhBOEF6M2Q5REpJOHVZa2xfb2tSRG1jMjkxOVF6Zk9ZUGM2ZmxncVVyLVo5WFRjc1dDMWI5NUhfUTJJWUQtMVA5NnZnYVV2OUd6UldkN242LTFyVHd5a1JvWVR0QW5INnI5b2ctVmhZTVhQLUI2NzkyM3lYZlV5QTJB0gHDAUFVX3lxTE5TeUJoWVNhVGFJVW9kekFkV3dnRW1zY2VYWTM2VTBYX1ZhZEJmWXFJYTlVTmtsX2RoUnB1TGdub3hUblFpQ3VHUzJzVWROSFZEdU5TM25DMzloN2o4QnEyVk0tR1VVUUU2V0xxUWdPZzFhN1RVbjJYTTIteFVMdmJvOUppak1lQnhwamc4eElGM1FmbHNJWVRfQjNpd0stVHg0eUhIdWpiQXM1Zkh4YVFpMWw2alNyMVMzNTNDU0dyV1gybw?oc=5",
+      "published_at": "Wed, 16 Dec 2026 01:39:04 GMT",
+      "category": "rights-signal",
+      "source_name": "The Korea Times",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "271f1a8a49ba8187ebdb",
       "title": "“Waited Two Whole Years”: Global Star Paul Ahn Returns... First Schedule of the New Year Is a Fan Meeting - 매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kVG9DUGltbnFVa1VoVV9NWi1SRjNmOFhnaWIwLWY4YkJEUUp2R0d4THR4RVU4ems2RUUwSGViUDJtdG02d0hsNHhYeklacVBpNFRVLWtB?oc=5",
@@ -1656,6 +1664,20 @@
       "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
       "category": "promoter",
       "source_name": "Resonate Voices",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "26fdff4e720fff989726",
+      "title": "Stray Kids Expand RUN IT World Tour to 46 Shows With Stadium Dates in Los Angeles, London, Paris and Milan - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0JjN3JxZzctcEJzM1ZmM3RsckxRT0QxSl9Pc1NhREVDMHFuTmpiMFhUdVRBQ3N0X2NXUkJSVDE3OXVGVnNEblhSN0ROUUEzNHVIUjZPN2FtaG85NzJfOU5aQmM3TEc3clB6V2x2NFVxb0tDR18wS1BMZlpVcWNSWVNmS2JqMlc0dG9rbFM0UQ?oc=5",
+      "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "International Business Times Australia",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -3554,6 +3576,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "54ca4dbec3c27d07a685",
+      "title": "BTS world tour announcement sends Hybe share price to 4-year high, stock up by 9.5% as analysts raise target - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRmI4bVpXMzBqd2FzaFBuMkszZWYtNERpQldsY2szWUJtMDRhclo0ZEhJYWhjMDhiMzhRZkRKcUlzaGZWZi1jOEJDSER6N1pXWldWV29xY1VuOXNXYWthUUFETk1UNzN5Z1BjOXpuaGVEQW5CSWI0WHlOQXV6Q2p2NjZMRnozVWxaQjd3bjFGZVJ0MTlGZU5pX2pWX3lDUk1rMXAxR1drdVhyRHc1amVvMXJXTlcxQ0xZNlN5cVJZdmhCVnhWSm9aSlJkWTNFYnNXeGlpVTRNR0EyUTdIemg2ZEtLOTRzd05vOFdBdWFiXzM4aVlyd0RiVDloTlZiaVl4czJHbDgwUdIBjAJBVV95cUxQaHJfOHJqV2JUaUdCcy00WTlPYW05RUZNYjh5bFFvTmRDUDJXdEpYb2NnZlhmX3pUWDJBNmZZWklTQm15UzdlNVdDc21yaGtmMTFqbzN4MWs5cEVwaFQxc19hSjFGOURVTE9kNGhFRmRBYzlJR2xNekJEX2gxWnJ2YWlpWHlHSGdkVWVITk1nSHpjcVI2aDEyV3ZVMHl3YTUtLUdTWW1id05DR19kWW1FZVdYbjg0dkhOZk5WYm1wYUtneUczSUVWRFd2Tkp4WXliNkk4V0FaU2Z4ZEIxcnBMTnJvUkNma2dDeFhyMjluSVFXR3VKYmowT2ZWWmExLVNaMEpmYVVFY243VV9M?oc=5",
+      "published_at": "Tue, 20 Jan 2026 08:00:00 GMT",
+      "category": "rights-signal",
+      "source_name": "Livemint",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "c031672950829fd52122",
       "title": "CIX Completes First Debut Concert \"REBEL in SEOUL\" - hellokpop",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGZEtYUHpKUXRBSGNJSlhUM09aVlE4U05GMmVKWXk2enlDbUtVUDdLNzRVbDJkdllLb19tVTFwaE95b1htdHJXQ2p5SjJpUzZWcUd6dVYzWVRUOHBlRmE2a0FlSlMzZW9RVkJyOWkxc3Q?oc=5",
@@ -3756,6 +3792,20 @@
       "published_at": "Tue, 17 Dec 2024 05:14:18 GMT",
       "category": "artist-watch",
       "source_name": "Weverse",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "30882b60b85488945b25",
+      "title": "‘Dr. Romantic’ star Lee Sung-kyung announces 2023 Asia fan meeting tour - NME",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbDJJSjV2WXViTm9GTkxTdHptZmFTVUhiS1JEejhRelJkTmdGQTJtc3RYUERTQ2FnYjZRbTFnRUhjZk9kRl9ZS0QzX0o4dU93UUMyZ2w5ZElSMDZFNV9hV3ZmRWx6VEUwS0k5b1JIWS1iS2dzUGhwWlR6NVlDRlF6MHJSb2J2UDI5VmpMbGl4WE13VWs?oc=5",
+      "published_at": "Tue, 16 May 2023 07:00:00 GMT",
+      "category": "artist-watch",
+      "source_name": "NME",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -6634,6 +6684,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "bedbc54bf8cde6ae3307",
+      "title": "K-pop's Stray Kids to take 'RUN IT' tour to North America and Europe in 2027 - AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oNWhwenpwTlNJdXhpSlBVeUxXWkdqRkJTTnQ1aUpqZnBKUnJCQVhlMWMtcGZlcHREUUtOUXdVNzREblRuS0h4cHZkdy1xRDFtSkFBUWdjVFNZV0hXeXk4M0w1VGJYX2I3TTlSVjJCanhXVjc5OGc?oc=5",
+      "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "AOL.co.uk",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "636b79480d3dc7d0fe8b",
       "title": "Forestella Becomes First Korean Group to Headline Carnegie Hall's Main Stage, Confirms 8-City North American Tour - news.sbs.co.kr",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oOFg4STBWVDJBYzVZWmYyUWx5Ty05V2JHLUd1b1huNm4yV2dETEVJclprbWxWTHFoNmNNRWNJUVE0bkxVTTA0dnRYeHBiXzYycG5qNElVdWNYWm1tV05lNjZObTdRdk5EN2hCU1BqWTBORnhIVjRpMQ?oc=5",
@@ -8124,6 +8188,34 @@
       "published_at": "Sun, 20 Jul 2025 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Philstar.com",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "88455a7ca2bab951d0b4",
+      "title": "“RUN IT SEOUL SPECIAL” Kicks Off K-pop’s January 2027 Concert Surge in Seoul - hellokpop",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUdjMmJGMVRwV1NoX1NfNnpuSld3MFlwa3lBZTN1c29pV3h0N2RrZ3QxYzlLTVEwTm5XTjFqT2hLNVl2NHlfaVJsbTlIVVJXYzNfM0oyRGNILUhyUFI5NFZ4OHB3dlVSZ2NOS0Vxb0prb3JSQ1hVUWNPOHZucGdOOHJwTVVuMER5N1J2SjZjTFc3UXdJMHhYYVlRa3IyQ0R2RkNLalBHeHU?oc=5",
+      "published_at": "Sun, 20 Dec 2026 08:00:19 GMT",
+      "category": "world-tour",
+      "source_name": "hellokpop",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "917828f301b29ca0c903",
+      "title": "K-pop acts to fill Seoul's biggest venues as 2027 begins - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHl6WkdKV1ZQWFVBRnR6UXJpbXBZRDlFVURtOXAxdXk0bFRVR3FFU0kxLWdJNG5IV3FNeTBoUEpJNklGd2RoMllsWElfdl9qY216cEkyVVJDY0hscjlTTDlXWDZpMEE1S0ZmT0ZtaW51cnZrbXpiWmxFc1kwaVE3SHpVV0d2bVBnSm42b1dmdWdzcjdWNE5NcWRueFNiUFRIbDJQd1FoMmttWFFi0gGyAUFVX3lxTE9CWVZ3dVJGWU5RZGI2MHlmVGVwbEc0NVJqUFVTSUdLUk9kOVBSb0JYYXN5cUtXV05XOWtmamRPbG9peEV6RktORjRVRERMUEk4TzNnRUpsdlUwRlJHU2lXaTZRWDA1ZlNIWDhTak1fZnRoY2VqLWhaTjBjZXloRlVJMko1a0k1TFJpUDZWeDhST3FCamhDOUpOT2VVRDJzRjZLeHRrNDJPMjhsS3JKLXNFSWc?oc=5",
+      "published_at": "Sun, 20 Dec 2026 06:20:03 GMT",
+      "category": "world-tour",
+      "source_name": "The Korea Times",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -9678,6 +9770,20 @@
       "published_at": "Sat, 19 Jan 2019 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "hellokpop",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "682b1cd27e12c63a538f",
+      "title": "The 25 Most Popular K-pop Artists (According to Spotify) - The Metalverse",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWjhxV3o2ODNfMTlXVENhazJVeVJMaC14R0doYk53NEh4SzZhZUI0OS1RV3dfSENTbXB0R200RmVhcjFyZnNPbDN2b2JQdEM1V1hvWVVUZ29CRFJsQ3FDR01GU0lNT1E?oc=5",
+      "published_at": "Sat, 19 Dec 2026 17:34:06 GMT",
+      "category": "world-tour",
+      "source_name": "The Metalverse",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12554,179 +12660,67 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "40e710ce6332444060c4",
-      "title": "Byeon Woo Seok teases 'The Secret Library' fanmeet in Manila - Daily Tribune",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2VsRE5SQlZ4aE5nekVrWVo5d2hKTF9xWmtEZHllb3ptMGpOM09yM2lzMFVqSm1GTVlqbXdJWkRvSVpzOG13c0hXOWhNa1NubExpUXpkdWo4b1R5bEdSYlFtSWZtU3NfdGMxeE1CTjFfRzRFa0M3V3dWZUFWNUU2eXpRZ3R2UzlfU2xVS0t3dUF3VE8wMmVj?oc=5",
-      "published_at": "Mon, 08 Jun 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Daily Tribune",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "a5f501d555521490bcd4",
-      "title": "Le Sserafim to host 1st fan meet tour in Japan - The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZV05scW9FeXpqX0lTbGY1bkZTYlRkM0tPZGZwLUhXSlVFSjEtUkpoNWJKXy1DZHFYOG5wYUtGUnNiWmRUQzlEN1UxS25sQnFIeWhhODJn?oc=5",
-      "published_at": "Mon, 08 Apr 2024 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "The Korea Herald",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "d0ac9327852f60c5909b",
-      "title": "GONG YOO IS COMING TO MANILA! 🫰🏻\n\nKorean actor Gong Yoo is coming to Manila for his “The Long Take” fan meeting at the Araneta Coliseum on November 21, 2026.\n\nTicket prices range from P3,500 for gen ad to P12,500 for VIP A. \n\nHe is known for his roles in “Goblin,” “Train to Busan,” and “Coffee Prince.” (Facebook/PULP Live World) - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFNuUURObkxZcnFBRmFKd29jbXFLZ3JnQWQ3YlNzT1doRmNDQjFzYlg0YnU3QVVjeVpHSXl0aEg4cjJ2RG1YWHJKbDd0aDVadXlyUnl0VS1ZWDRBcFo0SDVIOFJHcVJEMi1GRDk1V042TUFSVGVvY3dzdlo3U0xZUTg4VmIxbGUyalJudmNkc2JTeGVSUmdFZ1Jhb0dKa2Zwd044QVNxNEtncXk2ZWU4M2h6cDA3WXRrNXpPODdrUmRFM1R3X0tLbUpqZk1GMFRRU0NZNEpweThRY2l3?oc=5",
-      "published_at": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "category": "fan-meeting",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "7ae9f524cbd3ad1b8374",
-      "title": "GONG YOO IS COMING TO MANILA! 🫰🏻 Korean actor Gong Yoo is coming to Manila for his “The Long Take” fan meeting at the Araneta Coliseum on November 21, 2026. Ticket prices range from P3,500 for gen ad to P12,500 for VIP A. He is known for his role - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFNuUURObkxZcnFBRmFKd29jbXFLZ3JnQWQ3YlNzT1doRmNDQjFzYlg0YnU3QVVjeVpHSXl0aEg4cjJ2RG1YWHJKbDd0aDVadXlyUnl0VS1ZWDRBcFo0SDVIOFJHcVJEMi1GRDk1V042TUFSVGVvY3dzdlo3U0xZUTg4VmIxbGUyalJudmNkc2JTeGVSUmdFZ1Jhb0dKa2Zwd044QVNxNEtncXk2ZWU4M2h6cDA3WXRrNXpPODdrUmRFM1R3X0tLbUpqZk1GMFRRU0NZNEpweThRY2l3?oc=5",
-      "published_at": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "category": "fan-meeting",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "2f9ebc0f13bb095c62d3",
-      "title": "CORTIS Yokohama Finale — A Catalog Too Thin : CONCERTS - Korea Portal (English Edition)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN2xraVF0UDJsbC1LRThXYndxR2tqUHRGSTl3QUxkZW1QWXVFX2NpZ0xhMHdMZjI4WlU1ZzFlOE02eE5JR3FnTGo2TVhUbG9KZ0IxTU9fWVExdk81RV9fSG1fdEREd0RJdGNZZVRxc1EtTHJ5d2pPQnhtUEpWd21iSFNrejVneU14RkZ4X1ZhRkpFM3dCOGNlZjFuSjc3dDVVVUE?oc=5",
-      "published_at": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Korea Portal (English Edition)",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "9533912d0ac23fb233ed",
-      "title": "South Korean actor Choi Jin-hyuk is set to visit Manila in November for a fan con! Jin-hyuk recently starred in the K-drama Miss Night and Day. | via PhilSTAR Life - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSWlZdHJuczV5WWR1Y05VamNzeC1jQzc5OF9OSTVleHVZVVpkVEREanhkQTlYeTBHVXp4dFUwN0RWU1l4S1ljMEI1SjNIMlFFTnpiMzh2Rm9FTVhQOXY2Z3BIOHlhWDdXYVhsQVhnNl8wNTQ0ZzdwcTJaTWV3U2trd1RwX1l4cVhjZ0VuNVU0MllRa1c4R0txZFFqU1hPS2dlOUVndHJmenJvejA0RE1KQXd1Z1lKWnRpaDR2YmNRZ2tBNlZhb1pTVGdlQlk1eWVDYjlVVHdoNDI3SjQ?oc=5",
-      "published_at": "Mon, 07 Oct 2024 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Facebook",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "ac62094299862857efd3",
-      "title": "FTISLAND's Lee Jae Jin, Park Sung Hoon, And Gong Seo Young Are Dedicated Employees In \"Rich Man, Poor Woman\" - Soompi",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTEpFZllxbWZQOWdTRWktZm1TVzgyeUsycGJmS1Vfc01rSUJEV1Y2cjBuNnhBY3Q2Uml3YVZwNnBoRGMyMjVhTzhlaC1xZnpsVG1tQnRJNWdXVDJwRUFVVkZYZlplV3J4bXpfeC1DZjl5SjFVdlE4NEFNRU1zOXk0REU1cUZFczRWYlQ1VHhmRzlHQ0FIWXd6bUg5MXlzSEk2WFdUSHZUdndnZjB0Mjh5SnhCV2ZVU0VJQ1ctd3gzbHp5Um9GQ0VrSmgyNGMwQQ?oc=5",
-      "published_at": "Mon, 07 May 2018 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Soompi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "263da5423eb27328ae5e",
-      "title": "INFINITE's Sungyeol Expresses Worry About Being Compared to Won Bin by \"High School: Love On\" Costar Kim Sae Ron - Soompi",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVUY5azBKWUpHZ0JLSmtfVHZBbzRJdTlwcnZSVlpYWlpOeGpkbklUbUJIc3paZmhhUTBMa0JfcjZBVGR3X2k2bEtmMF9lS2ZUcVdJMFQ4ZEJRZ2RpVVJZRTA2R2JGZlUzLWMzMjBDRFJBVm9FOFZvTG1sU2dXajhPU2lFTTFMX3owOWZ4X3BEVGxPczZVNTZXRFVpWDNlN2pza3pNWG5uV09OMGJFUnN6Tm9sTTBhY0t3ZTBnQlRLMi05dGRhc1ZGWnE5WTBHOHRzOTFHMjhBVHV6a1NjUzNsSUY2UQ?oc=5",
-      "published_at": "Mon, 07 Jul 2014 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Soompi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1344.74,
+      "rate": 1344.79,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "JPY": {
-      "rate": 8.3182,
+      "rate": 8.3202,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "TWD": {
-      "rate": 40.629,
+      "rate": 40.62,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "THB": {
-      "rate": 39.393,
+      "rate": 39.38,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "HKD": {
       "rate": 171.53,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "EUR": {
-      "rate": 1440.27,
+      "rate": 1440.17,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "PHP": {
-      "rate": 20.966,
+      "rate": 20.965,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "SGD": {
-      "rate": 1033.09,
+      "rate": 1033.19,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     },
     "CNY": {
-      "rate": 200.67,
+      "rate": 200.73,
       "date": "2026-12-20",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-19T14:06:44.960456+00:00"
+      "retrieved_at": "2026-12-20T14:29:32.337712+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
-    "rss_feeds_total": 21,
+    "rss_feeds_succeeded": 15,
+    "rss_feeds_total": 15,
     "fx_pairs_succeeded": 9
   },
   "errors": []
