@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T17:53:32.098828+00:00",
+  "updated_at": "2026-12-22T15:51:31.733176+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "김재영",
+    "고경표",
+    "임시완",
+    "양세종",
+    "배인혁",
+    "공명",
+    "주지훈",
+    "채종협",
+    "차우민",
+    "윤계상",
+    "위하준",
+    "주종혁",
+    "지창욱",
+    "조인성",
+    "강하늘",
+    "박보영"
   ],
-  "watch_batch": 0,
+  "watch_batch": 1,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -11814,6 +11814,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "56d8af83aeb2188da86d",
+      "title": "Stray Kids Seattle tickets on sale at Lumen Field - TicketNews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTV8tRjNGMjh2ZzIzR2pHaWlGb0hQcEJTcDB0c095aTd6UUdTM25MTzhkeHlJX3ZodE1tcy1DQUtfUngycDZOZURWVU1XQ1QwSUdKR2tnaEk5ME5OMUtLamJTbGRxY1J6RWJfb1VndE01ZEt2N3RwclJHR20xbFdPMUJqUkpZLTJCcE82SWNB?oc=5",
+      "published_at": "Mon, 21 Dec 2026 17:52:03 GMT",
+      "category": "tickets",
+      "source_name": "TicketNews",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "3f333a04246ccebce4dc",
       "title": "2PM's Junho to continue his successful career as both a singer and actor in 2027... Fan concert sold out completely, expectations high for his return to romance. - Howl.link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fY0pmeGxsUFZvQXluMmRyYzNXenFyR3FwZjBIVXhmYVVWbG5henZWZW1RMmpFUFVfY3FN?oc=5",
@@ -12652,82 +12666,73 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "f038746509c40257fb8e",
-      "title": "Ayra Starr Announces Starrgirl World Tour - Live Nation Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1RxQkpFZVhxX05JQlB2RTdMaU9ZQXFwRy1xTk4zQnJOZXFMdHpDV0VZU191dTVVZVg0UHFQWkJtUHNNWHpmWktWVDlIcWJRM0U0eFV4N0ZmRHNOTVpodTBncEJFbFZCSW14UXVKMXRINE02YUNSa2xyRmoxbmFlLTB2THB1YWJmYkdGTm11Z1A?oc=5",
-      "published_at": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Live Nation Newsroom",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1340.22,
-      "date": "2026-12-21",
+      "rate": 1337.16,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "JPY": {
-      "rate": 8.2882,
-      "date": "2026-12-21",
+      "rate": 8.2686,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "TWD": {
-      "rate": 40.515,
-      "date": "2026-12-21",
+      "rate": 40.417,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "THB": {
-      "rate": 39.215,
-      "date": "2026-12-21",
+      "rate": 39.156,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "HKD": {
-      "rate": 170.97,
-      "date": "2026-12-21",
+      "rate": 170.6,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "EUR": {
-      "rate": 1434.49,
-      "date": "2026-12-21",
+      "rate": 1431.59,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "PHP": {
-      "rate": 20.875,
-      "date": "2026-12-21",
+      "rate": 20.817,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "SGD": {
-      "rate": 1029.71,
-      "date": "2026-12-21",
+      "rate": 1027.7,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     },
     "CNY": {
-      "rate": 200.06,
-      "date": "2026-12-21",
+      "rate": 199.59,
+      "date": "2026-12-22",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-21T17:53:32.098828+00:00"
+      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
+    "rss_feeds_succeeded": 20,
     "rss_feeds_total": 21,
     "fx_pairs_succeeded": 9
   },
-  "errors": []
+  "errors": [
+    {
+      "feed": "fan-meeting",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
