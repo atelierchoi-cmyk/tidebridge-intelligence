@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T15:51:31.733176+00:00",
+  "updated_at": "2026-12-23T15:46:41.861837+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,18 @@
     "김윤식"
   ],
   "watched_today": [
-    "김재영",
-    "고경표",
-    "임시완",
-    "양세종",
-    "배인혁",
-    "공명",
-    "주지훈",
-    "채종협",
-    "차우민",
-    "윤계상",
-    "위하준",
-    "주종혁",
-    "지창욱",
-    "조인성",
-    "강하늘",
-    "박보영"
+    "손예진",
+    "최수영",
+    "박신혜",
+    "김혜윤",
+    "박은빈",
+    "신예은",
+    "이성경",
+    "김태리",
+    "수지",
+    "김윤식"
   ],
-  "watch_batch": 1,
+  "watch_batch": 2,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -690,6 +684,20 @@
       "published_at": "Wed, 23 Sep 2026 07:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Music Business Worldwide",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "6e3f48e9fff31daed2da",
+      "title": "KPop Demon Hunters: Golden World Tour 2027 dates - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnpDOVp0VjZ5ZFFBUjlua0UzSFZiOTR6WTVpVzZlcXZla1ppWTBnSFhWcVprZDhWQml5VVNFRFg0Q2VJbk5PVHEtd0hySVh1SWFTS285eVM4dmtKOGRfb3d2R0szcjdFSTl4T3U5WjUtY1RJWWhxUXNkUmEyMTh3VjFfWDMtd3FDUVgyQ05ObjZ6a3d3b255clp3blNidm9fb2tNTjhST21yWGhXQ0xCY0NXQlZOSGM?oc=5",
+      "published_at": "Wed, 23 Dec 2026 00:47:27 GMT",
+      "category": "world-tour",
+      "source_name": "KarloBag.eu",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -3518,6 +3526,20 @@
       "published_at": "Tue, 22 Jul 2025 09:33:52 GMT",
       "category": "artist-watch",
       "source_name": "Weverse",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "5441e3c2c1ec2cfbe63b",
+      "title": "Forever K-Pop tribute concert coming to Champaign’s Virginia Theatre - WAND",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRERvWVNEQU9kaVRxamNqbWpvWjBucUJjZ1hEVHV2ckpQWDlNN3pfM2g1aE5HcmFIejc1TVFUUnBDY2hURS15a3NNX3UxbGhRUGdfTlgyWk91Yl90MXNhSHZnR1paQWdlZDZJWV9qajJCSl94Y1NkcnRJbHRkbnNxZU04R2w0bDlLWkFPR1BfS3R0dXZURC1HVV9WRjg0QllV0gG0AUFVX3lxTE5vRnphbTRPb2l5VzM0YTkxOGNuZlFzeDBpb0FnN0ZwbkpUMmxwRlRmYW1hSFRJLWhCMlVMM3Bmb2hFUlYtcm9pTFB3SHJ6alJFQWpqU2tXbFJJODBHQmJxdEpkLVp1ald1dS1fUldFSkp5Rm5RVnJXWTBNYWVMSGZDcWpQR0szS3Y2N1FvUUI4eXNPVWZIelkzaEVRU2xPX244LXQ4aFpVTTdFRDlhd2tJYi1ybg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 23:00:00 GMT",
+      "category": "tickets",
+      "source_name": "WAND",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -7446,6 +7468,20 @@
       "gross_boxoffice": null
     },
     {
+      "id": "40953dc8532e9f1ff692",
+      "title": "Oasis tour promoter granted licence for gigs at Knebworth - NME",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0RBV0NWa3pkRHNjSHZPMEFtTWt3SEVYQ3F6LVVLMm5QcGJCUUNxWlZUcXFVazA4NjliTUlVT1FOSnczMUtyTW5lY2U0MElNOWh4VTdCNkh4cTVCNldLOXpsbmxsMW0yR1JkSHJVU2tVQWppMnRsb2dPY2ZJa1dESFBrMjFIWEwwR0ZfUkFQUEFiUW5JenhaakJtcVM?oc=5",
+      "published_at": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "NME",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
       "id": "6486df2b9edc98eb2f27",
       "title": "Jung Hae-in returns to Manila for January fan meeting - Manila Bulletin",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVd0NXZpVlJ4cE1WRzFCbFFRVXA1Y05IMTM2eUVwamFicGo3cjVwZHpSeVdHZkxlRVJHNVFNeUNxdU9zLVJoaU1xeDFYQmFhd294X3JabnV5MnZjaDBlWlU5THZ3cWR4ZHZXSzdtZU5aTXhBbE1zNVBJRGh0TFFIUzZmTTd5UjkwVkE?oc=5",
@@ -8810,6 +8846,20 @@
       "published_at": "Sun, 13 Dec 2026 22:09:00 GMT",
       "category": "artist-watch",
       "source_name": "www.famtimes.co.kr",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "c7f7ed1a1f9f2fa50136",
+      "title": "BTS World Tour ‘Arirang’ 2027: New tour dates and venues announced - Tatler Asia",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXRvZ2RuZkZYZjFiRE80bUExa3BIaDBBZTVoV1dIQ3JIekd4X3dOY0ZTXzNuUTFGUlQ5dnV6c0ZzSUFieFQwZXhQamVnUkk2ejNycDA2aU44WFhzVzVETDBhaWtCeWIycWpyOTNDREVXMFJpSGdQOEIxRXAzM1czcG1XMTJJYlBCTDBrQ1p6V2otLUVpbnNyLQ?oc=5",
+      "published_at": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "category": "promoter",
+      "source_name": "Tatler Asia",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -10266,6 +10316,20 @@
       "published_at": "Sat, 13 Dec 2025 08:00:00 GMT",
       "category": "artist-watch",
       "source_name": "Korea JoongAng Daily",
+      "evidence_grade": "C_PRESS",
+      "verification_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "paid_tickets": null,
+      "sellable_capacity": null,
+      "gross_boxoffice": null
+    },
+    {
+      "id": "6e6bef5b17765f6e1ab6",
+      "title": "Oasis tease Slane Castle concert ahead of 2027 tour announcement - NME",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1RoQnVDZWtOR01YbWVHRGRBSmFhYld5Z1RjM200VUpvQXFSTWZqeVR4bTNKU3JkdmNkU1hyZkx2Z1lQNkw3eF9iY21EdWlfQjJ5NGpPQ0IySzRTVEVXT1pHM3dVaFdfczlwZHBaV212d2lMQmdBYXIwTHNGM1dhZUJmNHRKNUFGaXRZU0tSdjdVMENQTFYyQjRPcHViUmIzb1paZS1B?oc=5",
+      "published_at": "Sat, 12 Sep 2026 07:00:00 GMT",
+      "category": "promoter",
+      "source_name": "NME",
       "evidence_grade": "C_PRESS",
       "verification_status": "PENDING",
       "rights_status": "UNKNOWN",
@@ -12596,142 +12660,76 @@
       "paid_tickets": null,
       "sellable_capacity": null,
       "gross_boxoffice": null
-    },
-    {
-      "id": "85de808f4a424f08b508",
-      "title": "Tomorrow X Together reflect on career with EP '7th Year: A Moment of Stillness in the Thorns' - ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFJaLTRPa3lhSk8wa3RmZXI4X3lVT2Z6N29wbGxrUnREUFJUal96MzFtZTZFaGp2WjFHcmdRSkZJb0p6bTJ3MEladWJ4Nm4wRWl6LVhJWWJPTjc5cW1ONVVWM3lRLXFFaU1PSndyaU14VXUyelJaLWd3WGZZd2ItbnU5U1B2ZzZzTlZ3Sk5XOVdEeG1yTWN1SllSXzAyZk1kRDluT0NKVlhMaHBXMHFJWXlFdHVINVB4am0zZEhRX2lpX1VxV1BjSWp1c1h5QzViQUEwOWM4SEtCdXR6eFZLVEw5dkNjUE1vaHltQ1RB?oc=5",
-      "published_at": "Mon, 13 Apr 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "ABS-CBN",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "7793845618b35348c41d",
-      "title": "SEVENTEEN’s Mingyu shares sweet moments with Filipino crowd at fan meet - ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR3NUdzU5elA4d3VBdXFGQUJLRkpMeXVZNVFoQkZyNmItUGtRT2N4LVJRZ0dlRnh3QTFWcXFHcjkzUnlFdnRMb3V6ZHp5RGhXUm9DZ3VCekkxaHdkeDFEQUpVei1XM3c3ekxkUklpdl8yRTFuUEhYTXhiVDJKZXNwSDVuclFUb3Z1UGIxRENqX29KZ1A3eDQwOXBQMndfM2w1NzQtMTdnS1h1VnBRSFA4dWg4Z0oxcTdaMEJfWUdzOWYwbGlvak84NXhQelJ4ek5TVlJ5Q213?oc=5",
-      "published_at": "Mon, 13 Apr 2026 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "ABS-CBN",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "77324ee545bd75483716",
-      "title": "Jung Hae In Shows Off His Piano Skills By Serenading Chae Soo Bin In \"A Piece Of Your Mind\" - Soompi",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQelhYTFA4VGdFbHBfYS1MWEFmT2xwLUMweV9WTi1mN1pmVEhhamV5QzdXS3VHUDVqZUZ4N3haejY1TEFsM3NIM080M3RRWGxMdjA3WFlJbGY0LWI3RkltNnVpbUhiM1lXWEpCS0lhR2c3c05PNDRLT2t2aFdvMm9neHBmSUh4ZG15aGxJalA0RDJSeW1zeEtNUElkRlpWYmFTb3pwM3hvUzJxak1IN21QUVpCS3d4Um9XcjRhRmxkaGlzTF9nRjgxaGRpZw?oc=5",
-      "published_at": "Mon, 13 Apr 2020 07:00:00 GMT",
-      "category": "artist-watch",
-      "source_name": "Soompi",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "49a992318ca543260b29",
-      "title": "ATEEZ announces 2027 world tour, sets January kickoff in Incheon - The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVlraDZ6dHg5WTMyNHdKa1VpY1RDanhjZGRqR1FrLWYwaFFiaVhfcjdYRXhNM3JUVnZLb29fNDE4YmJ0b25aWFo3N2dYRWZkYTRBQnRvSWo0MzdJeVdEcTJ5ZHdydmx4aUhXOUkxZmFmWFVGMGl2Wm5id3czbXRUMmlMdks2UVh6WEV6VVUwSFdWc3E4MEdqRGc3THdDUEVlNFdiMk50M19mZFA2OUpuLXV0UmtJSWVsdmlGc3FB0gHDAUFVX3lxTFBfZS1CU2dtcjIxcExncFNtN3Z5SmxIOXNha2JJZlNmWTQ5NXU1MmVDSlBZcXFsNzFDdkFtOWQwbEJQbXVMZGhaM05TWGdMZU1rcFJmVFZDWERYd3VfUkJGS0NMZ3hYS0JPLWJkUkhXdGZpSlV2T2gzTHJQUXhhMHdMY2stY1c0UUU4eTdVcVQwcHhxVE1wNDA0TndNcmZBdmJUU2JRU0JGQjdoa0dvLVVGdUJhejJGZ1BEdEJaTnJkSmd5WQ?oc=5",
-      "published_at": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "category": "rights-signal",
-      "source_name": "The Korea Times",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
-    },
-    {
-      "id": "3cc3689d218c2bb4e5ee",
-      "title": "Ateez to kick off new world tour in January - The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EdHc0Y3BSeTZmYzQyUTBzUmhTNkd6b2NDWFozUmhva2tnQnMxNkFQcVFTZnVnNV92TDAxR3ptYW9FVFhEQ1liS2dSaThiYWQ1ZlRsekFDNA?oc=5",
-      "published_at": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "category": "rights-signal",
-      "source_name": "The Korea Herald",
-      "evidence_grade": "C_PRESS",
-      "verification_status": "PENDING",
-      "rights_status": "UNKNOWN",
-      "paid_tickets": null,
-      "sellable_capacity": null,
-      "gross_boxoffice": null
     }
   ],
   "fx": {
     "USD": {
-      "rate": 1337.16,
-      "date": "2026-12-22",
+      "rate": 1338.6,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "JPY": {
-      "rate": 8.2686,
-      "date": "2026-12-22",
+      "rate": 8.2753,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "TWD": {
-      "rate": 40.417,
-      "date": "2026-12-22",
+      "rate": 40.426,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "THB": {
-      "rate": 39.156,
-      "date": "2026-12-22",
+      "rate": 39.268,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "HKD": {
-      "rate": 170.6,
-      "date": "2026-12-22",
+      "rate": 170.73,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "EUR": {
-      "rate": 1431.59,
-      "date": "2026-12-22",
+      "rate": 1431.62,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "PHP": {
-      "rate": 20.817,
-      "date": "2026-12-22",
+      "rate": 20.842,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "SGD": {
-      "rate": 1027.7,
-      "date": "2026-12-22",
+      "rate": 1028.95,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     },
     "CNY": {
-      "rate": 199.59,
-      "date": "2026-12-22",
+      "rate": 199.77,
+      "date": "2026-12-23",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-22T15:51:31.733176+00:00"
+      "retrieved_at": "2026-12-23T15:46:41.861837+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 20,
-    "rss_feeds_total": 21,
+    "rss_feeds_succeeded": 13,
+    "rss_feeds_total": 15,
     "fx_pairs_succeeded": 9
   },
   "errors": [
     {
       "feed": "fan-meeting",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ]
