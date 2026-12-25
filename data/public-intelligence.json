@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T15:40:38.669065+00:00",
+  "updated_at": "2026-12-25T15:41:16.464290+00:00",
   "source": "Google News RSS discovery + Frankfurter reference FX",
   "disclaimer": "Discovery signals, not official verified events or ticket sales. Never infer rights from news.",
   "tracked_artists": [
@@ -48,24 +48,24 @@
     "김윤식"
   ],
   "watched_today": [
-    "P1Harmony",
-    "IVE",
-    "JISOO",
-    "LEE DONG WOOK",
-    "BYEON WOO SEOK",
-    "PARK SEO JOON",
-    "서인국",
-    "이준혁",
-    "황인엽",
-    "소지섭",
-    "이제훈",
-    "현빈",
-    "박성훈",
-    "우도환",
-    "안보현",
-    "최진혁"
+    "김재영",
+    "고경표",
+    "임시완",
+    "양세종",
+    "배인혁",
+    "공명",
+    "주지훈",
+    "채종협",
+    "차우민",
+    "윤계상",
+    "위하준",
+    "주종혁",
+    "지창욱",
+    "조인성",
+    "강하늘",
+    "박보영"
   ],
-  "watch_batch": 0,
+  "watch_batch": 1,
   "observations": [
     {
       "id": "4ac4891a856c026b09df",
@@ -12670,64 +12670,81 @@
   ],
   "fx": {
     "USD": {
-      "rate": 1337.78,
-      "date": "2026-12-24",
+      "rate": 1336.87,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/USD/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "JPY": {
-      "rate": 8.2645,
-      "date": "2026-12-24",
+      "rate": 8.255,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/JPY/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "TWD": {
-      "rate": 40.438,
-      "date": "2026-12-24",
+      "rate": 40.427,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/TWD/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "THB": {
-      "rate": 39.307,
-      "date": "2026-12-24",
+      "rate": 39.324,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/THB/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "HKD": {
-      "rate": 170.58,
-      "date": "2026-12-24",
+      "rate": 170.45,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/HKD/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "EUR": {
-      "rate": 1429.29,
-      "date": "2026-12-24",
+      "rate": 1429.02,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/EUR/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "PHP": {
-      "rate": 20.845,
-      "date": "2026-12-24",
+      "rate": 20.837,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/PHP/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "SGD": {
-      "rate": 1028.69,
-      "date": "2026-12-24",
+      "rate": 1028.55,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/SGD/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     },
     "CNY": {
-      "rate": 199.88,
-      "date": "2026-12-24",
+      "rate": 199.93,
+      "date": "2026-12-25",
       "source_url": "https://api.frankfurter.dev/v2/rate/CNY/KRW",
-      "retrieved_at": "2026-12-24T15:40:38.669065+00:00"
+      "retrieved_at": "2026-12-25T15:41:16.464290+00:00"
     }
   },
   "checks": {
-    "rss_feeds_succeeded": 21,
+    "rss_feeds_succeeded": 17,
     "rss_feeds_total": 21,
     "fx_pairs_succeeded": 9
   },
-  "errors": []
+  "errors": [
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "artist-watch",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
